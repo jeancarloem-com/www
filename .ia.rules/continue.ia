@@ -370,10 +370,15 @@ origem=.ia.rules/state/requests/FT-121/issue-6.json
 contexto=.ia.rules/state/contexts/FT-121/FT-132.md
 dependencias=FT-121
 
-FT-133|nome=Implementação e validação de Navegação institucional|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.133Z
+FT-133|nome=Implementação e validação de Navegação institucional|escopo=tecnico|tipo=implementacao_codigo|status=concluido|autorizacao=humana|criado_em=2026-12-21T02:16:00.133Z
 origem=.ia.rules/state/requests/FT-121/issue-6.json
 contexto=.ia.rules/state/contexts/FT-121/FT-133.md
 dependencias=FT-132
+issue_id=github:jeancarloem-com/www#6
+issue_repo=jeancarloem-com/www
+issue_number=6
+issue_state=em_desenvolvimento
+release=1.0.1
 
 FT-134|nome=Contrato de Hero e slideshow|escopo=tecnico|tipo=implementacao_normativa|status=concluida|autorizacao=humana|criado_em=2026-12-21T02:16:00.134Z
 origem=.ia.rules/state/requests/FT-121/issue-7.json

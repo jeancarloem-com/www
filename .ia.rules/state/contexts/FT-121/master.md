@@ -50,3 +50,27 @@ O desenvolvedor rejeitou a duplicação com faixas na amostra de Doações (SHA-
 - FT-149, código, depende de FT-148. 1/2 após autorização integrar o catálogo de matrizes e a inspeção local ao único gerador, incluindo endereços antigos. 2/2 comparar imagens, rejeitar fonte obsoleta e alteração de versão sem revisão, verificar metadados, repetição sem escrita, build e publicação. Não chamar IA nos testes ou no build.
 
 FT-148 concluída em 80b2ba89e0, agent:rcf OK (732 entradas). Aprovação humana posterior nesta conversa para FT-149 — “Sim, implementar a automação conforme o contrato”. Em execução a etapa 1/2. As implementações ímpares de FT-123 a FT-147 seguem a autorização registrada após 308e1fcfb8.
+
+## Execução integrada e evidências da entrega
+
+As páginas de cada FT ímpar abaixo registram o avanço após autorização. Valores em pixels das matrizes de teste são amostras, sem limites artificiais da viewport.
+
+- [#1](FT-123.md) — acafbd03ae e 14d96eda3a. SiteMath oficial 0.0.2 após avanço da main para 87e5456225. check:math (0/1/3), check:responsive (bloqueio, hash inválido, duas montagens dinâmicas e 7 × 2 = 14). Sob CPU 3× mais lenta, 120 ms e 192 KiB/s, uma requisição de módulo, 37.909 bytes de runtime no HTML. Parcial até comprovar limites temporais de execução e suporte dinâmico integral.
+- [#2](FT-125.md) — edd848881f. Cartões fluidos, QR, cópia e retorno. Testes de doações e check:responsive. A comprovação visual integral dos seis meios e de todos os retornos continua pendente.
+- [#3](FT-127.md) — 2514c6f9ab. Perfil IEEE monocromático e tabelas nativas. check:print e check:print:runtime em cinco artigos, desktop e móvel. Pendente confrontar a totalidade do aceite impresso.
+- [#4](FT-129.md) — 386f1f4b1c e 7ed72320d1. Reenquadramento WebP e geometria derivada da zona do artigo. check:covers em Chrome e Brave, incluindo mudança de orientação e bordas de Salvação e Falácias. Cobertura de outros motores e zoom pendente.
+- [#5](FT-131.md) — 386f1f4b1c. Escala relativa sem alteração do perfil impresso. check:responsive em dois temas. Comparação editorial completa com ampliação pendente.
+- [#6](FT-133.md) — 3abca2bd8f. Contrato de navegação e filtro do masthead, testes de URL com aliases e consultas, destinos preservados no rodapé. check:publication e verificação do HTML produzido. Pronta para publicação.
+- [#7](FT-135.md) — acafbd03ae, 80b2ba89e0 e 7ed72320d1. Quadros, controles e transições CSS com movimento reduzido, check:covers e check:responsive. Pendente comprovar a equivalência de toda a base estática e dinâmica e a extensibilidade.
+- [#8](FT-137.md) — acafbd03ae. Home modular com seis projetos e seis recentes. check:responsive. O destino livra.me retornou 404 na verificação anterior, preservado como indisponível. Ícones funcionais ainda não comprovam as marcas oficiais.
+- [#9](FT-139.md) — f515483bd3. Guias e exemplos exercitados por check:documentation. Pendente conferir a totalidade das combinações de parâmetros e a entrega pública do portal.
+- [#10](FT-141.md) — 36930275be. Fala explícita em data-jcem-tts-text e precedência da autoria. check:accessible-runtime com 22 unidades de fala e teste de tabelas. Pendente aceite editorial em todos os contextos.
+- [#11](FT-143.md) — acafbd03ae. Temml no build, migração de quatro expressões publicadas. check:math confirmou 101 fórmulas incluindo 97 de rascunho. Pendente revisão integral dos critérios editoriais.
+- [#12](FT-145.md) — acafbd03ae. Realce local seletivo com fallback literal. check:math e demo exercitam cercas, conteúdo desconhecido e HTML literal. Falta comprovar toda a matriz de linguagens solicitada.
+- [#13](FT-147.md) — 2514c6f9ab. Decisão documentada pelas treze tabelas nativas. check:print:runtime e check:accessible-runtime. Sem ganho editorial demonstrado para adotar Tabulator. Pendente revisar todos os critérios de paginação.
+
+FT-149 — contrato 80b2ba89e0, implementação 7ed72320d1, rastreamento baf3d6d717. Catálogo em config/cover-art.json com hashes dos originais e das 15 matrizes, parâmetros e instruções. A primeira composição de Devaneios foi descartada por reduzir o motorista. O corte da marca de Falácias exigiu matriz horizontal própria. Revisão das áreas seguras e dos quadrados, comparação do raster de Doações e leitura do mesmo QR em três proporções. O build não usa IA.
+
+A verificação visual estrita detectou cartões sem srcset ao adotar as WebP. Em a4d54f0c5f o gerador passou a produzir 35 larguras a partir das matrizes sem recodificar a capa. Metadados restaurados pelo adaptador comum. Teste social repetido após finalizar a geração confirmou 16 fontes, 90 saídas, 15 URLs quadradas, 3 leituras de QR, zero regravações.
+
+Acompanhamento de #6 pela FT-133. Verificação do produto encontrou os três destinos no rodapé e nenhum na navegação superior nas 40 páginas com masthead. Feed Atom, JSON e mapa presentes. Apenas /demo/ inclui o runtime oficial entre os HTML produzidos. A entrega integrada candidata a 1.0.1 não indica aceite nem publicação das demais FTs.
