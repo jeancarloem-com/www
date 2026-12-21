@@ -198,7 +198,7 @@
   },
   "license": "MPL-2.0",
   "dependencies": {
-    "@jeancarloem/sitemath": "0.0.1",
+    "@jeancarloem/sitemath": "0.0.2",
     "@mozilla/readability": "^0.6.0",
     "@speed-highlight/core": "2.2.3",
     "chart.js": "4.5.1",

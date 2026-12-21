@@ -54,7 +54,20 @@ await page.addInitScript(() => {
 });
 await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:') ? route.continue() : route.abort());
 try {
-	await page.goto('http://127.0.0.1:'+port+'/demo/');
+	const demoUrl = 'http://127.0.0.1:'+port+'/demo/';
+	const modulePath = '**/assets/jcem/js/sitemath.js';
+	await page.route(modulePath, route => route.abort());
+	await page.goto(demoUrl);
+	assert(await page.locator('pre[data-jcem-program]').first().isVisible(), 'O exemplo estático precisa sobreviver à falha de rede');
+	assert(await page.locator('iframe[title*="SiteMath"]').count() === 0, 'Montagem sem o módulo');
+	await page.unroute(modulePath);
+	const cdp = await page.context().newCDPSession(page);
+	await cdp.send('Network.enable');
+	await cdp.send('Network.emulateNetworkConditions', {
+		offline: false, latency: 120, downloadThroughput: 192 * 1024, uploadThroughput: 64 * 1024,
+	});
+	await cdp.send('Emulation.setCPUThrottlingRate', { rate: 3 });
+	await page.goto(demoUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
 	const demo = page.frameLocator('iframe[title*="SiteMath"]').first();
 	const field = demo.getByLabel('Número');
 	await field.fill('7', {timeout: 6000});
@@ -74,6 +87,19 @@ try {
 	});
 	await page.waitForFunction(() => document.querySelectorAll('pre[data-jcem-program][hidden]').length === 3);
 	assert(await page.locator('iframe[title*="SiteMath"]').count() === 3, 'Bloco não autorizado ou duplicado');
+	const measurements = await page.evaluate(() => ({
+		documentBytes: performance.getEntriesByType('navigation')[0].encodedBodySize,
+		runtimeBytes: atob(document.querySelector('meta[name="jcem-runtime"]').content).length,
+		moduleRequests: performance.getEntriesByType('resource').filter(entry => entry.name.endsWith('/sitemath.js')).length,
+		readyMs: Math.round(performance.now()),
+	}));
+	assert(measurements.moduleRequests === 1 && measurements.runtimeBytes > 0, 'Runtime ausente ou repetido');
+	console.log('sitemath_limited', JSON.stringify(measurements));
+	await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+	await cdp.send('Network.emulateNetworkConditions', {
+		offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1,
+	});
+	await cdp.detach();
 	const resources = await page.evaluate(() => performance.getEntriesByType('resource')
 		.filter(item => /\/(sitemath\.js|examples\.css|math\.css)/.test(item.name)).map(item => [item.name.split('/').pop(),item.encodedBodySize]));
 	console.log('demo',resources);
