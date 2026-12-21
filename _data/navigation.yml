@@ -5,11 +5,5 @@ main:
     url: /Sobre/
   - title: 'Doe'
     url: /doe/
-  - title: 'Mapa do Site'
-    url: /mapa
-  - title: 'Feds RSS'
-    url: /feed.xml
-  - title: 'Feed JSON'
-    url: /recent-posts.json
   - title: 'GitHub'
     url: https://github.com/jeancarloem

@@ -55,7 +55,7 @@ include.class | default: '' %} {% assign jcem_masthead_static_fragment
 				</a>
 				<ul class="visible-links">
 					{%- assign main_navigation = site.data.navigation.main |
-					default: empty -%} {%- if main_navigation != empty -%} {%-
+					default: empty | masthead_links -%} {%- if main_navigation != empty -%} {%-
 					for link in main_navigation -%}
 					<li class="masthead__menu-item">
 						<a
