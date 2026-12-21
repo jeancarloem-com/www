@@ -12,6 +12,6 @@ if (!existsSync('_site/index.html') || !existsSync('_site/demo/index.html') ||
 	lstatSync('_site').isSymbolicLink() || (existsSync(target) && lstatSync(target).isSymbolicLink())) {
 	throw new Error('Destino do portal ou demo inválido');
 }
-const result = portal.buildPublishedPortal(root);
+const result = portal.generatePortal(root, [], 'main', 'HEAD');
 cpSync(result.output, target, { recursive: true });
-console.log(JSON.stringify({ latest: result.latest, releases: result.releases.length }));
+console.log(JSON.stringify({ latest: result.latest, source: 'HEAD' }));

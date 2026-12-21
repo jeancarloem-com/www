@@ -7,5 +7,7 @@ gem "jekyll-paginate"
 gem "jekyll-sitemap"
 gem "webrick", "~> 1.8"
 gem "fiddle"
+# Liquid requer bigdecimal também em plataformas sem a dependência transitiva do protobuf.
+gem "bigdecimal"
 gem "faraday-retry"
 gem "nokogiri", "~> 1.18"

@@ -9,5 +9,3 @@
 /.ia.rules/state/requests/FT-121/*.json text eol=lf
 /.ia.rules/state/requests/FT-121/*.md text eol=lf
 /.ia.rules/state/requests/FT-121/SHA256SUMS text eol=lf
-
-/dist/releases/** -text

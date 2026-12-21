@@ -109,4 +109,4 @@ O pacote oficial `@jeancarloem/sitemath` 0.0.2, fixado no lockfile, inclui o run
 - Em [navegação](../_data/navigation.yml), adicione título e URL para páginas comuns. Mapa, RSS e JSON ficam no rodapé. Trocar o rótulo não os insere no topo.
 - Para alterar meios, redes e pagamentos, siga [Doações](doacoes.md). A largura dos cartões depende do espaço interno e o QR preserva a proporção.
 - Para tabelas, consulte a [decisão de impressão](MODO-DE-USO-IMPRESSAO-IEEE.md). As treze tabelas atuais permanecem nativas.
-- Confira primeiro `npm run package:site` e depois `npm run check:responsive` com `JCEM_SITE_ROOT=tmp/product`. A matriz usa um servidor local e bloqueia rede externa.
+- Confira primeiro `npm run build:site` e depois `npm run check:responsive` com `JCEM_SITE_ROOT=tmp/product`. A matriz usa um servidor local e bloqueia rede externa.

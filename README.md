@@ -34,14 +34,15 @@ No Ruby 4, os scripts npm usam `scripts/jekyll_local.rb` e `scripts/jekyll_compa
 
 <!-- AI-PROCESSED -->
 
-`main` é branch de desenvolvimento. Publicação ocorre pelo branch temporário `gh-pages`, gerado automaticamente:
+Este site é publicado exclusivamente pelo GitHub Pages. A branch de trabalho é `dev`. O workflow de `main` prepara a branch temporária `gh-pages`. O site, a demo e o portal seguem o mesmo commit, sem tag, pacote de distribuição ou GitHub Release.
 
 ```bash
 npm run publish
 npm run publish -- <commit>
+npm run publish -- --pages-only <SHA-completo>
 ```
 
-Sem commit explícito, a execução local publica a árvore de trabalho atual. Com commit explícito, publica exatamente aquele commit.
+Use `--pages-only` para implantar uma revisão sem divulgar artigos nas redes sociais. Sem commit explícito, a execução local publica a árvore de trabalho atual. Com commit explícito, publica exatamente aquele commit.
 
 Pela interface Web do GitHub, crie o arquivo raiz `publicar` contendo apenas o hash do commit. O workflow valida o hash, gera `gh-pages`, publica o site, valida os posts publicados, remove `gh-pages` e apaga `publicar` por commit automático. O commit de remoção atualiza o cache de `main`, sem novo deploy.
 

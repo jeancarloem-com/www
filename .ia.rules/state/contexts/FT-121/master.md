@@ -74,3 +74,9 @@ FT-149 — contrato 80b2ba89e0, implementação 7ed72320d1, rastreamento baf3d6d
 A verificação visual estrita detectou cartões sem srcset ao adotar as WebP. Em a4d54f0c5f o gerador passou a produzir 35 larguras a partir das matrizes sem recodificar a capa. Metadados restaurados pelo adaptador comum. Teste social repetido após finalizar a geração confirmou 16 fontes, 90 saídas, 15 URLs quadradas, 3 leituras de QR, zero regravações.
 
 Acompanhamento de #6 pela FT-133. Verificação do produto encontrou os três destinos no rodapé e nenhum na navegação superior nas 40 páginas com masthead. Feed Atom, JSON e mapa presentes. Apenas /demo/ inclui o runtime oficial entre os HTML produzidos. A entrega integrada candidata a 1.0.1 não indica aceite nem publicação das demais FTs.
+
+## Correção da política de entrega por instrução do responsável
+
+Este repositório entrega exclusivamente via GitHub Pages, sem releases de produto. A autorização posterior revogou o fluxo de release anterior. A versão 1.0.1 foi removida com a tag por autorização expressa. A issue #6 foi encerrada pelo fluxo anterior após os testes. O histórico Git é preservado. A reimplantação usa o SHA do site e as fontes documentais da mesma revisão. O primeiro deploy 50737485244 falhou no carregamento do Liquid em Linux por falta de bigdecimal. Dependência direta declarada no Gemfile.
+
+FT-149 concluída em 7ed72320d1 e a4d54f0c5f. check:product, validação visual estrita, verificações da suíte retomadas a partir do teste social, testes de orientação, lint, TypeScript, impressão e verificação de consumidor passaram após as correções.

@@ -1,6 +1,6 @@
 {
   "name": "blog",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Site e acervo editorial do JeanCarloEM, construído com Jekyll e extensões próprias.",
   "type": "module",
   "homepage": "https://www.jeancarloem.com",
@@ -55,7 +55,6 @@
     "import:media:plan": "node importador/media-recovery.mjs --plan",
     "import:media": "node importador/media-recovery.mjs --run",
     "publish": "npm run shared:lifecycle:publish --",
-    "package:site": "npm run build:prod -- --destination tmp/product && python scripts/package_site.py",
     "playwright:install": "cross-env PLAYWRIGHT_CHROMIUM_DOWNLOAD_HOST=https://cdn.playwright.dev npx playwright install chromium",
     "playwright:install:esrp": "cross-env PLAYWRIGHT_CHROMIUM_DOWNLOAD_HOST=https://playwright.download.prss.microsoft.com/dbazure/download/playwright npx playwright install chromium",
     "validate:visual": "node scripts/validate-visual.js",
@@ -186,7 +185,8 @@
     "release:publish": "npm run agent:release:publish --",
     "release:trigger": "npm run agent:release:trigger",
     "agent:editorial": "node .ia.rules/core/runtime/scripts/editorial-authoring.js",
-    "agent:spoken": "node .ia.rules/core/runtime/scripts/spoken-normalization.js"
+    "agent:spoken": "node .ia.rules/core/runtime/scripts/spoken-normalization.js",
+    "build:site": "npm run build:prod -- --destination tmp/product"
   },
   "keywords": [
     "jekyll",
@@ -248,14 +248,6 @@
       "release": "24aed21cc487891b67bec9c3d870dd5611151c2735f1c2d42e929c9237b6d5ec",
       "release:publish": "30ab287e3cc36332b2ad5843b284622ac90569eec0c00bcea71401112af7b4cb",
       "release:trigger": "7f2e16a3a8b363258724b8523a6c5bb057e68728a6e5675a5581281faaa9e238"
-    },
-    "release": {
-      "assets": [
-        {
-          "source": "tmp/blog.zip",
-          "name": "blog-v{version}.zip"
-        }
-      ]
     },
     "repositoryProfile": "consumer"
   },
