@@ -6,6 +6,44 @@
 }
 
 @media print {
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) {
+		display: table !important;
+		border-collapse: collapse !important;
+		break-inside: auto !important;
+		width: 100% !important;
+	}
+
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) > thead {
+		display: table-header-group !important;
+	}
+
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) > :is(thead, tbody, tfoot) > tr {
+		break-inside: avoid !important;
+	}
+
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) > :is(thead, tbody, tfoot) > tr > :is(th, td) {
+		border: .75pt solid #333 !important;
+		padding: 2pt 3pt !important;
+		overflow-wrap: anywhere !important;
+		color: #000 !important;
+		background: transparent !important;
+	}
+
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) > :is(thead, tbody, tfoot) > tr > th {
+		font-weight: 700 !important;
+		border-bottom: 1.5pt solid #000 !important;
+	}
+
+	:is(#print-isolation-specificity-guard, [data-print-article]) [data-print-body]
+		table:not([role="presentation"], [role="none"], .jcem-panel__table) > tbody > tr > th {
+		border-inline-end: 1.5pt solid #000 !important;
+	}
+
 	html,
 	body {
 		background: #fff !important;

@@ -71,3 +71,18 @@ $env:JCEM_SITE_ROOT='_site'; npm run check:print:runtime
 ```
 
 Os comandos validam perfil, API, isolamento, classificação de figuras, cache, metadados inertes, agendamento e desempenho. Após o build, `check:print:runtime` confirma em navegador real os perfis desktop/mobile e a rede sem assets IEEE antes da fase pós-crítica. A inspeção visual deve ainda conferir retrato/paisagem, claro/escuro, impressão antecipada e retomada das colunas após figuras largas.
+
+## Leitura das tabelas em papel
+
+Use `th scope="col"` na primeira linha e `th scope="row"` para nomes de linhas. A grade preta e os traços reforçados funcionam sem impressão de fundos no perfil IEEE. O navegador pode repetir o cabeçalho ao dividir uma tabela extensa. Não aplique `role="presentation"` a dados.
+
+### Decisão por tabela
+
+| Fonte e linha original | Decisão e motivo |
+| --- | --- |
+| 5 verdades de Gênesis 2,7 · 42 e 71 | Manter as duas colunas nativas nas 15 e 24 linhas. A comparação de traduções depende da sequência. |
+| Como identificar falácias · 56, 72, 102, 116, 141 e 161 | Manter as seis matrizes de 5, 17, 5, 5, 5 e 5 linhas. Ordenar ou filtrar isolaria premissas. |
+| Salvação · 41, 191, 266 e 297 | As quatro matrizes de nove linhas devem mostrar todas as combinações na mesma ordem. |
+| Carta aberta (rascunho) · 74 | Oito linhas com três colunas de termos bíblicos. A comparação completa cabe na tabela sem paginação. |
+
+Tabulator 6.7.1 (MIT) oferece filtros e virtualização. A [impressão HTML do componente](https://www.tabulator.info/docs/6.x/print/) exigiria conciliar outra representação com a fala, o tema e as duas colunas. Nenhuma destas treze tabelas justifica esse custo, nem uma grade alternativa com ordenação. Reavalie apenas diante de uma nova necessidade de exploração de dados. Nenhum pacote ou estilo adicional é carregado.

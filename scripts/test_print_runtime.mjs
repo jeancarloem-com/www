@@ -60,6 +60,7 @@ const profiles = [
 	}],
 ];
 const articlePaths = [
+	'/p/salvacao-importa-ser-perfeito/',
 	'/p/devaneios/',
 	'/p/sola-scriptura/',
 	'/p/nove-motivos-para-guardar-o-sabado/',
@@ -212,6 +213,19 @@ try {
 			});
 
 			await page.emulateMedia({ media: 'print' });
+			if (articlePath.includes('salvacao-importa')) {
+				const rows = page.locator('[data-print-body] table:not([role="presentation"]) tbody tr');
+				assert.ok(await rows.count() >= 32);
+				assert.ok(await rows.evaluateAll(list => list.every(row => [...row.cells].every(cell => {
+					const style = getComputedStyle(cell);
+					return parseFloat(style.borderLeftWidth) >= 1 && parseFloat(style.borderBottomWidth) >= 1
+						&& (cell.tagName !== 'TH' || Number(style.fontWeight) >= 700);
+				}))));
+				if (label === 'desktop') {
+					const pdf = await page.pdf({ format: 'A4', printBackground: false, scale: 0.85 });
+					assert.equal(pdf.subarray(0, 4).toString(), '%PDF');
+				}
+			}
 			const linkDecoration = await page.evaluate(() => {
 				const plain = document.querySelector('[data-print-plain-link]');
 				const semantic = document.querySelector('[data-print-u-decoration]');
