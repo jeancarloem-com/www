@@ -80,3 +80,10 @@ Acompanhamento de #6 pela FT-133. Verificação do produto encontrou os três de
 Este repositório entrega exclusivamente via GitHub Pages, sem releases de produto. A autorização posterior revogou o fluxo de release anterior. A versão 1.0.1 foi removida com a tag por autorização expressa. A issue #6 foi encerrada pelo fluxo anterior após os testes. O histórico Git é preservado. A reimplantação usa o SHA do site e as fontes documentais da mesma revisão. O primeiro deploy 50737485244 falhou no carregamento do Liquid em Linux por falta de bigdecimal. Dependência direta declarada no Gemfile.
 
 FT-149 concluída em 7ed72320d1 e a4d54f0c5f. check:product, validação visual estrita, verificações da suíte retomadas a partir do teste social, testes de orientação, lint, TypeScript, impressão e verificação de consumidor passaram após as correções.
+
+## Comprovação de publicação no GitHub Pages
+
+- Revisão pública [e6ceb40601](https://github.com/jeancarloem-com/www/commit/e6ceb4060135b1d736413925bfa3f7340b9cfd2f). [Cache de main](https://github.com/jeancarloem-com/www/actions/runs/50738140396) e [implantação](https://github.com/jeancarloem-com/www/actions/runs/50738165131) concluídos. O segundo fluxo aprovou a geração do portal, os temas, os caminhos de raiz e o deploy, sem distribuição social.
+- HTTPS 200 em /, /demo/, /docs/, /docs/history.json e /doe/. Identidade do portal e006cc051dcf6458728e74cd745071f7113e81d79547c194820e76a17b1be2ae. O conteúdo da demo inclui o runtime SiteMath 0.0.2.
+- Para reproduzir a verificação pública, percorra as entradas com target e targetSha256 de _data/jcem_social_images.json. Faça GET de cada target sem parâmetros no domínio do CNAME e compare SHA-256 do corpo binário com targetSha256. As 90 URLs distintas corresponderam, inclusive as 15 quadradas históricas.
+- O GitHub confirmou zero releases, ausência da tag v1.0.1 e fechamento de #6. O histórico Git anterior permanece intacto. Permanecem abertas as outras doze issues com os limites descritos acima. A entrega deste site é exclusiva do GitHub Pages.
