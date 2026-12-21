@@ -42,10 +42,14 @@ class SocialAPI
     Net::HTTP.start(@host, 443, use_ssl: true, open_timeout: 10, read_timeout: 30, write_timeout: 15) do |http|
       http.max_retries = 0
       http.request(request) do |response|
-        raise "http_#{response.code}" unless response.is_a?(Net::HTTPSuccess)
         response.read_body do |chunk|
           body << chunk
           raise "response_too_large" if body.bytesize > 1_048_576
+        end
+        unless response.is_a?(Net::HTTPSuccess)
+          error = (JSON.parse(body).fetch("error", {}) rescue {})
+          codes = error.is_a?(Hash) ? error.values_at("code", "error_subcode").grep(Integer) : []
+          raise (["http", response.code] + codes).join("_")
         end
       end
     end
@@ -57,6 +61,7 @@ end
 
 # Um publicador por destino. Apenas IDs validados e URLs públicas entram na evidência.
 class SocialPublisher
+  attr_reader :photo_post_id
   ACCOUNT = { "facebook" => "jeancarloem", "instagram" => "jeancarlo.em",
               "threads" => "jeancarlo.em", "x" => "jeancarloem" }.freeze
 
@@ -115,6 +120,7 @@ class SocialPublisher
         return id!(result["id"], composite: true)
       end
       result = @api.call(:post, "#{@owner}/photos", url: image, caption: text)
+      @photo_post_id = result["post_id"] if /\A\d+(?:_\d+)?\z/.match?(result["post_id"].to_s)
     when "x"
       result = @api.call(:post, "tweets", text: text).fetch("data")
     when "instagram", "threads"

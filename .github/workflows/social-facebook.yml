@@ -6,11 +6,16 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Verificar sem credenciais ou publicar somente nesta rede'
+        description: 'verify simula, preflight consulta, cycle testa e remove, publish publica'
         type: choice
-        options: [verify, publish]
+        options: [verify, preflight, cycle, publish]
         default: verify
         required: true
+      phase:
+        description: 'Versão fictícia do ensaio real em dev'
+        type: choice
+        options: ['1', '2', '3', all]
+        default: '1'
       posts_json:
         description: 'Lista JSON de artigos, obrigatória somente para publicar'
         type: string
@@ -31,6 +36,28 @@ jobs:
       - uses: ./.github/actions/social-check
         with:
           network: facebook
+
+  integration:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/dev' && (inputs.mode == 'preflight' || inputs.mode == 'cycle')
+    environment: social-integracao
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: social-facebook
+      cancel-in-progress: false
+    env:
+      META_GRAPH_VERSION: v27.0
+      SOCIAL_MODE: ${{ inputs.mode }}
+      SOCIAL_PHASE: ${{ inputs.phase }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Conferir e executar facebook
+        env:
+          SOCIAL_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          SOCIAL_ID: ${{ vars.FACEBOOK_PAGE_ID }}
+        run: ruby scripts/social_integration.rb facebook
 
   publish:
     if: github.event_name == 'repository_dispatch' || inputs.mode == 'publish'

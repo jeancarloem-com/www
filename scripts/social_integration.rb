@@ -1,0 +1,117 @@
+# frozen_string_literal: true
+# JeanCarloEM • https://www.jeancarloem.com • https://github.com/jeancarloem-com/www
+# MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. Contrato em RCFs/publicacao.md.
+
+require_relative "social_publish"
+
+# Só aceita a série temporária deste ensaio. Nenhum ID externo pode ser excluído.
+class SocialIntegration
+  EDGES = { "facebook" => "photos", "instagram" => "media", "threads" => "threads" }.freeze
+  FIELDS = { "facebook" => "name,images", "instagram" => "caption,media_type,media_url",
+             "threads" => "text,media_type,media_url" }.freeze
+
+  def initialize(network, api, account)
+    @edge = EDGES.fetch(network)
+    @network, @api = network, api
+    @publisher = SocialPublisher.new(network, api, account_id: account)
+  end
+
+  # A verificação inicial só lê os dados necessários para identificar o destino e conferir a limpeza.
+  def preflight
+    @owner = @publisher.verify_account!
+    puts "ensaio=#{@network} identidade=ok"
+    raise "pending_test" if recent.any? { |item| item.values.any? { |v| v.to_s.include?("/p/ensaio-og-151-") } }
+    puts "ensaio=#{@network} lista=ok pendentes=0"
+  end
+
+  def recent
+    field = FIELDS.fetch(@network).split(",").first
+    params = { fields: "id,#{field}", limit: 25 }
+    params[:type] = "uploaded" if @network == "facebook"
+    @api.call(:get, "#{@owner}/#{@edge}", params).fetch("data")
+  end
+
+  # Origem pública fixa e sem credencial. Qualquer redirecionamento impede o teste.
+  def article(phase)
+    raise "invalid_phase" unless %w[1 2 3].include?(phase)
+    url = "https://www.jeancarloem.com/p/ensaio-og-151-#{phase}/"
+    page = Net::HTTP.get_response(URI(url))
+    raise "unavailable" unless page.code == "200"
+    html = page.body.force_encoding("UTF-8")
+    image = url + "cover.jpg"
+    portrait = url + "portrait.jpg"
+    raise "invalid_article" unless html.include?(%(<link rel="canonical" href="#{url}">)) &&
+                                   html.include?(%(<meta property="og:image" content="#{image}">)) &&
+                                   html.include?("TESTE TEMPORÁRIO")
+    [image, portrait].each do |src|
+      response = Net::HTTP.get_response(URI(src))
+      raise "invalid_jpeg" unless response.code == "200" && response.content_type == "image/jpeg" &&
+                                  response.body.start_with?("\xff\xd8".b)
+    end
+    title = html[%r{<title>(Observatório de papel • [^<]+)</title>}, 1]
+    summary = html[%r{<meta property="og:description" content="([^"]+)">}, 1]
+    raise "invalid_text" unless title && summary
+    { "title" => "TESTE TEMPORÁRIO • #{title}", "summary" => summary, "url" => url,
+      "image" => image, "image_portrait" => portrait }
+  end
+
+  # Consulta a mídia publicada, nunca o contêiner. As URLs assinadas ficam apenas na memória.
+  def check_media(id, post)
+    data = @api.call(:get, id, fields: FIELDS.fetch(@network))
+    text = data.values_at("name", "caption", "text").compact.first.to_s
+    picture = @network == "facebook" ? data.dig("images", 0, "source") : data["media_url"]
+    raise "missing_picture" unless picture.to_s.start_with?("https://")
+    raise "missing_text" unless post.values_at("title", "summary", "url").all? { |s| text.include?(s) }
+    puts "ensaio=#{@network} id=#{id} texto=ok link=ok imagem=ok"
+  end
+
+  # No Facebook, o ID da publicação é diferente do ID da foto.
+  def edit_facebook(post)
+    feed = @publisher.photo_post_id
+    raise "missing_post_id" unless feed
+    feed = "#{@owner}_#{feed}" unless feed.include?("_")
+    raise "wrong_page" unless feed.start_with?("#{@owner}_")
+    message = @publisher.payload(post).first + "\n\nEdição de teste."
+    @api.call(:post, feed, message: message)
+    edited = @api.call(:get, feed, fields: "message")
+    raise "edit_failed" unless edited["message"] == message
+    puts "ensaio=facebook post=#{feed} edicao=ok"
+  end
+
+  # Sempre tenta remover o objeto criado na própria chamada. Jamais repete uma mutação.
+  def cycle(post)
+    id = @publisher.publish(post)
+    begin
+      puts "ensaio=#{@network} publicado=#{id}"
+      check_media(id, post)
+      edit_facebook(post) if @network == "facebook"
+    ensure
+      deleted = @api.call(:delete, id)
+      raise "delete_unconfirmed" unless deleted["success"] == true || deleted["deleted_id"].to_s == id
+      puts "ensaio=#{@network} removido=#{id}"
+      [1, 3, 6, 12].each do |delay|
+        sleep delay
+        break unless recent.any? { |item| item["id"] == id }
+      end
+      raise "still_present" if recent.any? { |item| item["id"] == id }
+      puts "ensaio=#{@network} ausente=#{id}"
+    end
+  end
+end
+
+if $PROGRAM_NAME == __FILE__
+  $stdout.sync = true
+  begin
+    network = ARGV.fetch(0)
+    trial = SocialIntegration.new(network, SocialAPI.new(network, ENV["SOCIAL_TOKEN"]), ENV["SOCIAL_ID"])
+    trial.preflight
+    if ENV.fetch("SOCIAL_MODE") == "cycle"
+      phase = ENV.fetch("SOCIAL_PHASE")
+      phases = phase == "all" ? %w[1 2 3] : [phase]
+      phases.map { |v| trial.article(v) }.each { |post| trial.cycle(post) }
+    end
+  rescue StandardError => e
+    code = e.instance_of?(RuntimeError) && /\A[a-z0-9_]+\z/.match?(e.message) ? e.message : e.class.name
+    abort "ensaio=failed reason=#{code}"
+  end
+end
