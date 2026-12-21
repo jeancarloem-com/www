@@ -50,6 +50,6 @@ Escopo: publicação do site Jekyll no GitHub Pages, comandos locais, workflows 
 
 ## Distribuição social e ensaio isolado
 
-- A distribuição deve usar o link do artigo, título, síntese e capa OG do HTML publicado, preferindo retrato JPEG no Instagram e horizontal no Facebook e Threads. A legenda de foto deve conservar o link. [PENDENTE-CODIGO]
-- O ensaio deve isolar rede, conta e itens fictícios, separar simulação de envio real, vedar custos, proteger credenciais e impedir disparo em cadeia. [PENDENTE-CODIGO]
-- Cada envio real de teste exige identificação do destino e rota de remoção. Deve registrar o ID retornado, conferir conteúdo, testar alteração e renovação, remover somente os itens criados e verificar a ausência. Mutação com resultado incerto não deve ser repetida automaticamente. [PENDENTE-CODIGO]
+- A distribuição deve usar o link do artigo, título, síntese e capa OG do HTML publicado, preferindo retrato JPEG no Instagram e horizontal no Facebook e Threads. A legenda de foto deve conservar o link. [64b4d1b]
+- O ensaio deve isolar rede, conta e itens fictícios, separar simulação de envio real, vedar custos, proteger credenciais e impedir disparo em cadeia. [64b4d1b]
+- Cada envio real de teste exige identificação do destino e rota de remoção. Deve registrar o ID retornado, conferir conteúdo, testar alteração e renovação, remover somente os itens criados e verificar a ausência. Mutação com resultado incerto não deve ser repetida automaticamente. [64b4d1b]
