@@ -81,17 +81,52 @@ class SocialIntegration
     puts "ensaio=facebook post=#{feed} edicao=ok"
   end
 
+  # Aguarda a edição nativa no Instagram, confirmando a legenda no mesmo ID.
+  def check_native_edit(id, post)
+    32.times do
+      sleep 6
+      caption = @api.call(:get, id, fields: "caption")["caption"].to_s
+      next unless caption.include?("EDITADO - ") && caption.include?(post.fetch("title"))
+      check_media(id, post)
+      puts "ensaio=instagram id=#{id} edicao_nativa=ok"
+      return
+    end
+    raise "edit_timeout"
+  end
+
+  # O token de teste do Threads pode permitir publicação sem exclusão.
+  # Só aceita a remoção assistida se a própria API comprovar a saída da lista.
+  def remove_created(id)
+    deleted = @api.call(:delete, id)
+    raise "delete_unconfirmed" unless deleted["success"] == true || deleted["deleted_id"].to_s == id
+    puts "ensaio=#{@network} removido=#{id}"
+  rescue RuntimeError => e
+    raise unless @network == "threads" && e.message == "http_403_10"
+    puts "ensaio=threads exclusao_api=negada aguardando_exclusao_nativa=#{id}"
+    seen = false
+    32.times do
+      if recent.any? { |item| item["id"] == id }
+        seen = true
+      elsif seen
+        puts "ensaio=threads ausente_na_lista=#{id}"
+        return
+      end
+      sleep 6
+    end
+    raise "manual_cleanup_required"
+  end
+
   # Sempre tenta remover o objeto criado na própria chamada. Jamais repete uma mutação.
-  def cycle(post)
+  def cycle(post, native_edit: false)
+    raise "invalid_network" if native_edit && @network != "instagram"
     id = @publisher.publish(post)
     begin
       puts "ensaio=#{@network} publicado=#{id}"
       check_media(id, post)
       edit_facebook(post) if @network == "facebook"
+      check_native_edit(id, post) if native_edit
     ensure
-      deleted = @api.call(:delete, id)
-      raise "delete_unconfirmed" unless deleted["success"] == true || deleted["deleted_id"].to_s == id
-      puts "ensaio=#{@network} removido=#{id}"
+      remove_created(id)
       absent = [1, 3, 6, 12].any? do |delay|
         sleep delay
         recent.none? { |item| item["id"] == id }
@@ -110,8 +145,9 @@ if $PROGRAM_NAME == __FILE__
     trial.preflight
     if ENV.fetch("SOCIAL_MODE") == "cycle"
       phase = ENV.fetch("SOCIAL_PHASE")
-      phases = phase == "all" ? %w[1 2 3] : [phase]
-      phases.map { |v| trial.article(v) }.each { |post| trial.cycle(post) }
+      raise "one_at_a_time" if network == "threads" && phase == "all"
+      phases = phase == "all" ? %w[1 2 3] : [phase == "edit" ? "2" : phase]
+      phases.map { |v| trial.article(v) }.each { |post| trial.cycle(post, native_edit: phase == "edit") }
     end
   rescue StandardError => e
     code = e.instance_of?(RuntimeError) && /\A[a-z0-9_]+\z/.match?(e.message) ? e.message : e.class.name
