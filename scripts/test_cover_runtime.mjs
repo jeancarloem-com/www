@@ -1,3 +1,7 @@
+/**
+ * JeanCarloEM — https://www.jeancarloem.com | https://github.com/sitiojeancarloem/www
+ * MPL-2.0 https://mozilla.org/MPL/2.0/ — sem garantia. RCFs/carregamento-progressivo.md
+ */
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { readFile, readdir } from 'node:fs/promises';
@@ -91,13 +95,14 @@ const addConsentState = (page) => page.addInitScript(() => {
 	localStorage.setItem('silktideCookieChoice_obrigat_rios', 'true');
 });
 
-const waitForStableBackdropComposition = async (page, previousCompositions = 0) => {
+/** Mede o estado no mesmo frame que comprova a estabilidade após a composição. */
+const waitForStableBackdropComposition = async (page, previousCompositions = 0, measureResize = false) => {
 	await page.waitForFunction((previous) => {
 		const deck = document.querySelector('[data-jcem-title-bars]');
 		return deck?.getAttribute('data-jcem-backdrop-composed') === 'true' &&
 			Number(deck?.getAttribute('data-jcem-backdrop-compositions') || 0) > previous;
 	}, previousCompositions);
-	const stable = await page.evaluate(async (previous) => {
+	const stable = await page.evaluate(async ({ previous, measureResize }) => {
 		let stableFrames = 0;
 		let lastCompositions = -1;
 		for (let frame = 0; frame < 24; frame += 1) {
@@ -109,11 +114,32 @@ const waitForStableBackdropComposition = async (page, previousCompositions = 0) 
 				? stableFrames + 1
 				: 0;
 			lastCompositions = compositions;
-			if (stableFrames >= 3) return true;
+			if (stableFrames < 3) continue;
+			if (!measureResize) return true;
+
+			// Um novo ResizeObserver pode invalidar o deck entre duas chamadas do Playwright.
+			const rect = (node) => node?.getBoundingClientRect().toJSON();
+			const materialStyle = getComputedStyle(deck);
+			return {
+				stage: rect(document.querySelector('.jcem-featured-image__stage')),
+				article: rect(document.querySelector('article.page .page__inner-wrap')),
+				masthead: rect(document.querySelector('.masthead')),
+				upperBar: rect(document.querySelector('[data-jcem-title-bar="upper"]')),
+				lowerBar: rect(document.querySelector('[data-jcem-title-bar="lower"]')),
+				materialBackground: materialStyle.backgroundImage,
+				materialBackgroundColor: materialStyle.backgroundColor,
+				materialBackdropFilter: materialStyle.backdropFilter || materialStyle.webkitBackdropFilter || '',
+				backdropComposed: deck.getAttribute('data-jcem-backdrop-composed'),
+				backdropCompositions: compositions,
+				backdropFilterInline: deck.style.getPropertyValue('backdrop-filter') || deck.style.getPropertyValue('-webkit-backdrop-filter'),
+				duplicateCoverInDeck: deck.querySelectorAll('img, .jcem-featured-image__stage, .page__hero, [style*="background-image"]').length,
+				overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+			};
 		}
 		return false;
-	}, previousCompositions);
-	assert.equal(stable, true, 'recomposição do backdrop não estabilizou em 24 frames');
+	}, { previous: previousCompositions, measureResize });
+	assert.ok(stable, 'recomposição do backdrop não estabilizou em 24 frames');
+	return stable;
 };
 
 const meanPixelDifference = async (left, right) => {
@@ -387,27 +413,7 @@ try {
 	for (const [width, height] of [[360, 800], [480, 800], [768, 1024], [1024, 768], [1280, 720]]) {
 		const previousCompositions = Number(await page.locator('[data-jcem-title-bars]').getAttribute('data-jcem-backdrop-compositions'));
 		await page.setViewportSize({ width, height });
-		await waitForStableBackdropComposition(page, previousCompositions);
-		const resized = await page.evaluate(() => {
-			const rect = (node) => node?.getBoundingClientRect().toJSON();
-			const deck = document.querySelector('[data-jcem-title-bars]');
-			const materialStyle = deck ? getComputedStyle(deck) : null;
-			return {
-				stage: rect(document.querySelector('.jcem-featured-image__stage')),
-				article: rect(document.querySelector('article.page .page__inner-wrap')),
-				masthead: rect(document.querySelector('.masthead')),
-				upperBar: rect(document.querySelector('[data-jcem-title-bar="upper"]')),
-				lowerBar: rect(document.querySelector('[data-jcem-title-bar="lower"]')),
-				materialBackground: materialStyle?.backgroundImage || '',
-				materialBackgroundColor: materialStyle?.backgroundColor || '',
-				materialBackdropFilter: materialStyle?.backdropFilter || materialStyle?.webkitBackdropFilter || '',
-				backdropComposed: deck?.getAttribute('data-jcem-backdrop-composed') || '',
-				backdropCompositions: Number(deck?.getAttribute('data-jcem-backdrop-compositions') || 0),
-				backdropFilterInline: deck?.style.getPropertyValue('backdrop-filter') || deck?.style.getPropertyValue('-webkit-backdrop-filter') || '',
-				duplicateCoverInDeck: deck?.querySelectorAll('img, .jcem-featured-image__stage, .page__hero, [style*="background-image"]').length || 0,
-				overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-			};
-		});
+		const resized = await waitForStableBackdropComposition(page, previousCompositions, true);
 		assert.ok(
 			Math.abs(resized.stage.left - resized.article.left) <= 0.51 &&
 			Math.abs(resized.stage.right - resized.article.right) <= 0.51 &&

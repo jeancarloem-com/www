@@ -1,4 +1,6 @@
 # frozen_string_literal: true
+# JeanCarloEM — https://www.jeancarloem.com | https://github.com/sitiojeancarloem/www
+# MPL-2.0 https://mozilla.org/MPL/2.0/ — sem garantia. RCF: RCFs/carregamento-progressivo.md.
 
 require_relative "jekyll_compat"
 require "jekyll"
@@ -66,11 +68,23 @@ assert(path_meta["aspect_ratio_css"] == "1200 / 630", "metadata declarado nao lo
 responsive_path = File.join(ROOT, "_data", "jcem_responsive_images.json")
 responsive_data = JSON.parse(File.binread(responsive_path))
 responsive_config = JSON.parse(File.binread(File.join(ROOT, "config", "responsive-images.json")))
-responsive_config.fetch("assets").each do |definition|
+# A chave publicada e o original podem diferir, como no Hero de Uber.
+# Conferir o conjunto inteiro impede que uma troca ou duplicação passe pela contagem.
+definitions = responsive_config.fetch("assets")
+canonicals = definitions.map { |asset| asset.fetch("canonical") }
+catalog = responsive_data.fetch("assets")
+assert(canonicals.size >= 12, "perda de cobertura das doze imagens responsivas existentes")
+assert(canonicals.uniq == canonicals, "chave canonica responsiva duplicada")
+assert(canonicals.sort == catalog.keys.sort, "catalogo responsivo divergente da configuracao")
+definitions.each do |definition|
   assert(!definition.fetch("source").include?("/responsive/"), "variante nao pode servir de origem")
   assert(definition.fetch("sourceSha256").match?(/\A[0-9a-f]{64}\z/), "hash declarado invalido")
   assert(definition.fetch("sourceBytes").positive?, "tamanho declarado invalido")
   assert(definition.fetch("sourceCommit").match?(/\A[0-9a-f]{40}\z/), "commit declarado invalido")
+  entry = catalog.fetch(definition.fetch("canonical"))
+  expected = definition.values_at("source", "sourceSha256", "sourceBytes", "sourceCommit")
+  actual = entry.values_at("source", "source_sha256", "source_bytes", "source_commit")
+  assert(actual == expected, "procedencia responsiva divergente para #{definition.fetch('id')}")
 end
 responsive_assets = {}
 responsive_data.fetch("assets").each do |canonical, definition|
@@ -82,7 +96,6 @@ responsive_data.fetch("assets").each do |canonical, definition|
   Jcem::AssetMetadata.asset_lookup_keys(canonical).each { |key| responsive_assets[key] = metadata }
 end
 Jcem::AssetMetadata.attach_responsive_variants!(responsive_assets, responsive_data)
-assert(responsive_data.fetch("assets").size == 11, "catalogo responsivo deve cobrir onze imagens de card ou thumbnail")
 
 responsive_data.fetch("assets").each do |canonical, definition|
   source = File.join(ROOT, definition.fetch("source"))
@@ -96,11 +109,12 @@ responsive_data.fetch("assets").each do |canonical, definition|
   )
   variants = metadata.fetch("variants")
   assert(variants.size >= 2, "variantes insuficientes para #{canonical}")
-  assert(variants.map { |variant| variant.fetch("width") } == variants.map { |variant| variant.fetch("width") }.sort,
-         "variantes fora de ordem para #{canonical}")
+  widths = variants.map { |variant| variant.fetch("width") }
+  assert(widths == widths.sort.uniq, "larguras duplicadas ou fora de ordem para #{canonical}")
   variants.each do |variant|
     file = File.join(ROOT, variant.fetch("path").delete_prefix("/"))
     assert(File.file?(file) && File.size(file).positive?, "variante ausente para #{canonical}: #{file}")
+    assert(File.size(file) == variant.fetch("byte_size"), "tamanho divergente para #{file}")
     measured = Jcem::AssetMetadata.build_metadata(file, variant.fetch("path"))
     assert(measured["width"] == variant["width"] && measured["height"] == variant["height"],
            "dimensoes responsivas divergentes para #{canonical}")

@@ -1,7 +1,8 @@
 /**
- * Fonte: https://github.com/sitiojeancarloem/blog
+ * Fonte: https://github.com/sitiojeancarloem/www
  * Autor: Jean Carlo EM — https://www.jeancarloem.com
  * Licença: MPL-2.0 — https://mozilla.org/MPL/2.0/
+ * Contrato: RCFs/impressao-ieee.md
  */
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -89,15 +90,26 @@ try {
 			const context = await browser.newContext(options);
 			const page = await context.newPage();
 			await page.addInitScript(() => {
+				// A resposta do Playwright pode chegar depois do primeiro idle.
+				// Registrar os limites no navegador, antes dos scripts da página.
+				window.printCriticalCounts = [];
+				const recordPrintStyles = () => {
+					window.printCriticalCounts.push(
+						document.querySelectorAll('link[data-jcem-print-stylesheet]').length,
+					);
+				};
+				document.addEventListener('DOMContentLoaded', recordPrintStyles, { once: true });
+				window.addEventListener('load', recordPrintStyles, { once: true });
 				localStorage.setItem('silktideCookieBanner_InitialChoice', '1');
 				localStorage.setItem('silktideCookieChoice_obrigat_rios', 'true');
 			});
 			await page.goto(`http://127.0.0.1:${port}${articlePath}`, {
 				waitUntil: 'domcontentloaded',
 			});
-			assert.equal(
-				await page.locator('link[data-jcem-print-stylesheet]').count(),
-				0,
+			await page.waitForLoadState('load');
+			assert.deepEqual(
+				await page.evaluate(() => window.printCriticalCounts),
+				[0, 0],
 				`${label} ${articlePath}: CSS de impressão entrou no caminho crítico`,
 			);
 			await page.waitForFunction(

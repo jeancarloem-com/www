@@ -1,5 +1,25 @@
 {
   "assets": {
+    "/assets/images/doacoes/doacao-que-aquece-coracoes.webp": {
+      "autoFullWidth": false,
+      "evidence": {
+        "edgeDensity": 0.032938,
+        "entropy": 5.164038,
+        "text": false,
+        "visual": false
+      },
+      "geometry": {
+        "aspectRatio": 2.570332,
+        "eligible": true,
+        "maximumHeightMm": 82.2325,
+        "projectedHeightMm": 70.55702,
+        "usableHeightMm": 234.95
+      },
+      "height": 782,
+      "reason": "information-density-insufficient",
+      "sourceHash": "cc414db409183c30967156ef1836b830c0abb81be60a2fd61f571c488a85d8ad",
+      "width": 2010
+    },
     "/assets/images/fixtures/covers/triptych-central.svg": {
       "autoFullWidth": false,
       "evidence": {
@@ -612,6 +632,26 @@
       "reason": "geometry-rejected",
       "sourceHash": "9e529c1661c96d98da540ecfd57855b0d7dcb419637771fe62de80b594d2ac12",
       "width": 1200
+    },
+    "/assets/images/responsive/anuncie-uber/anuncie-uber-1920w.webp": {
+      "autoFullWidth": false,
+      "evidence": {
+        "edgeDensity": 0.059686,
+        "entropy": 5.779051,
+        "text": false,
+        "visual": false
+      },
+      "geometry": {
+        "aspectRatio": 2.570281,
+        "eligible": true,
+        "maximumHeightMm": 82.2325,
+        "projectedHeightMm": 70.55843,
+        "usableHeightMm": 234.95
+      },
+      "height": 747,
+      "reason": "information-density-insufficient",
+      "sourceHash": "9701eba4d49316fef686ba6112c96be1165a700b83b26ed8bfdaa4cc8c9bdf98",
+      "width": 1920
     }
   },
   "classifierKey": "0e3e2152600c75969013291d72134569a86774e25a148fa0e6e53a0caf165698",
