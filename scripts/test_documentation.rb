@@ -203,4 +203,12 @@ assert(File.file?(File.join(ROOT, print_illustration)), "ilustração de figura 
 end
 assert(readme.include?("11 modelos concretos"), "README não reflete o inventário completo de blockquotes")
 
+guide = "docs/MODO-DE-USO-HOME-E-EXEMPLOS.md"
+verify_local_links(guide)
+home = YAML.safe_load_file("_data/home.yml")
+example = YAML.safe_load(read(guide)[/~~~yaml\n(.*?)~~~\n/m, 1])
+assert(home.fetch("featured") == example.fetch("featured"), "curadoria do exemplo divergente")
+assert(example.fetch("projects").all? { |item| home.fetch("projects").include?(item) }, "projeto do guia divergente")
+assert(home.fetch("projects").map { |project| project.fetch("url") }.uniq.size == home.fetch("projects").size, "projeto repetido")
+assert(read("_pages/demo.md").include?(read(guide)[/<script type="text\/x-sitemath">\n(.*?)<\/script>/m, 1]), "exemplo SiteMath divergente")
 puts "documentation=ok covers=#{cover_visuals.length} quotes=#{quote_config.fetch("models").length} manifests=2"

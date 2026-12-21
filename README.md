@@ -12,6 +12,7 @@ Os artigos em desenvolvimento estão no repositório privado [https://github.com
 
 | Guia                                                                   | Aplicação real                                                                                                                  |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| [Home e exemplos](docs/MODO-DE-USO-HOME-E-EXEMPLOS.md) | Selecionar destaques, configurar projetos, diagramar seções, inserir cálculos e realçar código. |
 | [COVER e Hero](docs/MODO-DE-USO-COVER-E-HERO.md)                       | Configurar os dez comportamentos visuais de imagem destacada, composição tripla, aliases, enquadramento, Hero e fontes sociais. |
 | [Blockquote](docs/MODO-DE-USO-BLOCKQUOTE.md)                           | Escrever citações e selecionar os 11 modelos concretos, aliases, accents, ícones, acessibilidade e impressão.                   |
 | [Leitura acessível e TTS](docs/MODO-DE-USO-LEITURA-ACESSIVEL-E-TTS.md) | Declarar tabelas Markdown com IAL/caption, idiomas, pronúncia, referências faladas e alternativas para imagens e gráficos.                      |
