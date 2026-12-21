@@ -66,6 +66,8 @@ jobs:
       - name: Resolve publication context
         id: context
         env:
+          REQUESTED_REF: ${{ inputs.publication_ref }}
+          REQUESTED_COMMIT: ${{ inputs.commit }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: bash
         run: |
@@ -110,8 +112,8 @@ jobs:
             exit 0
           fi
 
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.publication_ref }}" ]; then
-            emit_publication_context "${{ inputs.publication_ref }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "$REQUESTED_REF" ]; then
+            emit_publication_context "$REQUESTED_REF"
             exit 0
           fi
 
@@ -132,7 +134,7 @@ jobs:
           git fetch --all --prune
 
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            source_commit="${{ inputs.commit }}"
+            source_commit="$REQUESTED_COMMIT"
             if [ -z "$source_commit" ]; then
               source_commit="${{ github.sha }}"
             fi

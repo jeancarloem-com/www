@@ -13,7 +13,11 @@ paths = sorted(site.rglob("*"))
 for page in ("index.html", "demo/index.html", "doe/index.html", "feed.xml"):
     if not (site / page).is_file():
         raise ValueError(page)
-with ZipFile(archive.with_suffix(".part"), "x") as output:
+from tempfile import NamedTemporaryFile
+
+with NamedTemporaryFile(dir=archive.parent, suffix=".part", delete=False) as temporary:
+    staged = Path(temporary.name)
+with ZipFile(staged, "w") as output:
     for path in paths:
         relative = path.relative_to(site)
         if path.resolve() != path or any(p.startswith(".") for p in relative.parts):
@@ -26,5 +30,5 @@ with ZipFile(archive.with_suffix(".part"), "x") as output:
         info.create_system = 3
         info.external_attr = 0o100644 << 16
         output.writestr(info, path.read_bytes(), compress_type=ZIP_DEFLATED)
-archive.with_suffix(".part").replace(archive)
+staged.replace(archive)
 print("blog.zip", archive.stat().st_size)
