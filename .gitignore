@@ -519,3 +519,9 @@ Thumbs.db
 !/.ia.rules/hooks/
 !/.ia.rules/hooks/package.json
 !/.ia.rules/hooks/publish.js
+*.psd
+*.ai
+!/assets/data/anexos/anuncios/uber/modelo-adesivo-11x5.ai
+!/assets/data/anexos/anuncios/uber/modelo-adesivo-11x5.psd
+!/assets/data/anexos/anuncios/uber/modelo-adesivo-18x5.ai
+!/assets/data/anexos/anuncios/uber/modelo-adesivo-18x5.psd
