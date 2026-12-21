@@ -7,6 +7,7 @@ require "open3"
 require "tmpdir"
 require_relative "social_metadata"
 require_relative "social_publish"
+require_relative "social_integration"
 
 # A rede simulada observa os pedidos efetivos do publicador e nunca constrói SocialAPI.
 class SocialRecorder
@@ -134,10 +135,33 @@ def exercise(network, posts)
   puts "simulacao=#{network} versoes=3 destinos_texto_link=ok chamadas_externas=0"
 end
 
+# Uma falha na leitura da mídia ainda exige exclusão do único ID criado.
+def check_cleanup(post)
+  removed = []
+  api = lambda do |method, path, _fields = {}|
+    case [method, path]
+    when [:get, "me"] then { "username" => "jeancarloem", "id" => "42" }
+    when [:get, "42/photos"] then { "data" => [{ "id" => "99", "name" => "Outra foto" }] }
+    when [:post, "42/photos"] then { "id" => "100" }
+    when [:get, "100"] then raise "read_failed"
+    when [:delete, "100"]
+      removed << path
+      { "success" => true }
+    else raise "unexpected_call"
+    end
+  end
+  trial = SocialIntegration.new("facebook", api, "42")
+  trial.preflight
+  expect_error("invalid_phase") { trial.article("4") }
+  expect_error("read_failed") { trial.cycle(post) }
+  raise "exclusão imprecisa" unless removed == ["100"]
+end
+
 networks = ARGV.empty? ? SocialPublisher::ACCOUNT.keys : ARGV
 FileUtils.mkdir_p("tmp")
 temporary = Dir.mktmpdir("social-", File.realpath("tmp")) do |root|
   posts = fixtures(root)
+  check_cleanup(posts.first) if networks.include?("facebook")
   networks.each { |network| exercise(network, posts) }
   root
 end

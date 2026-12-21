@@ -20,7 +20,10 @@ class SocialIntegration
   def preflight
     @owner = @publisher.verify_account!
     puts "ensaio=#{@network} identidade=ok"
-    raise "pending_test" if recent.any? { |item| item.values.any? { |v| v.to_s.include?("/p/ensaio-og-151-") } }
+    pending = recent.any? do |item|
+      item.values.any? { |v| v.to_s.include?("/ensaios/ensaio-og-151-") || v.to_s.include?("TESTE TEMPORÁRIO • Observatório de papel") }
+    end
+    raise "pending_test" if pending
     puts "ensaio=#{@network} lista=ok pendentes=0"
   end
 
@@ -34,7 +37,7 @@ class SocialIntegration
   # Origem pública fixa e sem credencial. Qualquer redirecionamento impede o teste.
   def article(phase)
     raise "invalid_phase" unless %w[1 2 3].include?(phase)
-    url = "https://www.jeancarloem.com/p/ensaio-og-151-#{phase}/"
+    url = "https://www.jeancarloem.com/ensaios/ensaio-og-151-#{phase}/"
     page = Net::HTTP.get_response(URI(url))
     raise "unavailable" unless page.code == "200"
     html = page.body.force_encoding("UTF-8")
@@ -89,11 +92,11 @@ class SocialIntegration
       deleted = @api.call(:delete, id)
       raise "delete_unconfirmed" unless deleted["success"] == true || deleted["deleted_id"].to_s == id
       puts "ensaio=#{@network} removido=#{id}"
-      [1, 3, 6, 12].each do |delay|
+      absent = [1, 3, 6, 12].any? do |delay|
         sleep delay
-        break unless recent.any? { |item| item["id"] == id }
+        recent.none? { |item| item["id"] == id }
       end
-      raise "still_present" if recent.any? { |item| item["id"] == id }
+      raise "still_present" unless absent
       puts "ensaio=#{@network} ausente=#{id}"
     end
   end

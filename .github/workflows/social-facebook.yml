@@ -38,7 +38,7 @@ jobs:
           network: facebook
 
   integration:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/dev' && (inputs.mode == 'preflight' || inputs.mode == 'cycle')
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/dev' && (inputs.mode == 'preflight' || inputs.mode == 'cycle' || inputs.mode == 'publish')
     environment: social-integracao
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -49,6 +49,7 @@ jobs:
       META_GRAPH_VERSION: v27.0
       SOCIAL_MODE: ${{ inputs.mode }}
       SOCIAL_PHASE: ${{ inputs.phase }}
+      POSTS_JSON: ${{ inputs.posts_json }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -57,10 +58,16 @@ jobs:
         env:
           SOCIAL_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
           SOCIAL_ID: ${{ vars.FACEBOOK_PAGE_ID }}
-        run: ruby scripts/social_integration.rb facebook
+        run: |
+          if [ "$SOCIAL_MODE" = publish ]; then
+            mkdir -p social-state
+            ruby scripts/social_publish.rb facebook
+          else
+            ruby scripts/social_integration.rb facebook
+          fi
 
   publish:
-    if: github.event_name == 'repository_dispatch' || inputs.mode == 'publish'
+    if: github.event_name == 'repository_dispatch' || (inputs.mode == 'publish' && github.ref != 'refs/heads/dev')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     concurrency:
