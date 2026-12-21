@@ -377,7 +377,7 @@ dependencias=FT-132
 issue_id=github:jeancarloem-com/www#6
 issue_repo=jeancarloem-com/www
 issue_number=6
-issue_state=em_desenvolvimento
+issue_state=corrigida
 release=1.0.1
 
 FT-134|nome=Contrato de Hero e slideshow|escopo=tecnico|tipo=implementacao_normativa|status=concluida|autorizacao=humana|criado_em=2026-12-21T02:16:00.134Z
