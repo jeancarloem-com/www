@@ -11,3 +11,5 @@ Base original e vigente em 00a9083240. O índice RCF direciona build, Actions e 
 1. FT-150 especifica critérios de aceitação no contrato vigente, sem duplicar a geração de imagens.
 2. [FT-151](FT-151.md) aplica o contrato aos workflows, testa as variantes e registra resultados por destino. Executar sob AGENTS.md e regras de publicação, rastreabilidade e segurança. LocalWorker limitado a análises locais sem credenciais.
 3. Aceite global depende das evidências reais, distinção de simulações e bloqueios, custo zero, limpeza verificada, commits e push.
+
+Contrato validado por `npm run agent:rcf:trace -- validate` (735 entradas, 676 linhas materiais). Uma leitura do mesmo módulo, de 5.203 para 5.959 bytes, acréscimo estimado de 189 tokens para isolar os testes e explicitar a limpeza. Mantidos os requisitos anteriores e o índice. Um módulo separado acrescentaria navegação sem eliminar a leitura do contrato de publicação.

@@ -9596,6 +9596,48 @@
     },
     {
       "artifacts": [
+        "scripts/social_publish.rb",
+        "scripts/test_social_publish.rb"
+      ],
+      "commit": "",
+      "ft": "FT-151",
+      "id": "e220d67787a104d76c83f03b",
+      "line": 53,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "ce7f0e47efeb361185e86550b9c71e3e6b8b6203d78876b10a569680c8b6a67c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/social_publish.rb",
+        "scripts/test_social_publish.rb"
+      ],
+      "commit": "",
+      "ft": "FT-151",
+      "id": "a210e6bbe2ac40fa3041d7f9",
+      "line": 54,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "0194f88655361a96fc1e0b63043d9b134710444f37f229c86b003346425d3811",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/social_publish.rb",
+        "scripts/test_social_publish.rb"
+      ],
+      "commit": "",
+      "ft": "FT-151",
+      "id": "e4929d59d7dc9ad3b0be0a64",
+      "line": 55,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "d6789685771209929dd730c970792f39df3b56a27187141bed857d15f40ebbe4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "_data/uber_campaign.json",
         "_pages/anuncie-uber-contrato.html",
         "_pages/anuncie-uber.html",
