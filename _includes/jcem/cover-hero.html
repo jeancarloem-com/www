@@ -1,4 +1,5 @@
-{% assign hero = page.jcem_cover.hero %}
+{% assign hero_source = include.source | default: page %}
+{% assign hero = hero_source.jcem_cover.hero %}
 {% if hero %}
   <div class="jcem-cover__useful" data-jcem-cover-useful>
     <div class="jcem-cover__hero jcem-cover__hero--{{ hero.zone }} jcem-cover__hero--align-{{ hero.align }} jcem-cover__hero--valign-{{ hero.valign }} jcem-cover__hero--protection-{{ hero.protection }}" data-jcem-cover-hero data-jcem-hero-zone="{{ hero.zone }}">

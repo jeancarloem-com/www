@@ -325,6 +325,19 @@ const bindJcemLoadingProgress = () => {
         completeDom();
     }
 };
+document.querySelectorAll('img[data-jcem-logo-fallback]').forEach(image => {
+    const restore = () => {
+        const fallback = image.dataset.jcemLogoFallback;
+        if (!fallback)
+            return;
+        delete image.dataset.jcemLogoFallback;
+        image.src = fallback;
+    };
+    if (image.complete && !image.naturalWidth)
+        restore();
+    else
+        image.addEventListener('error', restore, { once: true });
+});
 const bindJcemLegacyHeroLayout = () => {
     var _a;
     const hero = document.querySelector('[data-jcem-legacy-hero]');

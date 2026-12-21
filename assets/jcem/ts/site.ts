@@ -416,6 +416,18 @@ const bindJcemLoadingProgress = (): void => {
 
 type JcemSkeletonState = 'loading' | 'loaded' | 'error';
 
+// Preserva a identidade quando o servidor da marca estiver indisponível.
+document.querySelectorAll<HTMLImageElement>('img[data-jcem-logo-fallback]').forEach(image => {
+	const restore = () => {
+		const fallback = image.dataset.jcemLogoFallback;
+		if (!fallback) return;
+		delete image.dataset.jcemLogoFallback;
+		image.src = fallback;
+	};
+	if (image.complete && !image.naturalWidth) restore();
+	else image.addEventListener('error', restore, { once: true });
+});
+
 const bindJcemLegacyHeroLayout = (): void => {
 	const hero = document.querySelector<HTMLElement>('[data-jcem-legacy-hero]');
 	const image = hero?.querySelector<HTMLImageElement>('.page__hero-image, img');

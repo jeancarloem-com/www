@@ -541,6 +541,8 @@ aside {
 		0 0 0.24rem rgba(0, 0, 0, 0.5);
 
 	h1 {
+		min-inline-size: 0;
+		overflow-wrap: anywhere;
 		margin: 0;
 		border: 0;
 		box-shadow: none;
@@ -700,6 +702,18 @@ aside {
 
 .jcem-date-flag--updated {
 	background-image: url('/assets/jcem/img/flagVermelho.svg');
+}
+
+// Escala relativa à preferência do leitor. Não interfere no perfil impresso.
+@media screen {
+	html:root {
+		font-size: clamp(100%, calc(90% + .45vw), 118.75%);
+	}
+}
+
+// O bitmap útil acompanha a largura real do artigo. A superfície continua full bleed.
+.jcem-featured-image--wide .jcem-featured-image__stage[data-jcem-shared-zone] {
+	--jcem-standard-cover-height: calc(var(--jcem-article-zone-width) / (var(--jcem-asset-aspect-ratio)));
 }
 
 .main_jcem_wrapper {

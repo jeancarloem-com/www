@@ -615,10 +615,12 @@ try {
 			await page.setViewportSize({ width, height });
 			await page.goto(`http://127.0.0.1:${port}${route}`, { waitUntil: 'load' });
 			const wideRoute = await page.evaluate(() => {
+				const bitmap = document.querySelector('[data-jcem-shared-zone] img');
 				const rect = (selector) => document.querySelector(selector)?.getBoundingClientRect().toJSON();
 				const stage = document.querySelector('.jcem-featured-image__stage');
 				const deck = document.querySelector('[data-jcem-title-bars]');
 				return {
+					bitmap: bitmap?.getBoundingClientRect().toJSON(),
 					mode: document.querySelector('.jcem-featured-image')?.getAttribute('data-jcem-legacy-wide-scope') || '',
 					stage: rect('.jcem-featured-image__stage'),
 					article: rect('article.page .page__inner-wrap'),
@@ -628,6 +630,10 @@ try {
 					sharedHeader: Boolean(stage?.closest('.jcem-post-header') && stage?.closest('.jcem-post-header') === deck?.closest('.jcem-post-header')),
 				};
 			});
+			if (route.includes('salvacao-importa')) assert.ok(wideRoute.bitmap);
+			if (wideRoute.bitmap) for (const edge of ['left', 'right']) {
+				assert.ok(Math.abs(wideRoute.bitmap[edge] - wideRoute.deck[edge]) <= .51, JSON.stringify(wideRoute));
+			}
 			assert.equal(wideRoute.mode, 'window', `publicação wide reclassificada em ${route} ${width}x${height}: ${JSON.stringify(wideRoute)}`);
 			assert.equal(wideRoute.sharedHeader, true, `mídia e vidro pertencem a ramos distintos em ${route} ${width}x${height}: ${JSON.stringify(wideRoute)}`);
 			assert.ok(Math.abs(wideRoute.stage.width - wideRoute.viewport) <= 1 && wideRoute.stage.left < wideRoute.article.left - 1 && wideRoute.stage.right > wideRoute.article.right + 1, `COVER wide sem sangria em ${route} ${width}x${height}: ${JSON.stringify(wideRoute)}`);
