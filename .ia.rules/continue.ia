@@ -320,7 +320,7 @@ origem=.ia.rules/state/requests/FT-121/issue-1.json
 contexto=.ia.rules/state/contexts/FT-121/FT-122.md
 dependencias=FT-121
 
-FT-123|nome=Implementação e validação de SiteMath|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.123Z
+FT-123|nome=Implementação e validação de SiteMath|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.123Z
 origem=.ia.rules/state/requests/FT-121/issue-1.json
 contexto=.ia.rules/state/contexts/FT-121/FT-123.md
 dependencias=FT-122
@@ -380,7 +380,7 @@ origem=.ia.rules/state/requests/FT-121/issue-7.json
 contexto=.ia.rules/state/contexts/FT-121/FT-134.md
 dependencias=FT-121
 
-FT-135|nome=Implementação e validação de Hero e slideshow|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.135Z
+FT-135|nome=Implementação e validação de Hero e slideshow|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.135Z
 origem=.ia.rules/state/requests/FT-121/issue-7.json
 contexto=.ia.rules/state/contexts/FT-121/FT-135.md
 dependencias=FT-134,FT-129
@@ -390,7 +390,7 @@ origem=.ia.rules/state/requests/FT-121/issue-8.json
 contexto=.ia.rules/state/contexts/FT-121/FT-136.md
 dependencias=FT-121
 
-FT-137|nome=Implementação e validação de Home modular|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.137Z
+FT-137|nome=Implementação e validação de Home modular|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.137Z
 origem=.ia.rules/state/requests/FT-121/issue-8.json
 contexto=.ia.rules/state/contexts/FT-121/FT-137.md
 dependencias=FT-136,FT-135
@@ -400,7 +400,7 @@ origem=.ia.rules/state/requests/FT-121/issue-9.json
 contexto=.ia.rules/state/contexts/FT-121/FT-138.md
 dependencias=FT-121
 
-FT-139|nome=Implementação e validação de Guia de uso|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.139Z
+FT-139|nome=Implementação e validação de Guia de uso|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.139Z
 origem=.ia.rules/state/requests/FT-121/issue-9.json
 contexto=.ia.rules/state/contexts/FT-121/FT-139.md
 dependencias=FT-138
@@ -420,7 +420,7 @@ origem=.ia.rules/state/requests/FT-121/issue-11.json
 contexto=.ia.rules/state/contexts/FT-121/FT-142.md
 dependencias=FT-121
 
-FT-143|nome=Implementação e validação de Temml|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.143Z
+FT-143|nome=Implementação e validação de Temml|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.143Z
 origem=.ia.rules/state/requests/FT-121/issue-11.json
 contexto=.ia.rules/state/contexts/FT-121/FT-143.md
 dependencias=FT-142,FT-141
@@ -440,17 +440,17 @@ origem=.ia.rules/state/requests/FT-121/issue-13.json
 contexto=.ia.rules/state/contexts/FT-121/FT-146.md
 dependencias=FT-121
 
-FT-147|nome=Implementação e validação de Avaliação de Tabulator|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T02:16:00.147Z
+FT-147|nome=Implementação e validação de Avaliação de Tabulator|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.147Z
 origem=.ia.rules/state/requests/FT-121/issue-13.json
 contexto=.ia.rules/state/contexts/FT-121/FT-147.md
 dependencias=FT-146,FT-127,FT-141
 
-FT-148|nome=Norma de recomposição de capas|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T05:02:52.630Z
+FT-148|nome=Norma de recomposição de capas|escopo=tecnico|tipo=implementacao_normativa|status=concluida|autorizacao=humana|criado_em=2026-12-21T05:02:52.630Z
 origem=.ia.rules/state/contexts/FT-121/master.md
 contexto=.ia.rules/state/contexts/FT-121/master.md
 dependencias=FT-134
 
-FT-149|nome=Composição e verificação de capas|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=humana|criado_em=2026-12-21T05:02:52.631Z
+FT-149|nome=Composição e verificação de capas|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T05:02:52.631Z
 origem=.ia.rules/state/contexts/FT-121/master.md
 contexto=.ia.rules/state/contexts/FT-121/master.md
 dependencias=FT-148

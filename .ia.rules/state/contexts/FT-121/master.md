@@ -48,3 +48,5 @@ O desenvolvedor rejeitou a duplicação com faixas na amostra de Doações (SHA-
 
 - FT-148, normativa, depende de FT-134. 1/2 delimitar o conflito com a composição desfocada vigente no gerador. 2/2 complementar RCF de carregamento, validar e enviar antes da autorização do código. Preservar modos do Hero, originais e overlays.
 - FT-149, código, depende de FT-148. 1/2 após autorização integrar o catálogo de matrizes e a inspeção local ao único gerador, incluindo endereços antigos. 2/2 comparar imagens, rejeitar fonte obsoleta e alteração de versão sem revisão, verificar metadados, repetição sem escrita, build e publicação. Não chamar IA nos testes ou no build.
+
+FT-148 concluída em 80b2ba89e0, agent:rcf OK (732 entradas). Aprovação humana posterior nesta conversa para FT-149 — “Sim, implementar a automação conforme o contrato”. Em execução a etapa 1/2. As implementações ímpares de FT-123 a FT-147 seguem a autorização registrada após 308e1fcfb8.
