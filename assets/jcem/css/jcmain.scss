@@ -711,11 +711,6 @@ aside {
 	}
 }
 
-// O bitmap útil acompanha a largura real do artigo. A superfície continua full bleed.
-.jcem-featured-image--wide .jcem-featured-image__stage[data-jcem-shared-zone] {
-	--jcem-standard-cover-height: calc(var(--jcem-article-zone-width) / (var(--jcem-asset-aspect-ratio)));
-}
-
 .main_jcem_wrapper {
 	--jcem-article-zone-width: max(
 		0px,

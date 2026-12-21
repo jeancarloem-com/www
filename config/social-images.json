@@ -5,7 +5,7 @@
 	"cover": { "width": 1200, "height": 630, "format": "webp", "quality": 90 },
 	"jpegQuality": 88,
 	"pngCompressionLevel": 9,
-	"peripheralBlur": 18,
+	"legacySquare": { "width": 400, "height": 400 },
 	"overlayRoot": "assets/images/overlays",
 	"license": "CC-BY-NC-SA-4.0",
 	"licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",

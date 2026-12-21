@@ -1,0 +1,256 @@
+{
+	"schema": 1,
+	"tool": "ImageGen",
+	"transparentBackground": false,
+	"assets": {
+		"assets/images/doacoes/agradecimento-original.png": {
+			"originalSha256": "a45ff4137f7ef5c2e5384c40c0a5010300713cb5f559e64f5732d0b692f035eb",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/agradecimento-doacoes-portrait.png",
+				"sha256": "9b3c9b938067381de0b961195a2d332a7d6de05a0e973a408554de51a70be977",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the two cupped hands holding one red soft heart on a warm cream background, with original illustration style and soft shadows. No text.",
+				"review": "Coração entre as duas mãos"
+			}
+		},
+		"assets/images/doacoes/doacao-que-aquece-coracoes.png": {
+			"originalSha256": "717f6cceb350c8049078448c1d5afce785bb199f930764f3375b7fefd3844530",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/doacao-que-aquece-coracoes-portrait.png",
+				"sha256": "ea202d28a0c61042a234613e894da2a1968490f4155a6472d2cfbe81f6aa5fe4",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the right hand in a navy sweater coming from the upper right, the single gold coin between its fingers poised above the slot, transparent donation box full of coins, golden heart outline and the three figures in a golden arc reflected on the floor. Preserve the rich midnight blue studio background and warm glow. Keep all of the box and the people symbol intact. No text.",
+				"review": "Cofre, moeda, mão, coração e figuras íntegros"
+			}
+		},
+		"assets/images/fixtures/covers/triptych-central.svg": {
+			"originalSha256": "bdd01b758ff479fbefb53a53c6fdea890735dc7d0229b3ef3cdfb65bd270797a",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"review": "Fixture vetorial, centro e cores preservados"
+			}
+		},
+		"assets/images/fixtures/covers/triptych-right.svg": {
+			"originalSha256": "980f74339d92200b85fc71549d0dbeb75d1237262e2ba82d52e812f5269ee719",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"review": "Fixture vetorial, centro e cores preservados"
+			}
+		},
+		"assets/images/posts/carta-aberta-hierarquia-papal-na-igreja/cover.png": {
+			"originalSha256": "579b2f4608776df7d082979984fb841a238810b4aaa2ea81511a2e28af651019",
+			"legacySquare": false,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/carta-aberta-portrait.png",
+				"sha256": "78c60ce95f49d2545aed9196d3d240b10a9937d03ba0ed289e4ab62c126af607",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the heavenly temple, open Bible with gold glow, dark stone pulpit and Adventist flame, all the exact title \"Carta aberta: a hierarquia romana na Igreja Adventista\" and subtitle \"Verdade, santificação e autoridade sob o juízo de Deus\".",
+				"review": "Templo, Bíblia, título e subtítulo"
+			},
+			"editorial": true
+		},
+		"assets/images/posts/devaneios/devaneios-grande.png": {
+			"originalSha256": "cd7641c16c67db0e40a726d4851aad431cf68c6db122623bb820b25621394933",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/devaneios-grande-portrait.png",
+				"sha256": "c3f19b2040e9ff126e8b5848017e8718b9dc13722021fab5ec54557d3af74381",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Reframe much tighter than the extremely wide original. Center the SAME recognizable smiling caricature driver with dark hair, small dog passenger, the yellow car made of a mayonnaise jar on its side labeled MAIONESE vertically, with wheels and headlight driving right. Make this car the obvious and large main subject occupying 65% width. Retain the black skyline, bright golden sky with diagonal orange rays and dark road, yellow line. Match exact illustration style of the center of the original scene.",
+				"review": "Motorista, cachorro e carro de maionese em destaque"
+			}
+		},
+		"assets/images/posts/eventos-finais/a-heranca-dos-santos.png": {
+			"originalSha256": "ab6af2485d2242a079e4da9fa80c3ef5d07d37f3bfb05550cc4820692cdf3561",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/a-heranca-dos-santos-portrait.png",
+				"sha256": "0130fb7a3a090b794b36b7b9af9421d3338bf0aeb21e4da5fcfc6a247a82c045",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the glowing city, clock, book with dove and earth marked EVENTOS FINAIS / ESPERANÇA ALÉM DO FIM, and headline \"EVENTOS FINAIS\" with \"BATE-PAPO\" badge. Keep the exact wording of the second heading and all subtitle text, set clearly within the central square. \"A herança dos santos\" and \"Terra renovada, ressurreição, 144 mil e formação do caráter.\"",
+				"review": "Livro, relógio, cidade e chamada de A herança dos santos"
+			}
+		},
+		"assets/images/posts/eventos-finais/rumo-ao-lar-viagem-dos-remidos.png": {
+			"originalSha256": "67a033fc560a384a4d664cc061a0a67a5e3a2ad697673126374eda977494dc30",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/rumo-ao-lar-viagem-dos-remidos-portrait.png",
+				"sha256": "f6666816e76cb5bd5e4256e99627c2b515060319a0cd2ccce479876ac52d9663",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the glowing city, clock, book with dove and earth marked EVENTOS FINAIS / ESPERANÇA ALÉM DO FIM, and headline \"EVENTOS FINAIS\" with \"BATE-PAPO\" badge. Keep the exact wording of the second heading and all subtitle text, set clearly within the central square. Preserve also the stream of white-robed figures on the golden road. \"Rumo ao lar\" and \"Viagem dos remidos, coroas e recompensa celestial.\" and \"Revelação, caráter e esperança diante do que foi revelado.\"",
+				"review": "Caminho dos remidos, cidade, série, título e subtítulos"
+			}
+		},
+		"assets/images/posts/recuperados/cinco-verdades-de-genesis-2-7.png": {
+			"originalSha256": "ef8417e7fc8419e338aa956d5a0cc294f0e1fc1ac50902db80b9f3380eed9695",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/cinco-verdades-genesis-portrait.png",
+				"sha256": "3646e95c3e6cfd78f7a483e2dfcb7c8260e5f22c70d128c7d335b9942758676d",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep golden blurred Bible, soft texture and bold white typography \"5 VERDADES de Gênesis 2:7\" with giant 5. Keep #VerdadesDoVerso. Remove corner logo only, added separately from original in build.",
+				"review": "Bíblia, hashtag e título",
+				"brand": [
+					1729,
+					38,
+					136
+				]
+			},
+			"editorial": true
+		},
+		"assets/images/posts/recuperados/como-identificar-falacias.png": {
+			"originalSha256": "c702494dc3c80dec443b9e4dcaec80764d222a562bd079949598fa89bb594a93",
+			"legacySquare": true,
+			"wide": {
+				"master": "config/cover-art/como-identificar-falacias-wide.png",
+				"sha256": "88e239c094f8651f098d11cc0b6723a664aa63a3f61b1e3f797dc4c4b0dbf031",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 1.905:1 landscape (1200:630) social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space on the left and right. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements within the center 84 percent of the image, with extra rays on all sides. Keep the purple comic ray background, silhouette in white outline of a seated man with very long nose, question mark and bold text \"Como Identificar FALÁCIAS\". Remove corner logo only, added separately from original in build. Show full head and shoe.",
+				"review": "Cabeça e pés completos, título íntegro",
+				"brand": [
+					1784,
+					16,
+					119
+				]
+			},
+			"portrait": {
+				"master": "config/cover-art/como-identificar-falacias-portrait.png",
+				"sha256": "2c60f8bf0147a1093cc966a899dd8c989b36eaa29f811f1ceff556291e245d75",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep the purple comic ray background, silhouette in white outline of a seated man with very long nose, question mark and bold text \"Como Identificar FALÁCIAS\". Remove corner logo only, added separately from original in build.",
+				"review": "Silhueta sentada, interrogação e título",
+				"brand": [
+					1784,
+					16,
+					119
+				]
+			},
+			"editorial": true
+		},
+		"assets/images/posts/recuperados/nenhum-nivel-de-alcool-faz-bem-a-saude.jpg": {
+			"originalSha256": "4a83e6bb211791963d897f4c1f8562407542b35f9fa8f46430ee654981dc896f",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/nenhum-alcool-portrait.png",
+				"sha256": "ecb8cab074d0a49bf704638545c4da9f8588a8cb91965db7a66e824227478016",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep green bottles lying down and upright on wooden table against blurred interior and exact white words \"CIÊNCIA: Nenhum nível de álcool faz bem à saúde\". No QR, URL, or corner logo as these are added separately from original at build. Keep bottom area clean wood.",
+				"review": "Garrafas, título e mesa com espaço para QR e URL",
+				"brand": [
+					1115,
+					19,
+					66
+				],
+				"footer": {
+					"qr": [
+						41,
+						482,
+						116
+					],
+					"url": [
+						183,
+						572,
+						775,
+						28
+					]
+				}
+			}
+		},
+		"assets/images/posts/recuperados/nove-motivos-para-guardar-o-sabado.png": {
+			"originalSha256": "3b4283c3866badb1b7f9a0bcc0129fe7db39606e80e27743d5c6114b76a79b23",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/nove-motivos-sabado-portrait.png",
+				"sha256": "f09deb01b5cabfd3885a5fd0d287a4da7b589bbf8b765ca077d6fc5c70fd6888",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep abstract orange brown diagonal red and yellow bands, bold white large 9 and full title \"9 MOTIVOS PARA GUARDAR O SÁBADO\". No other lettering.",
+				"review": "Numeral, título branco e diagonais"
+			},
+			"editorial": true
+		},
+		"assets/images/posts/recuperados/salvacao-importa-ser-perfeito.png": {
+			"originalSha256": "8b108e05c3368adb57e8f71633c1f5726acb683e25cfd6794cb7bc40272d2286",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/salvacao-importa-ser-perfeito-portrait.png",
+				"sha256": "cccf786eaf96179be8a385a4c97165085aae038deb19ad4819fcb0a2bbc5075c",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep the stacked black stones, green landscape in soft focus, white original typography \"SALVAÇÃO:\" and \"Importa ser Perfeito?\". Remove corner logo only, added separately from original in build.",
+				"review": "Pedras, água, pergunta e tema",
+				"brand": [
+					1748,
+					32,
+					136
+				]
+			},
+			"editorial": true
+		},
+		"assets/images/posts/recuperados/sola-scriptura-farol.png": {
+			"originalSha256": "bd7ddaef26ebba60af30199839cc6f5915c70e5d527942ee596d6065fcb1f7f0",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/sola-scriptura-portrait.png",
+				"sha256": "64835f3c6a7d6845177c08f1518a0d7927d42ba1c0d85aecc4dab36f9b7fc2b5",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve the stormy lighthouse on rocks and its rays, rough green waters in foreground and EXACT words \"Sola Scriptura\" and \"Único referencial sólido: um farol fixo, imóvel e confiável em meio a tempestade!\" in white, legible, no other words. Omit bottom corner logo which will be applied separately.",
+				"review": "Farol, feixes, mar e citação",
+				"watermark": "assets/images/posts/recuperados/cinco-verdades-de-genesis-2-7.png"
+			}
+		},
+		"assets/images/posts/recuperados/tradicao-vs-biblia.png": {
+			"originalSha256": "9e529c1661c96d98da540ecfd57855b0d7dcb419637771fe62de80b594d2ac12",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/tradicao-vs-biblia-portrait.png",
+				"sha256": "d6140519365904119bae2be6e5f758f694449000e95c912fe7e338476a79fd2e",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Preserve left cathedral and right open Bible, diagonal yellow and cyan divider, central round VS symbol. Retain original white brush lettering \"Tradição\" upper left and \"Bíblia\" lower right, within the central square.",
+				"review": "Catedral, Bíblia e divisor VS"
+			}
+		},
+		"assets/images/anuncie-uber/anuncie-no-meu-uber.png": {
+			"originalSha256": "fa48e7c05dfe04331143ecd1f5e0215edbae5160a3ba834e2449f40e462848f4",
+			"legacySquare": true,
+			"wide": {
+				"review": "Original em quadro horizontal, elementos centrais preservados"
+			},
+			"portrait": {
+				"master": "config/cover-art/anuncie-uber-portrait.png",
+				"sha256": "f4158e273aa73f5e4613a5d9929eb3e7ef5c92025edd6a7c9ae9f42c978bd8e9",
+				"prompt": "Edit target: the supplied original wide website cover. Recompose it as a native 4:5 portrait social cover, edge to edge, seamless and photorealistic or illustrated exactly like the original. This is the same artwork adapted to a new aspect ratio. Preserve its exact essence, original color palette, proportions, lighting and identity, and all key details. Use generative outpainting to extend the actual scene naturally into the space above and below it. No letterboxing, blurred padding, repeated image, mirrored subjects, panels, border, or added typography. Keep essential elements inside a central square safe area with extra scenery above and below. Keep exactly the black taxi car three-quarter view, golden light trails, pin icon, sign \"Anuncie no meu Uber\" on left and Uber branding. Keep whole vehicle and sign visible in the middle. No new words.",
+				"review": "Placa, veículo e pin completos"
+			}
+		}
+	}
+}

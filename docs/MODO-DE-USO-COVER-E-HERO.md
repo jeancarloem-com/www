@@ -113,6 +113,16 @@ cover:
     portrait_source: /assets/images/posts/exemplo-portrait.png
 ```
 
+### Como adaptar uma capa sem desperdiçar gerações
+
+1. Conserve a imagem original. Rode `npm run images:plan` para ver quais fontes e formatos precisam de revisão. O comando é local, exibe o SHA-256 da fonte pendente e termina com erro se algo faltar. Não grava imagens nem acessa serviços de IA.
+2. Confira a arte inteira no enquadramento de destino. Se todos os elementos essenciais couberem, registre a revisão do original. Caso contrário, use o original como referência na ferramenta de IA generativa. Peça a mesma obra no novo formato, com a cena contínua até as bordas. Preserve composição, texto, personagens, luz e cores. Não aceite cópia do fundo, espelho, faixas, deformações ou preenchimento desfocado.
+3. Guarde a matriz aprovada em `config/cover-art/`. Em `config/cover-art.json`, use como chave o caminho da fonte sem barra inicial. Registre `originalSha256`, a avaliação visual em `wide.review` e `portrait.review` e, para cada recomposição, `master`, `sha256` e `prompt`. Use `Get-FileHash -Algorithm SHA256` ou `sha256sum` e anote os hashes em minúsculas. Consulte Doações para um exemplo simples e Nenhum álcool para QR, marca e URL provenientes do arquivo original.
+4. Verifique 1200×630 e 1080×1350. Quando já existir URL histórica, confira também o quadrado central de 400×400 e mantenha `legacySquare`. A opção `editorial` gera uma WebP proporcional para a área comum do artigo. O panorama e os segmentos do tríptico preservam suas funções próprias. Essas medidas descrevem arquivos de saída. A página acompanha a largura disponível.
+5. Rode `npm run images:social` e `npm run check:social-images`. Só publique depois de comparar cada saída com o original e comprovar que texto, marca, pessoas e QR continuam íntegros. Registre catálogo, matrizes, arquivos públicos e manifesto no mesmo incremento. Uma segunda geração sem mudanças deve informar `changed=0`.
+
+O manifesto `_data/jcem_social_images.json` registra as entradas, os parâmetros e as saídas. Uma alteração de hash invalida a revisão. Antes de solicitar nova geração, procure uma matriz compatível já revisada. O build usa apenas arquivos locais. Testes comparam pixels e decodificam o QR, mas a fidelidade editorial exige inspeção visual.
+
 ## Overlays por namespace
 
 O catálogo reside em `assets/images/overlays/<namespace>[/<subnamespace>/...]`. A resolução usa apenas `content_namespace` e `content_subnamespaces` declarados. O primeiro diretório da cadeia que contenha um par anual completo domina os níveis inferiores; dentro dele, o maior ano é vigente.

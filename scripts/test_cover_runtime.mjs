@@ -582,6 +582,24 @@ try {
 	assert.equal(devaneios.upperPaintedAboveCover, true, `barra superior real encoberta: ${JSON.stringify(devaneios)}`);
 	assert.equal(devaneios.flagPaintedAboveCover, true, `flag real encoberta: ${JSON.stringify(devaneios)}`);
 
+	for (const slug of ['salvacao-importa-ser-perfeito', 'como-identificar-falacias']) {
+		await page.goto(`http://127.0.0.1:${port}/p/${slug}/`, { waitUntil: 'load' });
+		for (const [width, height] of [[311, 811], [811, 311], [1527, 909]]) {
+			await page.setViewportSize({ width, height });
+			await page.waitForFunction(() => document.querySelector('.jcem-featured-image__img')?.naturalWidth > 0);
+			const geometry = await page.evaluate(() => {
+				const rect = selector => document.querySelector(selector).getBoundingClientRect().toJSON();
+				return { image: rect('.jcem-featured-image__img'), bars: rect('[data-jcem-title-bars]'),
+					stage: rect('.jcem-featured-image__stage'), article: rect('article.page .page__inner-wrap') };
+			});
+			for (const side of ['left', 'right']) {
+				for (const component of ['image', 'bars']) {
+					assert.ok(Math.abs(geometry[component][side] - geometry.article[side]) <= 0.51, JSON.stringify({ slug, geometry }));
+				}
+			}
+			assert.ok(Math.abs(geometry.stage.height - geometry.article.width * 21 / 40) <= 0.51);
+		}
+	}
 	for (const [width, height] of [[1169, 900], [390, 844]]) {
 		await page.setViewportSize({ width, height });
 		await page.goto(`http://127.0.0.1:${port}/p/sola-scriptura/`, { waitUntil: 'load' });
