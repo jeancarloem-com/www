@@ -1,0 +1,13 @@
+# FT-150 · Publicação social
+
+Solicitação do titular no chat de 21/12/2026. Prioridade imediata. Fontes em `../../requests/FT-150/`, SHA-256 do conteúdo original
+
+- request.md — 3d11b6353a358902586a4e423ad0db1b75ee711baedf4b47ca803d69828e2b21
+- adendo-01.md — 0e785735709ef8b2defa5d265bae830355a537699d406530d66f74e4a0acefc8
+- adendo-02.md — a298a031f41293d21005bb70fb86650b47cb3c459c39b950303f20e88dd2c615
+
+Base original e vigente em 00a9083240. O índice RCF direciona build, Actions e distribuição a RCFs/publicacao.md (5.203 bytes). Manter a rota de publicação do site, os gates existentes e as demais FTs. Sem recusas registradas. O consumidor é Final.
+
+1. FT-150 especifica critérios de aceitação no contrato vigente, sem duplicar a geração de imagens.
+2. [FT-151](FT-151.md) aplica o contrato aos workflows, testa as variantes e registra resultados por destino. Executar sob AGENTS.md e regras de publicação, rastreabilidade e segurança. LocalWorker limitado a análises locais sem credenciais.
+3. Aceite global depende das evidências reais, distinção de simulações e bloqueios, custo zero, limpeza verificada, commits e push.

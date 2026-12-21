@@ -459,3 +459,14 @@ FT-149|nome=Composição e verificação de capas|escopo=tecnico|tipo=implementa
 origem=.ia.rules/state/contexts/FT-121/master.md
 contexto=.ia.rules/state/contexts/FT-121/master.md
 dependencias=FT-148
+
+FT-150|nome=Contrato de teste de distribuição social|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T06:12:00.150Z
+origem=.ia.rules/state/requests/FT-150/request.md
+contexto=.ia.rules/state/contexts/FT-150/master.md
+objetivo=Especificar o teste gratuito e isolado com remoção dos itens temporários.
+
+FT-151|nome=Teste dos Actions sociais|escopo=tecnico|tipo=implementacao_codigo|status=pendente|autorizacao=humana|criado_em=2026-12-21T06:12:00.151Z
+origem=.ia.rules/state/requests/FT-150/request.md
+contexto=.ia.rules/state/contexts/FT-150/FT-151.md
+dependencias=FT-150
+objetivo=Verificar capa, texto, link, alteração, renovação e limpeza nas integrações gratuitas disponíveis.

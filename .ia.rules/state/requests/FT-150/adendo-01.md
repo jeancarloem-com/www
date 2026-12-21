@@ -1,0 +1,1 @@
+Utilize, tanto quanto tecnicamente possível e pertinente, obrigatoriamente, o localworker.

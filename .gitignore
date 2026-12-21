@@ -515,6 +515,15 @@ Thumbs.db
 !/.ia.rules/state/contexts/FT-121/master.md
 
 !/.ia.rules/state/requests/FT-121/autorizacao.md
+!/.ia.rules/state/requests/FT-150/
+/.ia.rules/state/requests/FT-150/*
+!/.ia.rules/state/requests/FT-150/request.md
+!/.ia.rules/state/requests/FT-150/adendo-01.md
+!/.ia.rules/state/requests/FT-150/adendo-02.md
+!/.ia.rules/state/contexts/FT-150/
+/.ia.rules/state/contexts/FT-150/*
+!/.ia.rules/state/contexts/FT-150/master.md
+!/.ia.rules/state/contexts/FT-150/FT-151.md
 
 !/.ia.rules/hooks/
 !/.ia.rules/hooks/package.json
