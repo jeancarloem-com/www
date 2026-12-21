@@ -37,3 +37,7 @@ Blob 33a81d54d6abb50d792c1590d2d82346da80c583. Equalizer perene. Preservar as ma
 ## Linha de base
 
 Lint (3 scripts) e check:ts (3 projetos) aprovados. No Windows Ruby bloqueado no sandbox, execução no host passou no build:prod e falhou no check:assets L85. Configuração e catálogo têm 12 chaves desde df477896a0, teste exige 11. Agent:rcf falhou em RCF.md L14. Não aprovar release com esses resultados.
+
+## Execução 3/4
+
+Após 129cbd4a5f, check, build:prod, testes de impressão e COVER passaram. Gate RCF após 308e1fcfb8 com 730 registros, 506 sincronizados e 224 pendentes. As 13 FTs normativas pares foram atendidas nesse commit. [Autorização posterior](../../requests/FT-121/autorizacao.md) para as treze implementações ímpares. Valem as dependências do estado canônico. Manifesto SHA256SUMS atualizado sobre fontes textuais LF.

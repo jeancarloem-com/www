@@ -5,3 +5,7 @@
 
 # O classificador IEEE registra o SHA-256 dos bytes lidos em disco.
 /assets/images/fixtures/print-ieee/*.svg text eol=lf
+
+/.ia.rules/state/requests/FT-121/*.json text eol=lf
+/.ia.rules/state/requests/FT-121/*.md text eol=lf
+/.ia.rules/state/requests/FT-121/SHA256SUMS text eol=lf
