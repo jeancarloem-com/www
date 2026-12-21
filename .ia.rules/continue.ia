@@ -465,10 +465,10 @@ origem=.ia.rules/state/requests/FT-150/request.md
 contexto=.ia.rules/state/contexts/FT-150/master.md
 objetivo=Especificar o teste gratuito e isolado com remoção dos itens temporários.
 
-FT-151|nome=Teste dos Actions sociais|escopo=tecnico|tipo=implementacao_codigo|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T06:12:00.151Z
+FT-151|nome=Teste dos Actions sociais|escopo=tecnico|tipo=implementacao_codigo|status=concluida|autorizacao=humana|criado_em=2026-12-21T06:12:00.151Z
 origem=.ia.rules/state/requests/FT-150/request.md
 contexto=.ia.rules/state/contexts/FT-150/FT-151.md
 dependencias=FT-150
 objetivo=Verificar capa, texto, link, alteração, renovação e limpeza nas integrações gratuitas disponíveis.
-resultado=Quatro ensaios verify aprovados no GitHub, suíte local aprovada, 10 URLs e 20 imagens OG conferidas por HTTPS. Nenhum envio social.
-pendencias=Confirmação do cadastro dedicado na Meta, credenciais e ciclo real nos destinos gratuitos. API do X excluída por custo.
+resultado=Nove publicações reais na Meta, nove removidas e três consultas finais sem resíduos. Edição e renovação confirmadas nos três destinos. Site restaurado e nove URLs temporárias com HTTP 404.
+limites=X somente simulado por custo. Threads exigiu exclusão pelo perfil. Edição no Instagram e Threads pelo Chrome. Credenciais restritas ao ambiente de dev e sujeitas à validade da Meta.
