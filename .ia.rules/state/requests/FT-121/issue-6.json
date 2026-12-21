@@ -1,0 +1,29 @@
+{
+  "number": 6,
+  "title": "[GOVERNANCE/UI] Normatizar e restringir links institucionais de feeds e mapa do site ao footer",
+  "url": "https://github.com/jeancarloem-com/www/issues/6",
+  "createdAt": "2026-12-13T20:38:15Z",
+  "updatedAt": "2026-12-13T20:38:15Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# [GOVERNANCE/UI] Normatizar e restringir links institucionais de feeds e mapa do site ao footer\n\n## Contexto\n\nA navegação superior do site apresenta atualmente links para:\n\n- [Mapa do Site](https://www.jeancarloem.com/mapa)\n- [Feed RSS](https://www.jeancarloem.com/feed.xml)\n- [Feed JSON](https://www.jeancarloem.com/recent-posts.json)\n\nEsses elementos devem estar disponíveis exclusivamente no footer, não fazendo parte da navegação do cabeçalho.\n\n## Objetivo\n\nNormatizar e implementar a localização exclusiva dos links de mapa do site e feeds no footer, eliminando sua apresentação na navegação superior, independentemente de sua origem ou mecanismo de geração.\n\n## Requisitos\n\n1. **Normatização:** estabelecer como regra que links para mapa do site, feeds RSS, feeds JSON e seus equivalentes destinados à descoberta ou consulta de conteúdo automatizada devem existir na navegação institucional do footer, não no cabeçalho.\n\n2. **Correção:** remover os links identificados da navegação do cabeçalho, incluindo eventuais declarações, configurações, componentes ou mecanismos responsáveis por sua geração.\n\n3. **Abrangência:** identificar e eliminar ocorrências equivalentes em todas as variantes da navegação do cabeçalho, sejam estáticas ou geradas dinamicamente, quando existentes.\n\n4. **Preservação no footer:** garantir que esses recursos permaneçam acessíveis no footer, preservando seus destinos, funcionalidades e disponibilidade.\n\n5. **Implementação sistêmica:** aplicar a regra nos mecanismos normativos e compartilhados responsáveis pela composição da navegação, evitando correções isoladas que permitam a reincidência.\n\n6. **Preservação funcional:** não remover, restringir ou comprometer os próprios recursos de mapa do site, RSS ou JSON, nem afetar os demais elementos legítimos da navegação superior ou do footer.\n\n## Critérios de aceite\n\n- [ ] A regra de localização exclusiva desses recursos no footer está normatizada.\n- [ ] Mapa do site, RSS, JSON e equivalentes não aparecem na navegação do cabeçalho.\n- [ ] A regra abrange ocorrências estáticas e dinâmicas, incluindo variantes de navegação existentes.\n- [ ] Os links permanecem disponíveis e funcionais no footer.\n- [ ] Os destinos e conteúdos dos recursos não foram alterados indevidamente.\n- [ ] Os demais elementos da navegação permanecem funcionais e preservados.\n- [ ] A implementação impede a reincidência da inclusão desses recursos no cabeçalho por mecanismos compartilhados de geração ou configuração.\n\n<img width=\"1620\" height=\"354\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c32ba994-5eaf-441f-9edf-68763c612d91\" />",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}

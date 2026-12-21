@@ -1,0 +1,29 @@
+{
+  "number": 4,
+  "title": "[UI/BUG] Corrigir alinhamento colinear da barra de título com os limites laterais do HERO",
+  "url": "https://github.com/jeancarloem-com/www/issues/4",
+  "createdAt": "2026-12-13T20:23:58Z",
+  "updatedAt": "2026-12-13T20:23:58Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# [UI/BUG] Corrigir alinhamento colinear da barra de título com os limites laterais do HERO\n\n## Contexto\n\nA barra de título com efeito de vidro apresenta resultado visual satisfatório e está aprovado. **Seu efeito, aparência e acabamento DEVEM ser preservados integralmente, sem regressões.**\n\nEntretanto, conforme a imagem anexada, em determinados artigos e variantes de exibição do HERO, as extremidades laterais da barra de título não coincidem com os respectivos limites laterais do HERO. As linhas lilás indicam os limites de referência e as setas vermelhas evidenciam a discrepância.\n\nEssa divergência contraria o alinhamento estabelecido pelo RCF.\n\n## Objetivo\n\nIdentificar e corrigir todas as ocorrências e variações de HERO às quais se aplica a exigência de alinhamento colinear entre as extremidades laterais da barra de título e os respectivos limites laterais do HERO, preservando integralmente o efeito de vidro.\n\n## Requisitos\n\n1. **Inspeção abrangente:** consultar o RCF e investigar a implementação, identificando todas as estruturas, variantes e condições de exibição de HERO às quais se aplica o alinhamento exigido. Não limitar a correção ao artigo ou à configuração apresentados na imagem.\n\n2. **Identificação das divergências:** localizar as causas das discrepâncias, considerando os mecanismos de dimensionamento, posicionamento, containers, responsividade e demais fatores efetivamente envolvidos.\n\n3. **Correção do alinhamento:** garantir que as extremidades esquerda e direita da barra de título coincidam geometricamente com os respectivos limites laterais do HERO, em todas as variantes abrangidas pelo RCF.\n\n4. **Independência de ambiente:** assegurar a manutenção do alinhamento entre navegadores, mecanismos de renderização, dimensões de viewport e níveis de zoom, sem depender de ajustes visuais específicos de um navegador ou escala.\n\n5. **Preservação visual:** NÃO alterar, simplificar, remover ou regredir o efeito de vidro da barra de título, incluindo transparência, sobreposição, cores, contornos, gradientes e demais características visuais aprovadas. A correção deve atuar no alinhamento, sem descaracterizar o componente.\n\n6. **Correção sistêmica:** implementar a solução nos mecanismos compartilhados responsáveis pela composição e geometria dos elementos, evitando ajustes isolados por artigo ou variante quando houver mecanismo comum aplicável.\n\n7. **Regressão:** preservar os demais comportamentos, dimensões e características do HERO, bem como a responsividade e a integridade visual dos artigos.\n\n## Critérios de aceite\n\n- [ ] Todas as estruturas e variantes de HERO abrangidas pela exigência do RCF foram identificadas.\n- [ ] As extremidades laterais da barra de título permanecem colineares com os respectivos limites laterais do HERO.\n- [ ] O alinhamento é mantido em diferentes navegadores, viewports e níveis de zoom.\n- [ ] A correção não depende de ajustes específicos ou compensações frágeis por navegador, artigo ou escala.\n- [ ] O efeito de vidro permanece visualmente idêntico ao aprovado, sem regressões.\n- [ ] Todas as variantes pertinentes foram verificadas, não apenas o exemplo da imagem.\n- [ ] A solução foi validada sem introduzir regressões na composição, responsividade ou apresentação dos artigos.\n\n<img width=\"1706\" height=\"399\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0f4e7c42-d7dd-4e4d-96ed-90e4919dc9b6\" />",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}

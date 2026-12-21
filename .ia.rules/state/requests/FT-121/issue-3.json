@@ -1,0 +1,29 @@
+{
+  "number": 3,
+  "title": "BUG/PRINT] Corrigir legibilidade e distinção estrutural de tabelas no layout de impressão IEEE",
+  "url": "https://github.com/jeancarloem-com/www/issues/3",
+  "createdAt": "2026-12-13T20:19:12Z",
+  "updatedAt": "2026-12-13T20:19:12Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# [BUG/PRINT] Corrigir legibilidade e distinção estrutural de tabelas no layout de impressão IEEE\n\n## Problema\n\nConforme a imagem anexada, o componente ou biblioteca responsável pela composição das tabelas no layout de impressão IEEE produz tabelas sem separadores visuais suficientemente definidos entre linhas e colunas.\n\nEmbora a apresentação siga características do padrão IEEE, a ausência de distinção estrutural adequada dificulta a identificação dos limites das células, a associação entre cabeçalhos e respectivos dados e, consequentemente, a leitura e interpretação das informações.\n\n## Objetivo\n\nCorrigir a composição visual das tabelas no formato de impressão IEEE, preservando sua identidade e conformidade visual com o padrão, mas garantindo distinção inequívoca entre linhas, colunas, cabeçalhos e respectivos conteúdos.\n\n## Requisitos\n\n1. Investigar a implementação do componente ou biblioteca responsável pela geração e estilização das tabelas no contexto de impressão IEEE, identificando a origem das deficiências.\n2. Preservar as características visuais e editoriais do padrão IEEE, sem reproduzir indiscriminadamente estilos de tabelas incompatíveis com esse formato.\n3. Garantir distinção visual inequívoca entre linhas e colunas, utilizando bordas, separadores, espaçamentos, alinhamentos, contraste ou outros recursos adequados ao padrão.\n4. Diferenciar claramente os cabeçalhos de linhas e colunas dos respectivos dados, tornando inequívoca a associação entre cada cabeçalho e seu conteúdo.\n5. Garantir que tabelas densas, com múltiplas linhas, colunas ou conteúdos extensos, permaneçam compreensíveis, sem ambiguidades na leitura horizontal e vertical.\n6. Considerar as condições reais de impressão, incluindo legibilidade em escala reduzida, impressão monocromática e eventual quebra de tabelas entre páginas.\n7. Aplicar a correção ao mecanismo reutilizável responsável pela composição, evitando soluções isoladas ou ajustes específicos apenas para a tabela apresentada na referência.\n8. Preservar os dados, a estrutura semântica, a funcionalidade e os demais formatos de apresentação, sem introduzir regressões.\n\n## Critérios de aceite\n\n- [ ] Tabelas IEEE apresentam distinção visual inequívoca entre linhas, colunas e células.\n- [ ] Cabeçalhos de linhas e colunas são claramente identificáveis e associados aos respectivos dados.\n- [ ] A leitura e interpretação de tabelas densas não dependem de inferências sobre o alinhamento dos conteúdos.\n- [ ] O resultado preserva a identidade visual do padrão IEEE, sem simplificação ou descaracterização.\n- [ ] A legibilidade foi validada em impressão, inclusive monocromática e em diferentes densidades de conteúdo.\n- [ ] A correção foi implementada no mecanismo reutilizável responsável pela geração das tabelas.\n- [ ] Os demais formatos de apresentação e funcionalidades foram preservados, sem regressões.\n\n<img width=\"579\" height=\"276\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f8fa0a3b-deb8-4bd5-b181-33cd5a1c827b\" />",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}

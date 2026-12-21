@@ -309,3 +309,138 @@ origem=TODO.ia.md@812f6270fb2c5470bd222464cb938669b767d2dd
 contexto=.ia.rules/state/contexts/FT-117/master.md
 dependencias=FT-118,FT-119
 resultado=Merge 573c4bd3f9 e correção dos anexos 9a9cb6fd75 na main. Deploy 47871495176 validado em produção nas larguras 360, 390 e 1440 px. Seis downloads íntegros, hero, Pix, WhatsApp e minuta conferidos.
+
+FT-121|nome=Equalização e validação integrada do blog|escopo=tecnico|tipo=operacional|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.121Z
+origem=.ia.rules/state/requests/FT-121/prompt.md
+contexto=.ia.rules/state/contexts/FT-121/master.md
+pendencias=Restaurar gates de base, validar contratos, executar FTs autorizadas e conferir integração e publicação.
+
+FT-122|nome=Contrato de SiteMath|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.122Z
+origem=.ia.rules/state/requests/FT-121/issue-1.json
+contexto=.ia.rules/state/contexts/FT-121/FT-122.md
+dependencias=FT-121
+
+FT-123|nome=Implementação e validação de SiteMath|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.123Z
+origem=.ia.rules/state/requests/FT-121/issue-1.json
+contexto=.ia.rules/state/contexts/FT-121/FT-123.md
+dependencias=FT-122
+
+FT-124|nome=Contrato de Doações|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.124Z
+origem=.ia.rules/state/requests/FT-121/issue-2.json
+contexto=.ia.rules/state/contexts/FT-121/FT-124.md
+dependencias=FT-121
+
+FT-125|nome=Implementação e validação de Doações|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.125Z
+origem=.ia.rules/state/requests/FT-121/issue-2.json
+contexto=.ia.rules/state/contexts/FT-121/FT-125.md
+dependencias=FT-124
+
+FT-126|nome=Contrato de Tabelas IEEE|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.126Z
+origem=.ia.rules/state/requests/FT-121/issue-3.json
+contexto=.ia.rules/state/contexts/FT-121/FT-126.md
+dependencias=FT-121
+
+FT-127|nome=Implementação e validação de Tabelas IEEE|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.127Z
+origem=.ia.rules/state/requests/FT-121/issue-3.json
+contexto=.ia.rules/state/contexts/FT-121/FT-127.md
+dependencias=FT-126
+
+FT-128|nome=Contrato de Alinhamento do título|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.128Z
+origem=.ia.rules/state/requests/FT-121/issue-4.json
+contexto=.ia.rules/state/contexts/FT-121/FT-128.md
+dependencias=FT-121
+
+FT-129|nome=Implementação e validação de Alinhamento do título|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.129Z
+origem=.ia.rules/state/requests/FT-121/issue-4.json
+contexto=.ia.rules/state/contexts/FT-121/FT-129.md
+dependencias=FT-128
+
+FT-130|nome=Contrato de Escala tipográfica|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.130Z
+origem=.ia.rules/state/requests/FT-121/issue-5.json
+contexto=.ia.rules/state/contexts/FT-121/FT-130.md
+dependencias=FT-121
+
+FT-131|nome=Implementação e validação de Escala tipográfica|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.131Z
+origem=.ia.rules/state/requests/FT-121/issue-5.json
+contexto=.ia.rules/state/contexts/FT-121/FT-131.md
+dependencias=FT-130
+
+FT-132|nome=Contrato de Navegação institucional|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.132Z
+origem=.ia.rules/state/requests/FT-121/issue-6.json
+contexto=.ia.rules/state/contexts/FT-121/FT-132.md
+dependencias=FT-121
+
+FT-133|nome=Implementação e validação de Navegação institucional|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.133Z
+origem=.ia.rules/state/requests/FT-121/issue-6.json
+contexto=.ia.rules/state/contexts/FT-121/FT-133.md
+dependencias=FT-132
+
+FT-134|nome=Contrato de Hero e slideshow|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.134Z
+origem=.ia.rules/state/requests/FT-121/issue-7.json
+contexto=.ia.rules/state/contexts/FT-121/FT-134.md
+dependencias=FT-121
+
+FT-135|nome=Implementação e validação de Hero e slideshow|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.135Z
+origem=.ia.rules/state/requests/FT-121/issue-7.json
+contexto=.ia.rules/state/contexts/FT-121/FT-135.md
+dependencias=FT-134,FT-129
+
+FT-136|nome=Contrato de Home modular|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.136Z
+origem=.ia.rules/state/requests/FT-121/issue-8.json
+contexto=.ia.rules/state/contexts/FT-121/FT-136.md
+dependencias=FT-121
+
+FT-137|nome=Implementação e validação de Home modular|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.137Z
+origem=.ia.rules/state/requests/FT-121/issue-8.json
+contexto=.ia.rules/state/contexts/FT-121/FT-137.md
+dependencias=FT-136,FT-135
+
+FT-138|nome=Contrato de Guia de uso|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.138Z
+origem=.ia.rules/state/requests/FT-121/issue-9.json
+contexto=.ia.rules/state/contexts/FT-121/FT-138.md
+dependencias=FT-121
+
+FT-139|nome=Implementação e validação de Guia de uso|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.139Z
+origem=.ia.rules/state/requests/FT-121/issue-9.json
+contexto=.ia.rules/state/contexts/FT-121/FT-139.md
+dependencias=FT-138
+
+FT-140|nome=Contrato de Leitura autoral|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.140Z
+origem=.ia.rules/state/requests/FT-121/issue-10.json
+contexto=.ia.rules/state/contexts/FT-121/FT-140.md
+dependencias=FT-121
+
+FT-141|nome=Implementação e validação de Leitura autoral|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.141Z
+origem=.ia.rules/state/requests/FT-121/issue-10.json
+contexto=.ia.rules/state/contexts/FT-121/FT-141.md
+dependencias=FT-140
+
+FT-142|nome=Contrato de Temml|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.142Z
+origem=.ia.rules/state/requests/FT-121/issue-11.json
+contexto=.ia.rules/state/contexts/FT-121/FT-142.md
+dependencias=FT-121
+
+FT-143|nome=Implementação e validação de Temml|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.143Z
+origem=.ia.rules/state/requests/FT-121/issue-11.json
+contexto=.ia.rules/state/contexts/FT-121/FT-143.md
+dependencias=FT-142,FT-141
+
+FT-144|nome=Contrato de Speed-highlight|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.144Z
+origem=.ia.rules/state/requests/FT-121/issue-12.json
+contexto=.ia.rules/state/contexts/FT-121/FT-144.md
+dependencias=FT-121
+
+FT-145|nome=Implementação e validação de Speed-highlight|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.145Z
+origem=.ia.rules/state/requests/FT-121/issue-12.json
+contexto=.ia.rules/state/contexts/FT-121/FT-145.md
+dependencias=FT-144
+
+FT-146|nome=Contrato de Avaliação de Tabulator|escopo=tecnico|tipo=implementacao_normativa|status=em_andamento|autorizacao=humana|criado_em=2026-12-21T02:16:00.146Z
+origem=.ia.rules/state/requests/FT-121/issue-13.json
+contexto=.ia.rules/state/contexts/FT-121/FT-146.md
+dependencias=FT-121
+
+FT-147|nome=Implementação e validação de Avaliação de Tabulator|escopo=tecnico|tipo=implementacao_codigo|status=registrada_bloqueada_por_dependencia|autorizacao=pendente_pos_norma|criado_em=2026-12-21T02:16:00.147Z
+origem=.ia.rules/state/requests/FT-121/issue-13.json
+contexto=.ia.rules/state/contexts/FT-121/FT-147.md
+dependencias=FT-146,FT-127,FT-141

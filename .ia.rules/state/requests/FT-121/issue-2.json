@@ -1,0 +1,29 @@
+{
+  "number": 2,
+  "title": "[UI/UX] Reestruturar e aprimorar o layout da página `/doe`",
+  "url": "https://github.com/jeancarloem-com/www/issues/2",
+  "createdAt": "2026-12-13T20:09:23Z",
+  "updatedAt": "2026-12-13T20:09:23Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# [UI/UX] Reestruturar e aprimorar o layout da página `/doe`\n\n## Contexto\n\nAs páginas `/doe` e `/anune/uber` foram criadas recentemente, com solicitações semelhantes quanto à qualidade visual: elegância, beleza, profissionalismo e minimalismo, sem simplificação excessiva ou reducionismo.\n\nEmbora tenham finalidades e contextos distintos, observa-se uma diferença significativa na qualidade das entregas: `/anune/uber` apresenta diagramação, estrutura, organização e fluidez compatíveis com o solicitado, enquanto `/doe` ficou aquém desses requisitos, apresentando layout pobre, pouco atraente, insuficientemente responsivo e carente de refinamento.\n\n## Objetivo\n\nReestruturar e aprimorar significativamente a página `/doe`, utilizando `/anune/uber` como referência qualitativa de acabamento, organização e qualidade visual, sem reproduzir seu layout ou desconsiderar as particularidades de finalidade e conteúdo de `/doe`.\n\nA implementação pode envolver a reimaginação e a reimplantação integral do layout, caso necessário para alcançar a qualidade esperada.\n\n## Requisitos\n\n1. Inspecionar a implementação atual de `/doe` e identificar suas deficiências de composição, hierarquia visual, diagramação, organização, responsividade e experiência de utilização.\n2. Utilizar `/anune/uber` como referência comparativa de qualidade visual, profissionalismo, estrutura, acabamento e fluidez, sem copiar sua organização ou impor à `/doe` elementos incompatíveis com seu contexto.\n3. Reestruturar a página `/doe`, aprimorando significativamente:\n   - Hierarquia visual e tipográfica.\n   - Diagramação, composição e distribuição dos elementos.\n   - Organização, agrupamento e espaçamento dos conteúdos.\n   - Consistência visual, cores, componentes e acabamentos.\n   - Navegação, legibilidade e fluidez da experiência.\n   - Responsividade e adaptação aos diferentes tamanhos de tela.\n4. Buscar uma apresentação elegante, bonita, atraente e profissional, com minimalismo bem executado, sem simplificação excessiva, empobrecimento visual ou redução de conteúdo e funcionalidades.\n5. Preservar a finalidade, o conteúdo, os requisitos e as funcionalidades próprias de `/doe`, realizando as adaptações necessárias à nova composição.\n6. Corrigir eventuais problemas estruturais e de responsividade identificados durante a implementação, sem introduzir regressões nas demais páginas ou funcionalidades.\n\n## Critérios de aceite\n\n- [ ] A página `/doe` apresenta evolução visual e estrutural significativa.\n- [ ] Diagramação, hierarquia, organização e fluidez atingem qualidade compatível com a referência `/anune/uber`.\n- [ ] O resultado possui aparência elegante, atraente e profissional, sem simplificação ou reducionismo.\n- [ ] A composição respeita a finalidade e as particularidades de `/doe`, sem reprodução indevida do layout de `/anune/uber`.\n- [ ] Responsividade, legibilidade e experiência de utilização foram validadas em diferentes tamanhos de tela.\n- [ ] Conteúdo, finalidade e funcionalidades preexistentes foram preservados.\n- [ ] Não foram introduzidas regressões nas demais páginas ou funcionalidades.",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}

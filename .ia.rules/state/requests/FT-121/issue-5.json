@@ -1,0 +1,29 @@
+{
+  "number": 5,
+  "title": "[UI/TYPOGRAPHY] Avaliar e aperfeiçoar a escala tipográfica e seus impactos na interface",
+  "url": "https://github.com/jeancarloem-com/www/issues/5",
+  "createdAt": "2026-12-13T20:34:34Z",
+  "updatedAt": "2026-12-13T20:34:34Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# [UI/TYPOGRAPHY] Avaliar e aperfeiçoar a escala tipográfica e seus impactos na interface\n\n## Contexto\n\nAs capturas de referência anexadas, provenientes do Infomoney, do próprio projeto e de um artigo do Estadão, evidenciam diferenças perceptíveis nas dimensões tipográficas e, consequentemente, na escala dos elementos da interface.\n\nHá indícios de que o tamanho de fonte utilizado como referência normativa no projeto, inclusive em unidades relativas como `em` e `rem`, possa estar excessivamente grande em comparação com padrões e práticas usuais de sites profissionais.\n\nAs referências externas devem servir como subsídio comparativo e qualitativo, não como padrões absolutos ou delimitadores arbitrários.\n\n## Objetivo\n\nAvaliar criticamente e aperfeiçoar a escala tipográfica do projeto, buscando dimensões mais equilibradas, profissionais e aderentes às práticas de mercado, sem comprometer legibilidade, acessibilidade ou conforto de leitura, especialmente para pessoas com dificuldades visuais.\n\n## Escopo e requisitos\n\n1. **Diagnóstico comparativo:** examinar as capturas fornecidas, comparando as dimensões das fontes e dos elementos afetados entre o projeto, Infomoney e Estadão. Considerar diferenças de contexto, finalidade e conteúdo, sem presumir equivalência absoluta entre as páginas.\n\n2. **Referência tipográfica:** investigar os valores normativos de tamanho de fonte, especialmente referências globais e heranças baseadas em `em`, `rem` e unidades equivalentes. Identificar dimensões excessivas, inconsistências de escala e efeitos de herança ou multiplicação entre elementos.\n\n3. **Impacto transversal:** avaliar como a escala tipográfica repercute nos elementos textuais e não textuais que dependem dela, incluindo títulos, parágrafos, metadados, navegação, botões, ícones, controles, espaçamentos internos e dimensões de componentes.\n\n4. **Aprimoramento criterioso:** ajustar os valores de referência e suas derivações quando tecnicamente justificado, buscando proporções equilibradas, consistentes e adequadas às diferentes hierarquias de informação.\n\n5. **Legibilidade e acessibilidade:** NÃO reduzir indiscriminadamente os tamanhos. Preservar leitura confortável, distinção hierárquica e acessibilidade, inclusive para pessoas com dificuldades visuais. Considerar ampliação de texto, zoom do navegador e diferentes dimensões de tela.\n\n6. **Preservação de escopo:** esta issue trata exclusivamente da escala e das dimensões tipográficas e de seus impactos. NÃO constitui autorização para reformular famílias tipográficas, estilos visuais, cores, identidade visual ou estrutura de layout. Eventuais problemas nessas áreas devem permanecer fora das alterações desta issue.\n\n7. **Consistência sistêmica:** priorizar a correção das referências normativas e dos mecanismos compartilhados de dimensionamento, evitando ajustes isolados e compensações locais que perpetuem inconsistências.\n\n## Critérios de aceite\n\n- [ ] Escala tipográfica existente e seus mecanismos de herança e dimensionamento foram avaliados.\n- [ ] Comparação qualitativa com as referências Infomoney e Estadão realizada, considerando seus respectivos contextos.\n- [ ] Valores de referência excessivos ou inconsistentes foram identificados e criteriosamente ajustados quando justificado.\n- [ ] Impactos sobre elementos textuais e não textuais dependentes da escala foram avaliados e corrigidos quando necessário.\n- [ ] A hierarquia tipográfica e a legibilidade foram preservadas ou aprimoradas.\n- [ ] A leitura permanece confortável, inclusive para pessoas com dificuldades visuais e em condições de ampliação.\n- [ ] Não houve alterações indevidas nas famílias tipográficas, demais estilos ou estrutura de layout.\n- [ ] A consistência da escala foi validada nos diferentes contextos de apresentação, sem regressões visuais ou funcionais.\n\n<img width=\"1683\" height=\"1296\" alt=\"image\" src=\"https://github.com/user-attachments/assets/836ed02e-16ee-4fbb-9900-0ddb9fd460e7\" />\n---\n<img width=\"1903\" height=\"1292\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a2244632-a7b3-40f0-b664-a806bbeb53f6\" />\n---\n<img width=\"1661\" height=\"1296\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dcdb41f2-0775-445e-bbf6-c327d27fc156\" />",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}

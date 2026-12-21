@@ -1,0 +1,29 @@
+{
+  "number": 11,
+  "title": "Integrar Temml, migrar artigos com fórmulas e otimizar o carregamento sob demanda",
+  "url": "https://github.com/jeancarloem-com/www/issues/11",
+  "createdAt": "2026-12-21T01:45:17Z",
+  "updatedAt": "2026-12-21T01:45:17Z",
+  "author": {
+    "login": "JeanCarloEM"
+  },
+  "state": "OPEN",
+  "body": "# Integrar Temml, migrar artigos com fórmulas e otimizar o carregamento sob demanda\n\n## Objetivo\n\nInstalar, configurar e integrar a biblioteca [Temml](https://temml.org/) para renderização de fórmulas, substituindo outras bibliotecas utilizadas com a mesma finalidade, salvo justificativa técnica plausível, comprovada e documentada.\n\nA integração DEVE ser desacoplada, eficiente, resiliente e *fail-safe*. Todos os artigos existentes que contenham fórmulas, publicados ou em rascunho (*drafts*), DEVEM ser identificados e atualizados para utilizar o novo mecanismo.\n\n## Requisitos\n\n### 1. Inspeção e inventário\n- Inspecionar a implementação atual de renderização, as dependências, os formatos de fórmulas e os mecanismos de armazenamento e publicação de artigos.\n- Pesquisar integralmente os artigos existentes, incluindo publicados e drafts, identificando todos os que contenham fórmulas, independentemente de estarem atualmente visíveis ou publicados.\n- Inventariar os formatos, notações e ocorrências encontrados, estabelecendo a estratégia de migração compatível com o Temml.\n\n### 2. Instalação e integração\n- Instalar e configurar o Temml conforme as convenções e a arquitetura efetivamente existentes.\n- Implementar a integração de forma desacoplada, evitando dependências ou inicializações desnecessárias.\n- Garantir carregamento sob demanda: a biblioteca DEVE ser carregada exclusivamente nas páginas ou visualizações que efetivamente renderizem fórmulas, incluindo visualizações de drafts quando aplicável.\n- Páginas sem fórmulas NÃO DEVEM carregar nem inicializar o Temml.\n\n### 3. Migração dos artigos\n- Atualizar todos os artigos identificados no inventário, publicados ou em draft, para utilizar a notação e o mecanismo de renderização compatíveis com o Temml.\n- Preservar integralmente o significado matemático, o conteúdo, a organização e a intenção das fórmulas.\n- Adaptar notações incompatíveis quando necessário, sem conversões cegas ou alterações semânticas.\n- Não deixar ocorrências dependentes de bibliotecas substituídas ou de mecanismos antigos, salvo exceções tecnicamente justificadas.\n- Confirmar que os artigos continuam editáveis, publicáveis e renderizáveis pelos fluxos existentes.\n\n### 4. Substituição de dependências\n- Identificar e substituir bibliotecas preexistentes com a mesma finalidade.\n- Manter alguma dependência concorrente somente quando houver justificativa técnica concreta, documentada e compatível com o objetivo da integração.\n- Remover códigos, configurações e dependências obsoletos, sem comprometer funcionalidades não relacionadas.\n\n### 5. Resiliência e compatibilidade\n- Tratar falhas de carregamento e renderização sem comprometer a leitura, a navegação ou o funcionamento do site.\n- Evitar inicializações duplicadas, conflitos, efeitos colaterais globais e degradações de desempenho.\n- Preservar o conteúdo original e oferecer comportamento de recuperação adequado diante de falhas.\n- Respeitar os contratos, as normas e os mecanismos existentes no projeto.\n\n### 6. Testes e validação\n- Validar a integração em todos os artigos migrados, incluindo publicados e drafts.\n- Verificar diferentes tipos e combinações de fórmulas encontrados no inventário.\n- Comparar a apresentação anterior com a nova, identificando divergências de conteúdo, semântica ou aparência.\n- Comprovar que páginas sem fórmulas não carregam o Temml.\n- Testar falhas de carregamento, renderização e compatibilidade.\n- Verificar a ausência de regressões nos fluxos de edição, visualização, publicação e leitura.\n\n## Critérios de aceite\n\n- [ ] Temml instalado, configurado e integrado.\n- [ ] Carregamento sob demanda comprovadamente restrito às páginas que renderizam fórmulas.\n- [ ] Inventário de todos os artigos com fórmulas, incluindo publicados e drafts.\n- [ ] Todos os artigos identificados migrados e validados, preservando o significado das fórmulas.\n- [ ] Bibliotecas de finalidade equivalente substituídas, salvo exceções tecnicamente justificadas e documentadas.\n- [ ] Integração desacoplada, resiliente e *fail-safe*.\n- [ ] Ausência de carregamento desnecessário em páginas sem fórmulas.\n- [ ] Fluxos de edição, visualização, publicação e leitura preservados.\n- [ ] Testes, resultados, exceções e eventuais limitações documentados.\n- [ ] Nenhuma regressão introduzida nos conteúdos ou nas funcionalidades existentes.",
+  "labels": {
+    "nodes": []
+  },
+  "comments": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "timelineItems": {
+    "totalCount": 0,
+    "nodes": []
+  },
+  "blockedBy": {
+    "nodes": []
+  },
+  "subIssues": {
+    "nodes": []
+  }
+}
