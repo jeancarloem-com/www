@@ -56,3 +56,7 @@ Escopo: documentação de uso, exemplos copiáveis, ilustrações comparativas, 
 - Validação automatizada DEVE conferir links, unicidade das páginas canônicas, inventários contra schemas e registros, existência dos assets usados nos exemplos, cobertura das ilustrações e convergência dos metadados. [a1378a6]
 - Validação visual DEVE inspecionar as famílias SVG em representações clara e escura e comprovar legibilidade, escala comum e distinção suficiente entre conceitos. [a1378a6]
 - Build e gates documentais NÃO DEVEM alterar Markdown editorial nem incorporar `_site`; conclusão operacional permanece condicionada à validação humana prevista em `TODO.ia.md`. [a1378a6]
+
+## Requisitos em validação
+
+- Cada configuração documentável DEVE indicar ao leitor iniciante onde editar, finalidade, obrigatoriedade ou condição, padrão, alternativas, dependências, limites e efeito observável. Validar exemplos completos isolados e combinados contra a implementação. Explicar escolhas e efeitos visuais, registrar incompatibilidades e atualizar guia, ilustrações pertinentes e índice a cada mudança. [PENDENTE-CODIGO]

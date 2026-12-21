@@ -157,3 +157,7 @@ O normalizador DEVE gerar no máximo um marcador por fronteira semântica. Leito
 - [Apache ECharts — ARIA](https://apache.github.io/echarts-handbook/en/best-practices/aria/)
 - [Vega-Lite — dados CSV/JSON](https://vega.github.io/vega-lite/docs/data.html)
 - [Vega-Lite — configuração ARIA](https://vega.github.io/vega-lite/docs/config.html#aria-configuration)
+
+## Requisitos em validação
+
+- A fala de tabela, fórmula ou imagem DEVE aceitar descrição autoral em texto simples vinculada ao próprio elemento por `data-jcem-tts-text` em HTML ou lista de atributos Markdown equivalente. Um valor válido e inequívoco substitui integralmente a fala automática desse elemento, mesmo pré-gerada, somente uma vez. Valor ausente, vazio, inválido ou ambíguo conserva a descrição automática. Preservar conteúdo visual, alt, legenda e semântica. Validar segmentação, referências, citações, fontes e símbolos na leitura efetiva, inclusive em `salvacao-importa-ser-perfeito`. [PENDENTE-CODIGO]

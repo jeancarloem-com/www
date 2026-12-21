@@ -4,6 +4,324 @@
   "entries": [
     {
       "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "40effc77854fedf7e0fd5e45",
+      "line": 14,
+      "rcf": "RCF.md",
+      "sentenceSha256": "60e5942888dfdb1cb75d58dfa27bcece020b64d82bc44e8b03e495540aa18f85",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "f9b311b157f7d0406413f15c",
+      "line": 15,
+      "rcf": "RCF.md",
+      "sentenceSha256": "43e822fcf7b2b09577b666f794e0d54b11b421f92b42bbc065cb8aec99d58a83",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "7b342d1a78fa999065bd13c9",
+      "line": 16,
+      "rcf": "RCF.md",
+      "sentenceSha256": "96057f9fa46ac8cc0b0a2edc01706ae43fbab317c869d9557ff9c879b873d8db",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "7624cf18539f96e1fbcdb4d3",
+      "line": 20,
+      "rcf": "RCF.md",
+      "sentenceSha256": "20ee7c3aaee69ddd2f115e355de1a59dfb97ebb2863f1cd8508294cec408b7ce",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "9a3411908fa82af334a70152",
+      "line": 21,
+      "rcf": "RCF.md",
+      "sentenceSha256": "3874e5beeaa4c6957f89f4e0fc8a563538c9ae0f8ed41ffd950dd01f1ee8cdd2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fadd673139710b0949170932",
+      "line": 22,
+      "rcf": "RCF.md",
+      "sentenceSha256": "6a0b5d5dc321a034fdf64bb52cfc8f31edffc17b44e0f3ac76abe95343d308eb",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a0c18f93a81fa9abeb7729d2",
+      "line": 23,
+      "rcf": "RCF.md",
+      "sentenceSha256": "d4919f6790fef283c83489278a5991b230828e2dd30e6baf2f076f85a895f5d9",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "e37bb2e4b803dcde8b77c8c8",
+      "line": 24,
+      "rcf": "RCF.md",
+      "sentenceSha256": "beafd7ee9311f492277350bad7575cb01337dac14fa08890ed7f304041f7bbbc",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fba3cb9579fa8650fcfe2f9c",
+      "line": 59,
+      "rcf": "RCF.md",
+      "sentenceSha256": "b48cbeff96d06de2ee4423d7bd86e0bedda680df441aa4a32eb64dff1002a87d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fbcc31b9391d1e03cacd0e77",
+      "line": 60,
+      "rcf": "RCF.md",
+      "sentenceSha256": "65c746c22ffa50e6803bc6c4cfd8fdd2cb74234d9f0f8b208286911b35e86536",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "6887b4a9e85514063f9cf6d9",
+      "line": 61,
+      "rcf": "RCF.md",
+      "sentenceSha256": "4f89da2f7d9111777eaa8ec6b13d80f68629fa61a50f399b7852e74517cf197f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_documentation.rb",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "ac859f12d928bbe2ec177834",
+      "line": 62,
+      "rcf": "RCF.md",
+      "sentenceSha256": "930778fc0d0620f1d0efa15455565713a9b28d086a094f10a363c75707a180d4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "430d77c920b0e5083795395d",
+      "line": 11,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "3e8bc30dde2626976e17aee7a1869528552430f84e93825f21a89811e92321aa",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "19a10888144061d51c530a0a",
+      "line": 12,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "5db1e9ddafc26f71aff58fc6757a39c8144a6638e9652ffe2a6620a1421b2dd1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c4f353e840682e618102798b",
+      "line": 13,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "3b3daab4d5c12db15530c8234e56ea1322db2e70935e6db16c9a7562bece7eba",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "35b81fc5e09bc090849260e3",
+      "line": 14,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "d69380847eed2090b29be2fca8bcf0ca8d6c61b44d2942ceeaffe4462a49cd4b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "7a0f6367756bd6a1e26071e3",
+      "line": 15,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "674903b2368007e866c54fb7a64e0c5a43b351be9ecd1ea84016d048757e2dc1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "b90b25ef78e1abfaa149a03d",
+      "line": 16,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "357329a209400d85261193b907f674eefe18f03646f6061a0a78b4c325478b43",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c0b1d6645b71b7c2a073513b",
+      "line": 17,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "5fc0da3cd7ecb4bae1cb430982e3807e638f4d0c5f496a36b8ded3dc7a87815f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0a148fc292f9f2e278b5b51b",
+      "line": 21,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "b05bfc930cd232359dfc00822f39cbcda6dd5cf7b9d985618028acb8a68e7059",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0dc66b046a8940527be6dbe3",
+      "line": 22,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "30b4c5a07e34d35f754d580cb68de1fb344f17a64f8e345c24e66dabab9e4064",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/jcem_attributions.yml",
+        "_pages/atribuicoes.md",
+        "scripts/test_attributions.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "e721b3601649b629fbf5dd3f",
+      "line": 23,
+      "rcf": "RCFs/atribuicoes.md",
+      "sentenceSha256": "c988f73e809ef90028305ca3e45aa0d4492f131e58db1a6276b59c5c817552b5",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "_config.yml"
       ],
       "commit": "e9f67f8b2b20fe78a3d270cb47976b562b3e3e17",
@@ -26,6 +344,19 @@
       "line": 13,
       "rcf": "RCFs/bate-papo.md",
       "sentenceSha256": "47321c33e2fb7a6b6de84ab5f6e62456facffa1cadef663ae5384ac520779710",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "503bd780880f3e255b6c1ded0883e55944786aba",
+      "ft": "FT-117",
+      "id": "69d5d41a6ebafd4b6bd02961",
+      "line": 14,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "6e472753ff72055e6e11a6cc93a5e38edf232e4e32960c75991c3e043691506d",
       "state": "synchronized",
       "syncCommit": ""
     },
@@ -61,6 +392,97 @@
     },
     {
       "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
+      "ft": "FT-117",
+      "id": "2a3b20c74ab73fd71b62ed46",
+      "line": 17,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "a1f6b8bced2070c800653793fd0d61bbbfab80f8827ca4bc252d0a31548c4b4e",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
+      "ft": "FT-117",
+      "id": "80c908c36fb30acab1d78f3a",
+      "line": 18,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "df489550852831943ec431063094ed7d3dd4798b8f5449973b663526338661f1",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
+      "ft": "FT-117",
+      "id": "58f42ee99e0f91ae1483b0f5",
+      "line": 19,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "7e903a0f3e6649ea81bf1053072ed40f9f63016a2ceb4cdf4b18ee2dc2ced912",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
+      "ft": "FT-117",
+      "id": "715b7e05db4be6caeab1d9c0",
+      "line": 20,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "e68c02066315034c8e15e68f0d5a222354141486eab6c65b4b8d02f33a14a0a5",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
+      "ft": "FT-117",
+      "id": "06baa8f1262beeaf58587351",
+      "line": 21,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "7ef8b58281754f3346858c0b9609fb7940df7c6cd01fc162171a74001ea122a8",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
+      "ft": "FT-117",
+      "id": "25f26918fbbc1cfbbab37f15",
+      "line": 22,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "26e6dfb01ba27a5da9a1cff8e553ceb2ce5375aaf1ae717c68756356b0c8dd97",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
+      "ft": "FT-117",
+      "id": "30a6f544230c98178ff4771c",
+      "line": 23,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "9ef584400647836a0d2b25a94fa25c2fb5e6576a580d795cc693943e6e218281",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
         ".ia.rules/local/skills/editorial-accessibility-review/descriptor.json",
         "scripts/test_editorial_accessibility_policy.rb"
@@ -71,6 +493,231 @@
       "line": 24,
       "rcf": "RCFs/bate-papo.md",
       "sentenceSha256": "4642faef059f7a2ff8c7b8b392dca17675034c9895431da6fe2372b0de476ddd",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "9e22e049cf2497246c9f55e1",
+      "line": 25,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "fa693715e66543e85a0fa5b23aa73ccf06722a7351586d0c3210637c8f296559",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "23e6e006b68537ccdc395a1f",
+      "line": 26,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "b33b361836a783ddb0d2a2ab8034117a1e9958c0a439e03f75f561e41498caed",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "61d1f517cbaf3a90db688bc6",
+      "line": 27,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "e524068b4cfe9f49ec514076ed8cdaef802cdc9f63f96fd712aabee8e98073fa",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "c4497b0e5103558d6e922e2f",
+      "line": 28,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "58bb027a695b6b45330fde4a7eb853391c28180e72d33cac6a5ee5769a36fb34",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "2dba5afea7ac86e19b86d48d",
+      "line": 29,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "67c29dabd1ffca5b8238d6779de6010449a7c2dbcdbf8f4f9d588eba5d033f40",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
+      "ft": "FT-117",
+      "id": "eea082677cc293fb10f5ee17",
+      "line": 30,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "99bf881c8e341268766c8410affd7ab5cb8dd15a7c002b1e6be254651a583aec",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "dd21428697dcee9203a26cf5733a495bd8f7a06c",
+      "ft": "FT-117",
+      "id": "e4cddaff5b034f5bcdef0d1e",
+      "line": 31,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "d418de7387d7aa926b751c2b3f7a00049e9fb05b6e392a65146a66aeef6aa43f",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "dd21428697dcee9203a26cf5733a495bd8f7a06c",
+      "ft": "FT-117",
+      "id": "8e4cb8150faa764d5d88e027",
+      "line": 32,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "5dbefcf06821468bab006ed9486a6742a9923782cc943af357b4bd743010d86d",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_config.yml"
+      ],
+      "commit": "ce055c5282a115b7b1c6172c6de22d8581961eac",
+      "ft": "FT-117",
+      "id": "a32d7ccbde12609f56b375df",
+      "line": 36,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "04906b1800e16c5a37b1a88e6615f3c06c4dd597fed63e37ff06584819b6e47a",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "40a1eabc5cc684ba0cac18b48f5ebff27d1b8bb9",
+      "ft": "FT-117",
+      "id": "01144a9fdd09cd1d872de5eb",
+      "line": 37,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "06fd36968cb16d9d5a7ea185fbc2b86b7ff739931c9c8f2902fa36f457db0aaf",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
+      ],
+      "commit": "40a1eabc5cc684ba0cac18b48f5ebff27d1b8bb9",
+      "ft": "FT-117",
+      "id": "de7f389ef29d1f7f3086965d",
+      "line": 38,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "882b07fa3ddf13db25dc9b11d4fd0d12400a45d73f19bbbc0c395450f7b54977",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
+        "scripts/test_editorial_accessibility_policy.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "95b889cb62b71d770aa10855",
+      "line": 42,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "24786f24071718b26ef41e49a6d0ad57f5b855183c2f45dd0dea973a9004de7b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_footnotes.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "b39ff2f307be45a83529fd0f",
+      "line": 43,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "558e93c7c90953470173e4c4d3bcc87c9ae77fbdd1df92b2109e690f1713c1fb",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "34e8dd8c99bd1d255c3b636a",
+      "line": 44,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "bad969b2a8e17c4bad014779f03fc5f3e762a396bb55042f9cf687a0fcc3d0a5",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_content_namespaces.rb",
+        "scripts/test_published_posts.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "0d58337ec4a2689382983f45",
+      "line": 45,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "0a1c0256123ec1a7892b5b77621ddbfd24dd1a6b84413cd197062fb1bfe0298e",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_content_namespaces.rb",
+        "scripts/test_published_posts.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "613cc8dfa03a1330ccaa2056",
+      "line": 46,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "792f7b146455d4acbe6156b845641e2c474b3089db13631695f43f5bf5a20993",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "28b8191b0c993a678c03688b",
+      "line": 47,
+      "rcf": "RCFs/bate-papo.md",
+      "sentenceSha256": "a7f1edb1d982bee872decfd963e14bfc00250accbeb6009fc5293a601ce56d49",
       "state": "pending",
       "syncCommit": ""
     },
@@ -2358,6 +3005,35 @@
     },
     {
       "artifacts": [
+        "_includes/jcem/post-featured-image.html",
+        "scripts/test_cover_runtime.mjs"
+      ],
+      "commit": "",
+      "ft": "FT-128",
+      "id": "c70719edcfe519ff557f3d09",
+      "line": 170,
+      "rcf": "RCFs/carregamento-progressivo.md",
+      "sentenceSha256": "affaba087a9505cd8790055ae40a05290151476a27dbf1abab07aeb48110185a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/cover-hero.html",
+        "_plugins/jcem_cover_contract.rb",
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-134",
+      "id": "cba33e2a7f4e76ae0c288fa6",
+      "line": 171,
+      "rcf": "RCFs/carregamento-progressivo.md",
+      "sentenceSha256": "0a5adf7f3ff4072d7ba80387f04bb1a85d1f82fd9f4885211b292b1ba12f486c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "RCFs/citacoes.md"
       ],
       "commit": "363414fa45a4f60ab80f01e7ce56eea34860dfdf",
@@ -2885,6 +3561,21 @@
       "line": 53,
       "rcf": "RCFs/citacoes.md",
       "sentenceSha256": "f3361ed56b455d7b858fb61079e7914226e017cd8ce11f800f9f13c9ba05df20",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_sass/minimal-mistakes/skins/_variables-custom.scss",
+        "assets/jcem/css/jcmain.scss",
+        "scripts/test_quote_runtime.mjs"
+      ],
+      "commit": "0e492a822aa3f24f41ce6ca7caf458887b182de6",
+      "ft": "FT-117",
+      "id": "82e6ce03d932ed49c64597d3",
+      "line": 53,
+      "rcf": "RCFs/citacoes.md",
+      "sentenceSha256": "55ee563672f7fd4d30fdbc59be32cf73c73e9963dd13d4fd0aefe631b6827604",
       "state": "synchronized",
       "syncCommit": ""
     },
@@ -4017,6 +4708,49 @@
     },
     {
       "artifacts": [
+        "assets/jcem/css/jcmain.scss",
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-130",
+      "id": "81f29a4b4e08816dc52b0228",
+      "line": 62,
+      "rcf": "RCFs/componentes-compartilhados.md",
+      "sentenceSha256": "4dbb6eb075399565e343bb797611a6dbd4d015c849ed8afd20a990adfa0e0744",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/navigation.yml",
+        "_includes/footer/jcem-region.html",
+        "_includes/masthead.html"
+      ],
+      "commit": "",
+      "ft": "FT-132",
+      "id": "afcd2449fc7b22e391d37de1",
+      "line": 63,
+      "rcf": "RCFs/componentes-compartilhados.md",
+      "sentenceSha256": "75f941e0a45eca4b8ed6bb7513e266945b2abed8bf689f530d342b02bb53d3e6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_layouts/home.html",
+        "index.html"
+      ],
+      "commit": "",
+      "ft": "FT-136",
+      "id": "bfc48db107fe255d28c48ae2",
+      "line": 64,
+      "rcf": "RCFs/componentes-compartilhados.md",
+      "sentenceSha256": "0e3197329041d3c8da3bb36a022f1a30ba12900a5f7f55f225e3fa7e28692ab4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "RCFs/desempenho-e-dependencias.md"
       ],
       "commit": "f16b5682679680a1dd6d8a601a8d5fc422f061ba",
@@ -4621,6 +5355,458 @@
     },
     {
       "artifacts": [
+        "_includes/head/custom.html",
+        "assets/jcem/ts/site.ts",
+        "package.json"
+      ],
+      "commit": "",
+      "ft": "FT-122",
+      "id": "0a364de59edb228bea6b42c3",
+      "line": 69,
+      "rcf": "RCFs/desempenho-e-dependencias.md",
+      "sentenceSha256": "12a054090cf7a32a6ed4d76b66aac15ae8a8e8d8aa4050573f209e5a34b70177",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/head/custom.html",
+        "_plugins/jcem_math.rb",
+        "package.json",
+        "scripts/render_math.mjs"
+      ],
+      "commit": "",
+      "ft": "FT-142",
+      "id": "bcd2cc0c74684a5a3d500869",
+      "line": 70,
+      "rcf": "RCFs/desempenho-e-dependencias.md",
+      "sentenceSha256": "23db2989c028952a3ddffb7b72d82da626268b75f9b3e4770a3a477735a1f4d4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_config.yml",
+        "_includes/head/custom.html",
+        "package.json"
+      ],
+      "commit": "",
+      "ft": "FT-144",
+      "id": "319927b0ed6f2b8a5e3686ee",
+      "line": 71,
+      "rcf": "RCFs/desempenho-e-dependencias.md",
+      "sentenceSha256": "a42beccb5acf39e0021a9eceacf02cb6a3a61aee503e1068b4b6ea5151a04855",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/head/custom.html",
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-122",
+      "id": "5b93df358c18ca6afd54e304",
+      "line": 72,
+      "rcf": "RCFs/desempenho-e-dependencias.md",
+      "sentenceSha256": "d6d0c7a9c4d8215c62d1085f13349bd7ca2b69cf622280ce235686148d96a5bc",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c594c1babe53ed7b0ff84a8b",
+      "line": 10,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "72792c421a48373fdd9d4b91396d27ee67c12ccd1320e0f8b5704dbe9734a6ee",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c7ed4c8602335730fe86c647",
+      "line": 11,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "038fde29c350b7a4eb6ce6b66874d1e17898c55dff139f0aaa4cc3404211041e",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "83163c5f9914bdc457943ccc",
+      "line": 12,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "32826df9c1aa807282520355f65880b0cb137376c4c3f20e846f0a191ec08370",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "7abe2640fa4c626572821bb6",
+      "line": 16,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "a7f5ada48ab0483a19b4209613979fe715b19827496e20d19eb882231e90ba8a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "16cac71fc997c5eab56c24c9",
+      "line": 17,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "566577c44406d4e0b28eec1a8a4d79cf521ec5b99f66f1fa981606b6f63f2e6f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "b7237dc1ee0b085a8bd66eec",
+      "line": 18,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "e75108c4c36104dba234e3097af93397450645282206f2d95365a2848a4a2fa0",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "81406c56fa6c23a6ba62b05a",
+      "line": 19,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "46fd44778b8c1407c3feb28f3dcae37e668c29317d9f3400efbe25f3aeea9cd7",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a0e2bf8b8750b38cfe733967",
+      "line": 20,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "3a00ac37d6c6ccc8e7baa744d467d098e99f081cefd43931acd22ba2ee9c2eda",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fc3035fa92c35d377aba8b1e",
+      "line": 24,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "0f83f3444d0e59ac9d467571d5f482c55f0f97ca72dfcf38942cfc7db34cfc5d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "ff6cbfa4f86cc0d45f137f4b",
+      "line": 25,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "9a314bdea89b391a7999d7aa1fd56da3cbaf76806df5c323853e82868163b8d3",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "ae1fc31a60e6da1ac5563919",
+      "line": 26,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "6382ea6977baed0b72a5bc0f1de132e42eb0ce71599485103fa21cca9cbc302f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "3b026a28160a4989be0e4885",
+      "line": 28,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "82f4ccb66eb6243dc938a3ba51aabd1ec67c27e37b46de357b3a48cb8201a02a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "aa43a3c54f7dc6856d5554bc",
+      "line": 32,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "0c39de24b08281d03b0616496d4293e426537d581327b9d6fcba1461849e362a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "acce31c181339bb80fb2410d",
+      "line": 33,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "fa7f6016963549d820b988ca1bf41f22cfb69367208eba817a32677eae85c5ab",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "9e5f81bed7b5122035b67afa",
+      "line": 34,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "79c6f97919eb76b9f0b357d82718ff0a001b1c9c6478aaa26156d322ac1ad9b4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "f300bb2bcfca70b6725eeba3",
+      "line": 38,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "abfae43f1ae558d50723f630010e05c3acc52a0c3635bf879f0ed83e1e0cbded",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "b1f984a9df10004a74646989",
+      "line": 39,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "0662877dcfd21f7377d815ed530f1399b2253aa01773a7efd832b82b1a98b266",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "424493efa1dae812f68fbdc0",
+      "line": 40,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "527e11f730ba3df963a23fe1412bbb2d704acb532d2a2d67aa64e2eebf542f5f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c29a5e7f233458c019d27b36",
+      "line": 45,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "44e9f813935f2a0307fa309d9fb6fcfb71cce15d0fb0e45e419c32a26eec4e33",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0af72ebb86d89032b82716ea",
+      "line": 46,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "66c9e18c7dfbfdd3a072c5e33ea9e204d670bacabd81c74e1b781cf06f777958",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/donations-assets.yml",
+        "_data/donations.json",
+        "_includes/jcem/donations-content.html",
+        "_plugins/jcem_donation_return.rb",
+        "assets/jcem/ts/donations-actions.ts",
+        "assets/jcem/ts/donations-qr.ts"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "bfa60b78062ab32432f8707a",
+      "line": 47,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "01cbaa032245154ad2c124d12f4c7a3d2bf17f4afb4521c0e32dca890d7541a4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/donations-content.html",
+        "_pages/doe.html"
+      ],
+      "commit": "",
+      "ft": "FT-124",
+      "id": "95491a3ed1fba30015859626",
+      "line": 51,
+      "rcf": "RCFs/doacoes.md",
+      "sentenceSha256": "dae4e2eaac5a9fde9807890eb912863759ccb77116895f0aff756eefb163e000",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "MODO-DE-USO-BLOCKQUOTE.md",
         "MODO-DE-USO-COVER-E-HERO.md",
         "README.md",
@@ -5130,6 +6316,20 @@
       "rcf": "RCFs/documentacao-e-metadados.md",
       "sentenceSha256": "707d260facb93cc4f8a1a184d9a81d603b3e37f9c7466107d6fc66347cda96d5",
       "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "README.md",
+        "scripts/test_documentation.rb"
+      ],
+      "commit": "",
+      "ft": "FT-138",
+      "id": "b709393f88922d5c27c82a49",
+      "line": 62,
+      "rcf": "RCFs/documentacao-e-metadados.md",
+      "sentenceSha256": "5fdb0aaa4ba25665608671a0cce647343d5d763c2bcae112ddb4e81900da82dd",
+      "state": "pending",
       "syncCommit": ""
     },
     {
@@ -6185,6 +7385,34 @@
       "rcf": "RCFs/impressao-ieee.md",
       "sentenceSha256": "fdaaf168f7b72a7eb4156983777b746483c6257138f913bae939bc2676d05ddf",
       "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/test_print_runtime.mjs",
+        "src/jcem-print-ieee/styles/ieee.css"
+      ],
+      "commit": "",
+      "ft": "FT-126",
+      "id": "504625a9039db04fa5565350",
+      "line": 116,
+      "rcf": "RCFs/impressao-ieee.md",
+      "sentenceSha256": "d0b80c20de7e2ff29acf8c173e55055675b6fae2bdebdb40935899ef41043d28",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_zz_accessible_reading.rb",
+        "src/jcem-print-ieee/styles/ieee.css"
+      ],
+      "commit": "",
+      "ft": "FT-146",
+      "id": "7b43162a82b4f72ceb5a76fc",
+      "line": 117,
+      "rcf": "RCFs/impressao-ieee.md",
+      "sentenceSha256": "ce11da4d32ad4482333354e832da6020781824d807c00a4fa29c2fbb4bacc9d2",
+      "state": "pending",
       "syncCommit": ""
     },
     {
@@ -7274,6 +8502,571 @@
     },
     {
       "artifacts": [
+        "_plugins/jcem_zz_accessible_reading.rb",
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-140",
+      "id": "4afa7edf48eede9e14c45c75",
+      "line": 163,
+      "rcf": "RCFs/leitura-acessivel-e-tts.md",
+      "sentenceSha256": "ec4dedd492ece9d72c99331c1a337a835e8db558eb49e0a07d9b41b3f944dbea",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "e129acba6c6e397ffa10cde6",
+      "line": 11,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "696bd82edaa951932a97c284b644430f6d660fb6a59095906dba29c2fe32fd50",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "3d7ee4d08b9b69bc71cb887b",
+      "line": 13,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "6b2321e6e6778262b482e8a7c7055c33644b01a719e4b04561ee814697b4ae90",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "d81a035d7351f740dc0a6190",
+      "line": 14,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "f63d3fd837572435fb00923b44f96a6fb6de5483bbfc5ba51a2f7d14dab3c6a9",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "ec949a7fcde9493a21215659",
+      "line": 15,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "905f2dfc5c57a0b13c7ca65c978cc1525aee7ca7eeddf2c997c36f9dcaa9099b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "69071d1ef6832112f0c9d656",
+      "line": 16,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "93ee68c69b3d52173e4275ed7badb5d04149d90bb9f14fefd6753bd907b75bad",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "59cc40dfb44d45891ae62462",
+      "line": 17,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "d13f76a76bea9614d8719eb20e2cdb10b0035633de7732c87f4b46163b7e6739",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "6b2a29e592f0be966b3b5171",
+      "line": 18,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "b06761c49d4ca092c4ec9c41649a245053f77861086cb9452dfbce2e586cf598",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "b9f38f1be2014cd8d37e6b58",
+      "line": 19,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "887330a850d2d84710ea754d2ce9b67dfa8d9adfc5e369fd3ef438d97b6a5b5d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "85bb5ee52b31863a74a11af9",
+      "line": 27,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "86f33ba0f1293fb83c9c2550fe139eea098caf924960f42d437d454d502161cc",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a90583bd88d4dee78d9d18fe",
+      "line": 31,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "60521330df0a6f1154597a1d01a71c81813062fd72c5a2ac37cc1a77bc450011",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c95611b88c4337b85e89789e",
+      "line": 32,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "ef6f890fa20a37f89ba6ebc180668e91dac6e225f0b6915d1a11f99c60b41825",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/footer/jcem-region.html",
+        "_includes/jcem/mapa-articles.html",
+        "_layouts/mapa.html",
+        "_plugins/jcem_site_map.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "1a5d9291e752ffe35c7ef207",
+      "line": 33,
+      "rcf": "RCFs/mapa-html.md",
+      "sentenceSha256": "b9be54b9f2798038b5f996254c612a707ba952c366d5dd9e5ee506f6050d289a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "080310f7d71c49a2574a696d",
+      "line": 11,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "b9a1e4399d2c27859b25832f933349511ba516ab5a10ddebe7d9299a3138a0b0",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "5b79a9ecb641ae6230c68a30",
+      "line": 12,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "3813a8631a7d33cdff7f8f33a3f5a960196d2999d3fe02000e5f6b8456dcd277",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "964d2be82ea23971f88b57e5",
+      "line": 13,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "b3ea575cde52fed21f2d495fcf6a33bb51b602e1c0af6f88b7c466ccd9519e65",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0be86cd023b6f41aea32c2cb",
+      "line": 17,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "789c3cf2bdfb7a7892e4a401bfd8e0987c6bebdd305717786d681cacd6a87d93",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "05c179c8237355dd906383ac",
+      "line": 18,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "a7638e0d940a81f594c7337c652425e0a6bb7dc4b62f41859a4c58d812110c1e",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c8e18c2e4beddeac26d22e53",
+      "line": 19,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "ff6fd73e533ada3c5c0bad70422a747202f06439e1495d1f8439fa4101cd893d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c248228999898683ed1e3e5c",
+      "line": 20,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "18ae4bd41760f7b25fa461abc1d719d58d777c999f6ddd4edd8dd93434155e16",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "8ab43c6c8c3863d44d5625f4",
+      "line": 21,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "c0e378b6668b2e987c524ff7daf3e7b55844bc051f41bd4eb5d419ade6fb6807",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "14352ecadeed455d087d9b13",
+      "line": 25,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "224ace40caa46e84bee295e17742d50c04d1934632e5a669f10552afdc13139e",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "712acbc124b1028af72b4466",
+      "line": 26,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "9b62ed15dc3a9053b4e447c8e2b3c2467ef5a500fe59deeaf446459387f7b35c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "15cc65af83c785a7f18b5355",
+      "line": 27,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "0041fd667b05443201f361d20f919af3d3590fea547c09c0a3d029b4b91f249d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0c77afe3a4afa456f40ceed3",
+      "line": 28,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "291d1183d6115e70e89dd7c28a82b3bea2880ee154b60b7affc52ccc48f78ddd",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "143814bc8a0bd433850ebab4",
+      "line": 29,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "b3d660ce5dab757f35ca5e2f0b7d0485277677db820b3949aa6691619b3d977d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c159ace1b0bf121bfeac8d88",
+      "line": 30,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "dd15c0fc4e43d9a644448d9b2b83a17956503e076f3bd1e42e859ce9b5b2211f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "924755995160f5607476583d",
+      "line": 34,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "3c44661b8d1b271b90ce5b2b794f13ccadd34c3708f5c0fb2dccb96387d24415",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "38430b1f539e3aff2100e9d1",
+      "line": 35,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "13730a2ee7b82b9566ddf5ce987d4f1f67f22123c6904e5c9b0f90197d43e2a6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_content_namespace_core.rb",
+        "_plugins/jcem_content_namespaces.rb",
+        "scripts/test_content_namespaces.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "ec5bb196d9ec5b02cc02544d",
+      "line": 36,
+      "rcf": "RCFs/namespaces-editoriais.md",
+      "sentenceSha256": "6db22dc26fb4bcad1fd2d69bc52730976342a590cf537725246ab78d9ef89825",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "901167da90d83b042c3ca2aa",
+      "line": 11,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "1fe042d598925998f48bbefca213991ebbe6024dd739cdeb2c794341bd804189",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "b1f0c75cc72b7007733c3aa0",
+      "line": 12,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "ba672278e8106f9553b03f1b98c1ad70b0bad66b620d6191bc97d38657dfd947",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "0295d924ba0fe861b3ae2570",
+      "line": 13,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "8ff56ef3aff1255a254bfcb62c13befe20802cfcbb026a73e7d1b136d76c8308",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "82e746ff9af2e0155b6197c3",
+      "line": 14,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "49d670113b5e713dd0c6d185d18987ccbdac12bb8d6659e3ea914ddc4012af0b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "13d3ffbf0e965229e97a4312",
+      "line": 34,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "84f06be438e8f7912f57db2e8d65169cd9cb250ea2854908f45c2105d5b0f0ed",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "1cb0665bad45f2cbe73ec0c2",
+      "line": 36,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "d745a125ea7d0efcec03383a3e66d3b71c512f9325a42eff8282b69613f0b2a5",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "c01b82c91d295e7c26914a87",
+      "line": 38,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "5b90fe28a3c62268889815e1023e3cf71ebb7cb32717d86b39aa684b37a4f2a8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "d93ccd0e384de9d6d087c214",
+      "line": 42,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "c01cc740d4f0d98397a096af96f0e16b40de52a2b16136e28baf80c92aadb3a2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
         "scripts/test_editorial_accessibility_policy.rb"
       ],
@@ -7283,6 +9076,851 @@
       "line": 43,
       "rcf": "RCFs/operacao-da-ia.md",
       "sentenceSha256": "a126502ee4d993d5ba1b968e58ef96120671112aee91a695cdf23a03199c70fa",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "f3ec94b4d8280454227cd8ad",
+      "line": 43,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "50707063ccafe7f3b377249a16b059427f33f4af443197e8f178471e4cd46fd8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "3cc85a155e06c3eb7c659fb9",
+      "line": 44,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "74c579f033c1a0ebea02c463fda955f4b694681fb9efd71a5d2cbb880f04cd9b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "1de76b6bba03480718695252",
+      "line": 45,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "02086de66cdd9436d6cd98e38349e99ab719dc03ef450a9fe5081a2d5ad8173a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "f3fe8f1a25a21a6c6cbdd5a8",
+      "line": 48,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "6dce8dc71fb6616af17eaccc266ff4a047804c2f5dcf711c5eed003a704d4ef7",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "8f8dba48fa1a77f08f98355c",
+      "line": 49,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "cf0284100acdd52d2c321787baab5116295a56dd92d287426d23b04c114b43fa",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "aee3e5df9f988b98e3b0b9c6",
+      "line": 50,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "c2ca2c64156455ea0acf468ce5b2e7aadbbbe9c3b278c429b58f319381c8584c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "ffe4047949882fadeabe2de6",
+      "line": 54,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "b0e8f89aed062ee792eefa314a06406eef0850ad38695ecc03f0b0d5188a7bad",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "397137139032502b3544f951",
+      "line": 55,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "cfd86e668e2cf9ddc339481d38dcbee1619f76dc981b38454a0b597f12e585f2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "f8f58819f7bb02a25371d0a0",
+      "line": 56,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "a9962b29d3ee7961081441e26b45387a489eb181d3e81f072e56fd47ec0f83b6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "agents.local.md"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "126a1c3b5307a0aeac69ac2d",
+      "line": 57,
+      "rcf": "RCFs/operacao-da-ia.md",
+      "sentenceSha256": "33d4835c57742526133f7883db66721ec0604e74778d0e077f5d8dc1cca525c7",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "05db4af9c6f3012c6fd45d2c",
+      "line": 11,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "378f07875094353ac270c5264198f82b961c50a2b2041d42deaf21269147f372",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "5a144c2c22d65578b92131c7",
+      "line": 14,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "86880e089c4917c569f36e775baa2291c35a730ed1e077041a5724ff480da957",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "36d1c45d147e846e86c71853",
+      "line": 15,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "0b23a8c6e87fc31e905b3dd123eddfc837a7edc744a2e23e15b6078889b1dd79",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fc74b77aa0a2dd4737f18eba",
+      "line": 16,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "9223fba195824c321b7de9d836115254f2708a0adf542ef87b6e2d98c12b5fcc",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "9ca2a16552ea41d84da3be54",
+      "line": 17,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "42e18ee2e47d05f8e0f002dbbfc58c053da4844c2abfc6b1802375ff6cec85f8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fea51c565a34fda3ebf5eb5d",
+      "line": 18,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "898aef235011e1d63e28200c5d79da53cb6a61663c80607b1cf296fe6b34bd63",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0e9738efe51c37aeb9642418",
+      "line": 19,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "8f9a5504227a190faa11592555cee424bfe997ea7f012d9358a9b59cb337875e",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "d9f03e4035239b20c9449e2e",
+      "line": 21,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "c88a7c833b95af1a5026cd09e6f974c657c9bc03ebcdf795605c3ddc4c9ec1b1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0897b1247256747be89839f4",
+      "line": 22,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "62a73014834e95037c0a38d5b20beb9738beb874a229e1b50fb4dd7ddf815365",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "d68d4d9e56365d7e7802ea11",
+      "line": 23,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "bc3e25637d311396be48403e6be9a7656d6f6be9aac47ee899aa7b18e83e5963",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "42a90ffd40add5fbe900da79",
+      "line": 24,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "8f0a97f31b6927f53dfda13ff086aad98e798f32ade5a90f672275fdb5a505f6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "dca7114bc37381f11e2d33a1",
+      "line": 26,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "e40b6f9c2e671e37dc54a528c1bddc9e02abab52a9b0078a35fb03c2216f3387",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "4f201935b2b21508f0210b5b",
+      "line": 33,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "1dbe5a720de36d94d7f3cfe415a11cff8aaedb5d26d5751315b88a5dd705a6d2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "8b05a550e14ef7b6f95a3176",
+      "line": 34,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "35c0081dfc3b38b322f990702518f38f0ce854d3c4a3cae2b6a7d2a10bb75d7d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0b2a73ddd3907bbe447697c6",
+      "line": 35,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "89a5df0fba045a83120bad3c2b07a9ad26e977a2362f45fa8704668610c4d162",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "30f8aba77adbfc5e32a9e6ce",
+      "line": 39,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "0e9b53c85b7b64ace1a113e09298771171caff1a0e463463097a187c7658d9d1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "22be628a01ed10c617eeea65",
+      "line": 40,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "2884c3583f5bc0b7ed506e1e5d256f55ec19426e388b92a07efde66814bfc41b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "b3a2d027cbd3200e827338be",
+      "line": 45,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "c38494e702069b4d5d88c39c53c3aa309ccf62a76095867670d2d2a42c3485ee",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "4681d494f19ed360e018bc07",
+      "line": 46,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "27db25440e1db1f551b99df3ac1f14b7ce59321c59cebf0ca35a4838b8a85a72",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a8ab77fce73da5bd65e6d7e3",
+      "line": 47,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "e026db084f3e82d8fc35097297ec6a212b6f204653546b8f322f0c76b9de38d4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "fa6516687d5a0dab8cb7c0e6",
+      "line": 48,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "e873f778ccbf47370e876944a518a0bd5d6f88e4051fff36cfcfd7fb7db8d41b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".github/workflows/jekyll.yml",
+        ".github/workflows/scheduled.yml",
+        "scripts/publish.rb",
+        "scripts/test_jekyll_source_state.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "22b42fbde7e880f845db5402",
+      "line": 49,
+      "rcf": "RCFs/publicacao.md",
+      "sentenceSha256": "2b2c0783f5e671ca4d17a7d490fca51cc8ba489ae1ff14d50bbe962ffd3d50dd",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0324a352a407fa2a26e9e34b",
+      "line": 17,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "f3bfa69787a3f85659d9d27fae6aced1ee72ca7d6bcc85582cc11d3f50511751",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a9055e4077f9a234070101d8",
+      "line": 22,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "256b5e11f78a7022dfe82b8788f8414b5947ddf0c7edbefe840b9665c6d2c581",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "a587a315e3ce89be052c3ef8",
+      "line": 28,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "6fdcbfa278f2dfdd8d3cd0aded5bc2abcebcf00d1d97eb8db5c5d710cb6e4fb2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "714ee1ef581e3e117459c538",
+      "line": 40,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "bf16757d110445341a069b58ae97c81a59ff937d04f95009bd222abbc606b753",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "7488fd32b811aa58492cde51",
+      "line": 50,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "15b8f420a856a7f74ef4dd2fdc1327242a4943a1e56a17acde6dcfab3b1b1132",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "1ff059aba5803c36dc5563a0",
+      "line": 55,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "4206e6fe249352778bff8c44b2507c00c9b80984a7dc6149d04a1c0389e631ed",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "8f5e547d3fac8036aeae33fe",
+      "line": 101,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "438a564bd82ad54e9772dabccf2b64a833c55c503209120947000b953921338f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "dff03d3925fe441afd465656",
+      "line": 122,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "cf024d639e0b3c1a5e1ad679f2852bc3ccdd42c7b3e93a7060a7420c23cfc90d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "767115ea01a6b0c99e8e38fb",
+      "line": 124,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "1c8dabaa6f770e2c8fe99b28dfd1999f04db648f4a9f45118cb008c0317c8122",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "36f517154d867120ddf62390",
+      "line": 125,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "6a85759eb70a5f3b3e612cb00a17ddf13ea3f81698a3651e69ac4eca041f4bf6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "e01181c24bf948e1f9db3c45",
+      "line": 126,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "02254ff934a6794fc131ca122674fb16274e4c581648b017af7e60b957ff18b0",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "8a16e95e06b9fda0e1921d84",
+      "line": 165,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "5fedf683e010a91ee81fb6883aee89721865cd0f98f0f9ea49713ba3721fd4ae",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_data/uber_campaign.json",
+        "_pages/anuncie-uber-contrato.html",
+        "_pages/anuncie-uber.html",
+        "_plugins/jcem_uber_campaign.rb"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "c4301d55709d88d5a5d0f43b",
+      "line": 185,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "9067fb37be8a563e1f9146a0c8fc10a5209e7bc6c2a291492a9fb9a8440b9f33",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "ea91836b6cb19790282e4bf6",
+      "line": 191,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "04aedac85bf6888e25bb2b7172d870f95af5f369f9ff3d0f75c08cbbcf0f2e64",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "6a8dd6524dc0af2d86ece914",
+      "line": 192,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "bb96486388adc7204ff9184a765ce1864ade492166465a46a85911d864558a7a",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "255c6867b7ed5d699d1fb6aa",
+      "line": 193,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "a6d2ebd01fda0584dea32e55c4e633494a2ff4b2cad87a35e662b1a0b1a9ef64",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "fa96ff21a6b6337093a455f6",
+      "line": 194,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "55d9ec466c7e92a338e96c1c0496ae1cb7a2b0dd87a086e6afbb074f61d3e568",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "b20bfd49a7d7d9612ee10310",
+      "line": 195,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "606ae49d392014e6e410e3d443378ee52b91412f6a0c06432907bd16f4d01ddc",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_includes/jcem/uber-campaign.html",
+        "_pages/anuncie-uber.html",
+        "assets/css/uber-campaign.css"
+      ],
+      "commit": "df477896a00046a6447ed0af6a29977b74cb57eb",
+      "ft": "FT-119",
+      "id": "2213a1c9f044e47e44dfac32",
+      "line": 196,
+      "rcf": "RCFs/publicidade-uber.md",
+      "sentenceSha256": "b00b51cc6c49aa3b06a2bcd96cbd7a0e9079ec7c43cac04dc3eeadcba022fc13",
+      "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "_plugins/jcem_footnotes.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "83f9e03f1bc002f09048b508",
+      "line": 14,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "b7bf3ca47091e85b3f8061953c1b61ab322d59bf67df343b7403efa085b1ad83",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "6e8c31635e0b7a02305d7e17",
+      "line": 16,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "7dc2df4a1af5cf810964f7b05ecf7a24b895b30f2e955294ed538f09d09355a0",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "6bf227b91d03831c9c6f9d88",
+      "line": 17,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "cbf5835a4367bae667f0949b3b8c43a470421cb336bc9de538d5c300b7d24bdd",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "ab94c66b654945b1674de6c8",
+      "line": 18,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "2a6921ad95a3ea9de972f8e0d2cbe360c97376f5170cd82a3a1d5e6000993ef3",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "assets/jcem/ts/site.ts"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "d1385b197ec9975cad5af595",
+      "line": 19,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "f33a0a27c2f605e5b46ad083024186e214839ed0106bf5a58ad881c16bac3174",
       "state": "pending",
       "syncCommit": ""
     },
@@ -7336,6 +9974,46 @@
       "line": 21,
       "rcf": "RCFs/referencias-e-footnotes.md",
       "sentenceSha256": "2a9d9e1f297f56cba3ec273c8dc8a6d3a5db5f81f582579663a737d1648274b0",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "package.json",
+        "scripts/test_footnotes.rb"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "53bd8c2bcadd026be52bcab4",
+      "line": 35,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "e9caa95c696d24041d476f7be4345f1263bfaffaf4e1bc458c7c1ef294a5d39f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "package.json"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "61e4eed760ce94b28d46ec2e",
+      "line": 36,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "cc6b45b9734797df4a1374f2b2d6974cde3b63cb92d57a9181cc5592fda565c1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/validate-visual.js"
+      ],
+      "commit": "",
+      "ft": "FT-117",
+      "id": "da27ee5c2ca4657e6954b8ca",
+      "line": 37,
+      "rcf": "RCFs/referencias-e-footnotes.md",
+      "sentenceSha256": "756ab321eab622f108139ef372b846b41037f17aea5b2e1cbb84e28d2264fec1",
       "state": "pending",
       "syncCommit": ""
     },
@@ -8105,684 +10783,211 @@
     },
     {
       "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "503bd780880f3e255b6c1ded0883e55944786aba",
-      "ft": "FT-117",
-      "id": "69d5d41a6ebafd4b6bd02961",
-      "line": 14,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "6e472753ff72055e6e11a6cc93a5e38edf232e4e32960c75991c3e043691506d",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
-      "ft": "FT-117",
-      "id": "2a3b20c74ab73fd71b62ed46",
-      "line": 17,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "a1f6b8bced2070c800653793fd0d61bbbfab80f8827ca4bc252d0a31548c4b4e",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
-      "ft": "FT-117",
-      "id": "80c908c36fb30acab1d78f3a",
-      "line": 18,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "df489550852831943ec431063094ed7d3dd4798b8f5449973b663526338661f1",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
-      "ft": "FT-117",
-      "id": "58f42ee99e0f91ae1483b0f5",
-      "line": 19,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "7e903a0f3e6649ea81bf1053072ed40f9f63016a2ceb4cdf4b18ee2dc2ced912",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "f72c801698d0c363e6e9ba2b4863c746b73244c2",
-      "ft": "FT-117",
-      "id": "30a6f544230c98178ff4771c",
-      "line": 23,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "9ef584400647836a0d2b25a94fa25c2fb5e6576a580d795cc693943e6e218281",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
-      "ft": "FT-117",
-      "id": "715b7e05db4be6caeab1d9c0",
-      "line": 20,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "e68c02066315034c8e15e68f0d5a222354141486eab6c65b4b8d02f33a14a0a5",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
-      "ft": "FT-117",
-      "id": "06baa8f1262beeaf58587351",
-      "line": 21,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "7ef8b58281754f3346858c0b9609fb7940df7c6cd01fc162171a74001ea122a8",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "a1f33e355415147f22a10fb334a1f1c0404e2a80",
-      "ft": "FT-117",
-      "id": "25f26918fbbc1cfbbab37f15",
-      "line": 22,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "26e6dfb01ba27a5da9a1cff8e553ceb2ce5375aaf1ae717c68756356b0c8dd97",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "9e22e049cf2497246c9f55e1",
-      "line": 25,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "fa693715e66543e85a0fa5b23aa73ccf06722a7351586d0c3210637c8f296559",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "23e6e006b68537ccdc395a1f",
-      "line": 26,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "b33b361836a783ddb0d2a2ab8034117a1e9958c0a439e03f75f561e41498caed",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "61d1f517cbaf3a90db688bc6",
-      "line": 27,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "e524068b4cfe9f49ec514076ed8cdaef802cdc9f63f96fd712aabee8e98073fa",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "c4497b0e5103558d6e922e2f",
-      "line": 28,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "58bb027a695b6b45330fde4a7eb853391c28180e72d33cac6a5ee5769a36fb34",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "2dba5afea7ac86e19b86d48d",
-      "line": 29,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "67c29dabd1ffca5b8238d6779de6010449a7c2dbcdbf8f4f9d588eba5d033f40",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "090f9b421ebab00daf062c1070d1bddb8871093f",
-      "ft": "FT-117",
-      "id": "eea082677cc293fb10f5ee17",
-      "line": 30,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "99bf881c8e341268766c8410affd7ab5cb8dd15a7c002b1e6be254651a583aec",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "dd21428697dcee9203a26cf5733a495bd8f7a06c",
-      "ft": "FT-117",
-      "id": "e4cddaff5b034f5bcdef0d1e",
-      "line": 31,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "d418de7387d7aa926b751c2b3f7a00049e9fb05b6e392a65146a66aeef6aa43f",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "dd21428697dcee9203a26cf5733a495bd8f7a06c",
-      "ft": "FT-117",
-      "id": "8e4cb8150faa764d5d88e027",
-      "line": 32,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "5dbefcf06821468bab006ed9486a6742a9923782cc943af357b4bd743010d86d",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "_config.yml"
-      ],
-      "commit": "ce055c5282a115b7b1c6172c6de22d8581961eac",
-      "ft": "FT-117",
-      "id": "a32d7ccbde12609f56b375df",
-      "line": 36,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "04906b1800e16c5a37b1a88e6615f3c06c4dd597fed63e37ff06584819b6e47a",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "40a1eabc5cc684ba0cac18b48f5ebff27d1b8bb9",
-      "ft": "FT-117",
-      "id": "01144a9fdd09cd1d872de5eb",
-      "line": 37,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "06fd36968cb16d9d5a7ea185fbc2b86b7ff739931c9c8f2902fa36f457db0aaf",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md"
-      ],
-      "commit": "40a1eabc5cc684ba0cac18b48f5ebff27d1b8bb9",
-      "ft": "FT-117",
-      "id": "de7f389ef29d1f7f3086965d",
-      "line": 38,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "882b07fa3ddf13db25dc9b11d4fd0d12400a45d73f19bbbc0c395450f7b54977",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
-        "scripts/test_editorial_accessibility_policy.rb"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "95b889cb62b71d770aa10855",
-      "line": 42,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "24786f24071718b26ef41e49a6d0ad57f5b855183c2f45dd0dea973a9004de7b",
+      "ft": "FT-121",
+      "id": "feb689ec7c7f9578c7916346",
+      "line": 10,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "5e012fa053a2c6bafa0393827e7b1d6e7c5bbefe667231891d66711366d8363a",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "scripts/test_footnotes.rb"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "b39ff2f307be45a83529fd0f",
-      "line": 43,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "558e93c7c90953470173e4c4d3bcc87c9ae77fbdd1df92b2109e690f1713c1fb",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "scripts/validate-visual.js"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "34e8dd8c99bd1d255c3b636a",
-      "line": 44,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "bad969b2a8e17c4bad014779f03fc5f3e762a396bb55042f9cf687a0fcc3d0a5",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "scripts/test_content_namespaces.rb",
-        "scripts/test_published_posts.rb"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "0d58337ec4a2689382983f45",
-      "line": 45,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "0a1c0256123ec1a7892b5b77621ddbfd24dd1a6b84413cd197062fb1bfe0298e",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "scripts/test_content_namespaces.rb",
-        "scripts/test_published_posts.rb"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "613cc8dfa03a1330ccaa2056",
-      "line": 46,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "792f7b146455d4acbe6156b845641e2c474b3089db13631695f43f5bf5a20993",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        ".ia.rules/local/skills/editorial-accessibility-review/SKILL.md",
-        "scripts/test_content_namespaces.rb"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "28b8191b0c993a678c03688b",
-      "line": 47,
-      "rcf": "RCFs/bate-papo.md",
-      "sentenceSha256": "a7f1edb1d982bee872decfd963e14bfc00250accbeb6009fc5293a601ce56d49",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "_sass/minimal-mistakes/skins/_variables-custom.scss",
-        "assets/jcem/css/jcmain.scss",
-        "scripts/test_quote_runtime.mjs"
-      ],
-      "commit": "0e492a822aa3f24f41ce6ca7caf458887b182de6",
-      "ft": "FT-117",
-      "id": "82e6ce03d932ed49c64597d3",
-      "line": 53,
-      "rcf": "RCFs/citacoes.md",
-      "sentenceSha256": "55ee563672f7fd4d30fdbc59be32cf73c73e9963dd13d4fd0aefe631b6827604",
-      "state": "synchronized",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "901167da90d83b042c3ca2aa",
-      "line": 11,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "1fe042d598925998f48bbefca213991ebbe6024dd739cdeb2c794341bd804189",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "b1f0c75cc72b7007733c3aa0",
-      "line": 12,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "ba672278e8106f9553b03f1b98c1ad70b0bad66b620d6191bc97d38657dfd947",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "0295d924ba0fe861b3ae2570",
+      "ft": "FT-121",
+      "id": "a226aa86a13106439fd7bc6a",
       "line": 13,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "8ff56ef3aff1255a254bfcb62c13befe20802cfcbb026a73e7d1b136d76c8308",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "adba2a01d685e5e88a4f2d36a657e338ba645feec3d488421b3888bd80be2c5f",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "agents.local.md"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "82e746ff9af2e0155b6197c3",
-      "line": 14,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "49d670113b5e713dd0c6d185d18987ccbdac12bb8d6659e3ea914ddc4012af0b",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "13d3ffbf0e965229e97a4312",
-      "line": 34,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "84f06be438e8f7912f57db2e8d65169cd9cb250ea2854908f45c2105d5b0f0ed",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "1cb0665bad45f2cbe73ec0c2",
-      "line": 36,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "d745a125ea7d0efcec03383a3e66d3b71c512f9325a42eff8282b69613f0b2a5",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "c01b82c91d295e7c26914a87",
-      "line": 38,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "5b90fe28a3c62268889815e1023e3cf71ebb7cb32717d86b39aa684b37a4f2a8",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "d93ccd0e384de9d6d087c214",
-      "line": 42,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "c01cc740d4f0d98397a096af96f0e16b40de52a2b16136e28baf80c92aadb3a2",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "f3ec94b4d8280454227cd8ad",
-      "line": 43,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "50707063ccafe7f3b377249a16b059427f33f4af443197e8f178471e4cd46fd8",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "3cc85a155e06c3eb7c659fb9",
-      "line": 44,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "74c579f033c1a0ebea02c463fda955f4b694681fb9efd71a5d2cbb880f04cd9b",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "1de76b6bba03480718695252",
-      "line": 45,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "02086de66cdd9436d6cd98e38349e99ab719dc03ef450a9fe5081a2d5ad8173a",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "f3fe8f1a25a21a6c6cbdd5a8",
-      "line": 48,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "6dce8dc71fb6616af17eaccc266ff4a047804c2f5dcf711c5eed003a704d4ef7",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "8f8dba48fa1a77f08f98355c",
-      "line": 49,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "cf0284100acdd52d2c321787baab5116295a56dd92d287426d23b04c114b43fa",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "aee3e5df9f988b98e3b0b9c6",
-      "line": 50,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "c2ca2c64156455ea0acf468ce5b2e7aadbbbe9c3b278c429b58f319381c8584c",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "ffe4047949882fadeabe2de6",
-      "line": 54,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "b0e8f89aed062ee792eefa314a06406eef0850ad38695ecc03f0b0d5188a7bad",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "397137139032502b3544f951",
-      "line": 55,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "cfd86e668e2cf9ddc339481d38dcbee1619f76dc981b38454a0b597f12e585f2",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "f8f58819f7bb02a25371d0a0",
-      "line": 56,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "a9962b29d3ee7961081441e26b45387a489eb181d3e81f072e56fd47ec0f83b6",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "agents.local.md"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "126a1c3b5307a0aeac69ac2d",
-      "line": 57,
-      "rcf": "RCFs/operacao-da-ia.md",
-      "sentenceSha256": "33d4835c57742526133f7883db66721ec0604e74778d0e077f5d8dc1cca525c7",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "_plugins/jcem_footnotes.rb"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "83f9e03f1bc002f09048b508",
-      "line": 14,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "b7bf3ca47091e85b3f8061953c1b61ab322d59bf67df343b7403efa085b1ad83",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "assets/jcem/ts/site.ts"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "6e8c31635e0b7a02305d7e17",
-      "line": 16,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "7dc2df4a1af5cf810964f7b05ecf7a24b895b30f2e955294ed538f09d09355a0",
-      "state": "pending",
-      "syncCommit": ""
-    },
-    {
-      "artifacts": [
-        "assets/jcem/ts/site.ts"
-      ],
-      "commit": "",
-      "ft": "FT-117",
-      "id": "6bf227b91d03831c9c6f9d88",
+      "ft": "FT-121",
+      "id": "5b4999413a1c690265709414",
       "line": 17,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "cbf5835a4367bae667f0949b3b8c43a470421cb336bc9de538d5c300b7d24bdd",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "9b1d9f095decee8c2b0a066f68caf7d4cfa1b585382c7847184389e20c614aa7",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "assets/jcem/ts/site.ts"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "ab94c66b654945b1674de6c8",
+      "ft": "FT-121",
+      "id": "6424625680f89ab607ce2ae0",
       "line": 18,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "2a6921ad95a3ea9de972f8e0d2cbe360c97376f5170cd82a3a1d5e6000993ef3",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "530284a85c9016feb507ba554d5d693ee1dff2cd46c9b6329b659aae54624a92",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "assets/jcem/ts/site.ts"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "d1385b197ec9975cad5af595",
+      "ft": "FT-121",
+      "id": "89552904e78ad2bcabf437a1",
       "line": 19,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "f33a0a27c2f605e5b46ad083024186e214839ed0106bf5a58ad881c16bac3174",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "e47e1d7ebdebea2b4fe850aaa8de09288cdd4b03501929f57eb425e2a7f5c929",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "package.json",
-        "scripts/test_footnotes.rb"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "53bd8c2bcadd026be52bcab4",
+      "ft": "FT-121",
+      "id": "009eb1e4de615d00d1d1fb66",
+      "line": 20,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "6eccfb9955cb04076927cb93cdaa82a0e1db478cffca1e0d1f9ce5c3a3242945",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "cbc45106ac814cef961e0f99",
+      "line": 21,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "867b4f2bb818f8dbbf9ae2afc90d28c73dfb3902e6a16f4ea51d350538954293",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "3ee3886c5de03101f888a50b",
+      "line": 26,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "9c93e977eab4303c1930ca7c4002d7ce16024800128ee90bf94661592c199ff9",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "44bc15be6af3aaf24763c6ab",
+      "line": 27,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "91ffe8e4fb835bc213bff32adce4faf90ebc8761d88ca526bfb2372f26acac21",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "0595a6509f6b526cf222e273",
+      "line": 29,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "d17f995cddd66440d300cc245f7effbf32ad86e772ea8ee8c7b4bcc16c3ed561",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "4125a4cc516879649335aac2",
+      "line": 33,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "38d8c70bbab436a032283816ece7b32e2a8093945c020392507e7df57a42201b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "246c393c6b942deb7a10c8d6",
+      "line": 34,
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "8157a0e82dccc160b95d3c41e44b00479a69e5d0c7205709685016816750132c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
+      ],
+      "commit": "",
+      "ft": "FT-121",
+      "id": "cb4e21d62b203bfef495f2c2",
       "line": 35,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "e9caa95c696d24041d476f7be4345f1263bfaffaf4e1bc458c7c1ef294a5d39f",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "17d8b3301188b89fe07b7b8d12a3d96ba83b2c90845a527a40857312caca1e0d",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "package.json"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "61e4eed760ce94b28d46ec2e",
+      "ft": "FT-121",
+      "id": "a46b57d40c642c9a47b87ad3",
       "line": 36,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "cc6b45b9734797df4a1374f2b2d6974cde3b63cb92d57a9181cc5592fda565c1",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "8c30a730c8da526d233b94d23400530819c0789bb97310b34c22852828e163d7",
       "state": "pending",
       "syncCommit": ""
     },
     {
       "artifacts": [
-        "scripts/validate-visual.js"
+        ".ia.rules/local/skills/egw-source-verification/scripts/egw_source_verification.py",
+        "scripts/test_egw_source_verification.py"
       ],
       "commit": "",
-      "ft": "FT-117",
-      "id": "da27ee5c2ca4657e6954b8ca",
+      "ft": "FT-121",
+      "id": "63527e73a6b5d7dcc2076041",
       "line": 37,
-      "rcf": "RCFs/referencias-e-footnotes.md",
-      "sentenceSha256": "756ab321eab622f108139ef372b846b41037f17aea5b2e1cbb84e28d2264fec1",
+      "rcf": "RCFs/verificacao-fontes-egw.md",
+      "sentenceSha256": "f849f4087aa5361a111ddff3f9bff782cf9229756068ddb545a03d71fa267004",
       "state": "pending",
       "syncCommit": ""
     }

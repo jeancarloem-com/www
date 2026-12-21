@@ -164,3 +164,8 @@ Escopo: carregamento inicial, loader global, recursos pesados, skeleton loading 
 - Varredura de fontes publicáveis DEVE falhar diante de URL de asset em `web.archive.org`, sem reprovar `source:` histórico ou hyperlink citacional não incorporado. [e983edf]
 
 Referência técnica: [Open Graph protocol — imagens estruturadas e arrays](https://ogp.me/).
+
+## Requisitos em validação
+
+- Nos modos que compartilham a zona horizontal entre Hero e título, as duas barras DEVEM coincidir nas bordas esquerda e direita com essa zona, até o arredondamento subpixel. Medir também mudanças de zoom, orientação, viewport e motor. Preservar o vidro, a sombra, a flag e as extensões de pintura dos modos de viewport, sem compensações por navegador ou artigo. [PENDENTE-CODIGO]
+- O Hero reutilizável DEVE contar quadros, mantendo imagens, camadas, textos e ações de cada composição agrupados. Um quadro conserva o modo estático, vários usam slideshow na mesma base. Manter todos os modos e opções anteriores. Controles manuais configuráveis em posição e visibilidade não podem cobrir conteúdo. Avanço automático é opcional, temporizado e pausável. Scripts controlam estado, gatilhos e tempo. Somente CSS/SCSS executa as transições `fade-in`, `roll-up` e `roll-down`, respeitando movimento reduzido e navegação por teclado. [PENDENTE-CODIGO]

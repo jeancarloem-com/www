@@ -11,17 +11,17 @@ As solicitações ficam vinculadas à FT em [estado canônico](./.ia.rules/conti
 
 - Este arquivo é a SSOT superior do produto e governa requisitos, negócio, arquitetura, contratos e critérios verificáveis, ressalvado o domínio operacional de `AGENTS.md` e associados.
 - A ordem aplicável é `AGENTS.md` → este índice RCF → sub-RCF roteada → configuração e implementação → README e demais documentos subordinados.
-- Cada sub-RCF especializa somente o domínio indicado. Regra transversal deste índice prevalece; conflito entre especializações deve ser resolvido pelo escopo mais específico sem reduzir contrato superior.
-- Sub-RCF nova ou alterada deve residir em `./RCFs/`, possuir link relativo real neste índice, declarar escopo e não duplicar regra já centralizada.
-- Mudança material deve atualizar no mesmo ciclo a sub-RCF aplicável, implementação, validação, rastreabilidade e documentação de uso.
+- Cada sub-RCF especializa somente o domínio indicado. Regra transversal deste índice prevalece; conflito entre especializações deve ser resolvido pelo escopo mais específico sem reduzir contrato superior. [PENDENTE-CODIGO]
+- Sub-RCF nova ou alterada deve residir em `./RCFs/`, possuir link relativo real neste índice, declarar escopo e não duplicar regra já centralizada. [PENDENTE-CODIGO]
+- Mudança material deve atualizar no mesmo ciclo a sub-RCF aplicável, implementação, validação, rastreabilidade e documentação de uso. [PENDENTE-CODIGO]
 
 ## Contratos transversais
 
-- Comportamento e conteúdo vigentes devem ser preservados durante modularização, roteamento, refatoração e evolução.
-- Visualização web e impressão são contextos estritamente isolados conforme a sub-RCF de impressão; compartilhamento somente pode ser semântico, deliberado e normatizado.
-- Mecanismo, configuração, plugin, componente ou pipeline existente deve ser reutilizado e ampliado antes da criação de fluxo paralelo.
-- Implementação deve ser determinística, portável entre Windows/Linux e GitHub Pages, progressiva, acessível, responsiva e validada no artefato renderizado quando visível.
-- Exceção deve permanecer no ponto único definido pela sub-RCF competente, com escopo e evidência rastreáveis.
+- Comportamento e conteúdo vigentes devem ser preservados durante modularização, roteamento, refatoração e evolução. [PENDENTE-CODIGO]
+- Visualização web e impressão são contextos estritamente isolados conforme a sub-RCF de impressão; compartilhamento somente pode ser semântico, deliberado e normatizado. [PENDENTE-CODIGO]
+- Mecanismo, configuração, plugin, componente ou pipeline existente deve ser reutilizado e ampliado antes da criação de fluxo paralelo. [PENDENTE-CODIGO]
+- Implementação deve ser determinística, portável entre Windows/Linux e GitHub Pages, progressiva, acessível, responsiva e validada no artefato renderizado quando visível. [PENDENTE-CODIGO]
+- Exceção deve permanecer no ponto único definido pela sub-RCF competente, com escopo e evidência rastreáveis. [PENDENTE-CODIGO]
 
 ## Roteamento
 
@@ -56,7 +56,7 @@ As solicitações ficam vinculadas à FT em [estado canônico](./.ia.rules/conti
 | Fontes e dados da página | HTML e assets do build produtivo | Validar conteúdo, ações e downloads no artefato renderizado |
 | Publicação autorizada | Execução do GitHub Pages e URL canônica | Conferir a versão servida e preservar o conteúdo fora do escopo |
 
-- Todo link da tabela deve existir e resolver localmente.
-- Cada identificador RCF deve ocorrer em uma única sub-RCF.
-- O índice deve permanecer compacto e não repetir regras especializadas.
-- `npm run agent:rcf`, a validação de links e os testes do domínio alterado devem bloquear divergência.
+- Todo link da tabela deve existir e resolver localmente. [PENDENTE-CODIGO]
+- Cada identificador RCF deve ocorrer em uma única sub-RCF. [PENDENTE-CODIGO]
+- O índice deve permanecer compacto e não repetir regras especializadas. [PENDENTE-CODIGO]
+- `npm run agent:rcf`, a validação de links e os testes do domínio alterado devem bloquear divergência. [PENDENTE-CODIGO]

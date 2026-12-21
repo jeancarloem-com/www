@@ -14,18 +14,18 @@ A página tem URL canônica [https://www.jeancarloem.com/anuncie/uber/](https://
 Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publicidade em placas afixadas nos bancos de veículos utilizados em corridas por aplicativo
 - **Objetivo e integração visual**
   - Criar uma página comercial completa, preservando a identidade visual, o tema, a estilização, os componentes e os padrões de UX/UI já utilizados no blog/site.
-  - A página deve ser bonita, elegante, profissional, atraente, responsiva e persuasiva, com informações bem organizadas, hierarquia visual clara, boa diagramação, iconização apropriada e leitura facilitada em dispositivos móveis e desktops.
+  - A página deve ser bonita, elegante, profissional, atraente, responsiva e persuasiva, com informações bem organizadas, hierarquia visual clara, boa diagramação, iconização apropriada e leitura facilitada em dispositivos móveis e desktops. [PENDENTE-CODIGO]
   - Comunicar claramente o funcionamento do serviço, as opções de publicidade, os preços, as condições de contratação, a comprovação das corridas, os pagamentos e os meios de contato.
   - Não criar uma página genérica ou desconectada da identidade visual existente. Antes de implementar, inspecionar o projeto e reutilizar seus padrões e componentes quando apropriado.
 
 - **Política de anúncios aceitos e não aceitos**
-  - A página DEVE apresentar, de maneira explícita, clara e visualmente bem diagramada, os tipos de anúncios que NÃO são aceitos. Essa informação não pode ficar implícita, diluída em um disclaimer genérico ou disponível apenas no contrato.
+  - A página DEVE apresentar, de maneira explícita, clara e visualmente bem diagramada, os tipos de anúncios que NÃO são aceitos. Essa informação não pode ficar implícita, diluída em um disclaimer genérico ou disponível apenas no contrato. [PENDENTE-CODIGO]
   - Incluir expressamente, entre os anúncios não aceitos, no mínimo:
     - Anúncios de produtos, serviços ou atividades ilícitos;
     - Horóscopos, cartomantes e similares;
     - Bebidas alcoólicas;
     - anuncios e venda de artigos espiritualistas, políticos e/ou religiosos.
-  - A relação deve ser apresentada de forma facilmente localizável e compreensível, com destaque visual adequado e sem linguagem ambígua. Não omitir, agrupar de modo a tornar irreconhecíveis ou substituir as categorias expressamente indicadas por uma formulação genérica.
+  - A relação deve ser apresentada de forma facilmente localizável e compreensível, com destaque visual adequado e sem linguagem ambígua. Não omitir, agrupar de modo a tornar irreconhecíveis ou substituir as categorias expressamente indicadas por uma formulação genérica. [PENDENTE-CODIGO]
   - A expressão "entre eles" estabelece que a relação não precisa ser considerada exaustiva; contudo, NÃO inventar ou acrescentar outras categorias de proibição por suposição. Outras restrições somente poderão ser incluídas se já estiverem expressamente definidas em regras ou documentos do projeto, ou forem posteriormente aprovadas.
 
 - **Modelos de publicidade e arquivos para download**
@@ -37,7 +37,7 @@ Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publi
     - Ocupação de 100% da área;
     - Ocupação de 60% da área.
   - Preservar a proporção e as características dos modelos ao apresentar as duas opções. Não presumir a orientação ou a distribuição geométrica da ocupação de 60% sem verificar os arquivos e a definição visual correspondente.
-  - Os modelos DEVEM ser impressos em material adesivo, adequado à aplicação pretendida.
+  - Os modelos DEVEM ser impressos em material adesivo, adequado à aplicação pretendida. [PENDENTE-CODIGO]
 
 
 ## Impressão e materiais adesivos — fonte literal 852–867
@@ -47,12 +47,12 @@ Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publi
   - Para impressão profissional direta, considerar a sangria de **3 mm**, conforme informado para serviços como Printi.com, verificando também as especificações particulares do fornecedor escolhido.
   - Independentemente do método de impressão, recomendar margem de segurança de **5 mm em relação às sangrias**, para preservar a legibilidade e evitar problemas de corte. Não alterar essa orientação sem justificativa técnica.
   - Recomendar impressão profissional para obter melhor qualidade, acabamento e previsibilidade, citando Printi.com e outras alternativas pertinentes apenas como exemplos.
-  - A recomendação NÃO DEVE possuir caráter propagandístico, publicitário ou de endosso a qualquer fornecedor.
+  - A recomendação NÃO DEVE possuir caráter propagandístico, publicitário ou de endosso a qualquer fornecedor. [PENDENTE-CODIGO]
   - Não restringir o contratante à impressão profissional: apresentar também alternativas acessíveis de impressão doméstica ou em papelarias.
 
 - **Materiais adesivos compatíveis com impressão doméstica**
   - Apresentar pelo menos **dois tipos de materiais/folhas adesivas** comumente encontrados e acessíveis em papelarias brasileiras, adequados às dimensões e à finalidade dos anúncios.
-  - Os materiais recomendados DEVEM ser compatíveis tanto com impressoras laser quanto com impressoras inkjet domésticas.
+  - Os materiais recomendados DEVEM ser compatíveis tanto com impressoras laser quanto com impressoras inkjet domésticas. [PENDENTE-CODIGO]
   - Verificar essa compatibilidade nas especificações dos produtos ou fabricantes. Não presumir que todo papel adesivo seja compatível com ambas as tecnologias.
   - Para cada opção, apresentar descrição curta, características relevantes, compatibilidade de impressão e orientações essenciais de utilização.
   - Priorizar alternativas acessíveis, facilmente encontradas no mercado brasileiro, sem transformar a página em catálogo comercial ou promover marcas específicas.
@@ -98,7 +98,7 @@ Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publi
 
 - **Contato e contratação**
   - Disponibilizar local apropriado para contato telefônico, exclusivamente pelo WhatsApp.
-  - O acesso deve abrir uma conversa no WhatsApp, sem oferecer ligação telefônica convencional como canal de atendimento.
+  - O acesso deve abrir uma conversa no WhatsApp, sem oferecer ligação telefônica convencional como canal de atendimento. [PENDENTE-CODIGO]
   - Exibir o contato de forma clara e acessível.
   - Não inventar número de telefone. Localizar o contato comercial já configurado no projeto ou registrar sua ausência como pendência.
 
@@ -119,11 +119,11 @@ Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publi
 
 - **UX, organização e apresentação comercial**
   - Estruturar a página em seções bem delimitadas, com progressão lógica e leitura escaneável.
-  - A página DEVE apresentar as informações com diagramação visual deliberada, clara, fluida e responsiva, facilitando a compreensão, a leitura e a localização rápida de cada informação por pessoas. Esse requisito se aplica à página como um todo, não apenas à sua adaptação técnica a diferentes tamanhos de tela.
+  - A página DEVE apresentar as informações com diagramação visual deliberada, clara, fluida e responsiva, facilitando a compreensão, a leitura e a localização rápida de cada informação por pessoas. Esse requisito se aplica à página como um todo, não apenas à sua adaptação técnica a diferentes tamanhos de tela. [PENDENTE-CODIGO]
   - Priorizar **alta densidade informacional com baixo volume de texto**: comunicar o máximo de informação útil com o mínimo de conteúdo textual necessário, por meio de hierarquia visual, agrupamento lógico, títulos objetivos, rótulos, destaques, iconização e recursos de apresentação adequados ao conteúdo.
-  - Evitar prolixidade, parágrafos longos, repetição, explicações redundantes, excesso de elementos decorativos, blocos visualmente pesados e poluição visual. A página NÃO DEVE ser excessivamente textual nem exigir leitura extensa para que o visitante encontre preços, condições, restrições, modelos, orientações ou meios de contratação.
-  - A concisão visual e textual NÃO pode eliminar, ocultar, enfraquecer ou tornar ambíguas informações relevantes, condições comerciais, restrições de anúncios, disclaimers ou disposições contratuais. Reduzir texto sem reduzir conteúdo essencial; organizar informações sem escondê-las ou dificultar seu acesso.
-  - A composição deve manter fluxo de leitura natural e hierarquia consistente em desktop, tablet e dispositivos móveis; não basta reduzir ou empilhar elementos sem reavaliar sua disposição, prioridade e legibilidade em cada contexto.
+  - Evitar prolixidade, parágrafos longos, repetição, explicações redundantes, excesso de elementos decorativos, blocos visualmente pesados e poluição visual. A página NÃO DEVE ser excessivamente textual nem exigir leitura extensa para que o visitante encontre preços, condições, restrições, modelos, orientações ou meios de contratação. [PENDENTE-CODIGO]
+  - A concisão visual e textual NÃO pode eliminar, ocultar, enfraquecer ou tornar ambíguas informações relevantes, condições comerciais, restrições de anúncios, disclaimers ou disposições contratuais. Reduzir texto sem reduzir conteúdo essencial; organizar informações sem escondê-las ou dificultar seu acesso. [PENDENTE-CODIGO]
+  - A composição deve manter fluxo de leitura natural e hierarquia consistente em desktop, tablet e dispositivos móveis; não basta reduzir ou empilhar elementos sem reavaliar sua disposição, prioridade e legibilidade em cada contexto. [PENDENTE-CODIGO]
   - Destacar visualmente, sem poluição:
     - O que é o serviço;
     - Onde a publicidade será exibida;
@@ -162,7 +162,7 @@ Escopo: Criar página `/anuncie/uber` para divulgação e contratação de publi
   - Rota `/anuncie/uber` ou `/anuncie:uber` pública, funcional e integrada à identidade visual do site.
   - Dois modelos existentes apresentados com especificações e downloads funcionais.
   - Informações apresentadas em fluxo visual claro, fluido e responsivo, com alta densidade informacional e baixo volume textual; conteúdo fácil de compreender e localizar, sem prolixidade ou poluição visual e sem omitir informações essenciais.
-  - Tipos de anúncios não aceitos apresentados expressamente, incluindo anúncios ilícitos; horóscopos, cartomantes e similares; bebidas alcoólicas; e venda de artigos espiritualistas, políticos e/ou religiosos. A relação deve ser clara, facilmente localizável e visualmente bem diagramada.
+  - Tipos de anúncios não aceitos apresentados expressamente, incluindo anúncios ilícitos; horóscopos, cartomantes e similares; bebidas alcoólicas; e venda de artigos espiritualistas, políticos e/ou religiosos. A relação deve ser clara, facilmente localizável e visualmente bem diagramada. [PENDENTE-CODIGO]
   - Duas opções de ocupação da área de 18,3 × 5 cm claramente apresentadas.
   - Preços de R$ 0,50 por passageiro para 100% da área e R$ 0,40 por passageiro para 50%, com mínimo contratual de R$ 50,00 e prazo mínimo de uma semana.
   - Procedimento de comprovação por print e suas regras de envio claramente documentados.
@@ -182,18 +182,18 @@ As prévias existentes declaram 11 × 5 cm e 18,3 × 5 cm, ambas a 300 dpi, em o
 
 ## Cobertura ainda pendente
 
-Transposição literal das linhas 824–972 concluída; evidências e revisão integral ainda pendentes. A fonte contém divergência de ocupação parcial: 60% nos modelos/preços e 50% no aceite. Não harmonizar por inferência; definição pendente antes da publicação e validação final. Integração das evidências dos modelos, impressão/materiais, preços, comprovação, pagamentos, PIX, WhatsApp, minuta contratual, interface, implementação e aceite seguem pendentes nas unidades aplicáveis. Esclarecimento humano posterior define antecipação de 50% do valor orçado e mínimo de contrato de R$50,00. WhatsApp definitivo será fornecido depois; configurações comerciais devem ser centralizadas, separadas e facilmente identificáveis, preferencialmente em JSON. Na implementação futura, o provisório será demonstrativo, identificado e sem encaminhamento a terceiros; não tratar como número definitivo. Não criar fórmula de abatimento diário que a resposta não declarou. Fonte literal: [esclarecimentos humanos](../.ia.rules/state/requests/FT-117/esclarecimentos-2026-11-16.md). Norma integral e autorização de código permanecem pendentes.
+Transposição literal das linhas 824–972 concluída; evidências e revisão integral ainda pendentes. A fonte contém divergência de ocupação parcial: 60% nos modelos/preços e 50% no aceite. Não harmonizar por inferência; definição pendente antes da publicação e validação final. Integração das evidências dos modelos, impressão/materiais, preços, comprovação, pagamentos, PIX, WhatsApp, minuta contratual, interface, implementação e aceite seguem pendentes nas unidades aplicáveis. Esclarecimento humano posterior define antecipação de 50% do valor orçado e mínimo de contrato de R$50,00. WhatsApp definitivo será fornecido depois; configurações comerciais devem ser centralizadas, separadas e facilmente identificáveis, preferencialmente em JSON. Na implementação futura, o provisório será demonstrativo, identificado e sem encaminhamento a terceiros; não tratar como número definitivo. Não criar fórmula de abatimento diário que a resposta não declarou. Fonte literal: [esclarecimentos humanos](../.ia.rules/state/requests/FT-117/esclarecimentos-2026-11-16.md). Norma integral e autorização de código permanecem pendentes. [PENDENTE-CODIGO]
 
 ## Adendo visual — hero de horizonte infinito
 
 Fonte humana: [UBER-HERO-20261207](../.ia.rules/state/requests/FT-117/hero-2026-12-07.md); [original PNG preservado](../.ia.rules/state/requests/FT-117/Anuncie%20no%20meu%20Uber.png), 2011 × 782, SHA-256 `fa48e7c05dfe04331143ecd1f5e0215edbae5160a3ba834e2449f40e462848f4`. Adição independente das condições comerciais; a apresentação visual foi autorizada após a revisão do adendo e implementada separadamente da contratação.
 
-- A página Uber DEVE usar a arte recebida como hero inicial com visual de horizonte infinito, semelhante à faixa centralizada da 404; o cenário DEVE alcançar lateralmente a viewport sem moldura ou borda abrupta aparente. [df47789]
-- A composição DEVE preservar proporção, nitidez, letreiro “Anuncie no meu Uber”, carro, marcador e reflexão; NÃO DEVE distorcer, reescrever, espelhar ou repetir os motivos centrais. Em celular, a contenção responsiva DEVE conservar os elementos essenciais integralmente, ajustando a altura em vez de impor recorte horizontal da referência404. [df47789]
-- A extensão lateral DEVE conciliar o fundo azul-escuro com as bordas reais da arte e permanecer contínua em telas amplas; tratamento de borda NÃO DEVE desfocar o centro, cobrir texto/carro ou alterar o original. O cenário da arte DEVE permanecer escuro em ambos os temas; conteúdo adjacente conserva os tokens do tema ativo. [df47789]
-- A implementação DEVE reutilizar o pipeline responsivo e a composição compartilhada compatíveis, conforme [carregamento progressivo](./carregamento-progressivo.md) e [componentes compartilhados](./componentes-compartilhados.md), preservando o original e disponibilizando derivados eficientes com dimensões e seleção responsiva. Hero visível inicialmente DEVE reservar espaço e carregar prioritariamente, sem depender de JavaScript para aparecer. [df47789]
-- A página DEVE conservar título semântico “Anuncie no meu Uber” e alternativa textual apropriada à imagem, sem repetir a mesma informação inutilmente; falha da mídia ou ausência de JavaScript NÃO DEVE ocultar conteúdo/navegação. A identidade compartilhada DEVE ser composta pelas fontes existentes, sem copiar redirects, terminal, mensagens ou lógica exclusiva da404. [df47789]
-- A validação DEVE inspecionar render real em claro/escuro, mobile/tablet/desktop/tela ampla, orientações, DPR1/2, resize e zoom200%, comprovando preservação da composição, continuidade lateral, ausência de overflow/reflow indevido e ausência de regressão na 404; capturas e ledger DEVEM distinguir observação de expectativa. [df47789]
+- A página Uber DEVE usar a arte recebida como hero inicial com visual de horizonte infinito, semelhante à faixa centralizada da 404; o cenário DEVE alcançar lateralmente a viewport sem moldura ou borda abrupta aparente. [4cb57eb]
+- A composição DEVE preservar proporção, nitidez, letreiro “Anuncie no meu Uber”, carro, marcador e reflexão; NÃO DEVE distorcer, reescrever, espelhar ou repetir os motivos centrais. Em celular, a contenção responsiva DEVE conservar os elementos essenciais integralmente, ajustando a altura em vez de impor recorte horizontal da referência404. [4cb57eb]
+- A extensão lateral DEVE conciliar o fundo azul-escuro com as bordas reais da arte e permanecer contínua em telas amplas; tratamento de borda NÃO DEVE desfocar o centro, cobrir texto/carro ou alterar o original. O cenário da arte DEVE permanecer escuro em ambos os temas; conteúdo adjacente conserva os tokens do tema ativo. [4cb57eb]
+- A implementação DEVE reutilizar o pipeline responsivo e a composição compartilhada compatíveis, conforme [carregamento progressivo](./carregamento-progressivo.md) e [componentes compartilhados](./componentes-compartilhados.md), preservando o original e disponibilizando derivados eficientes com dimensões e seleção responsiva. Hero visível inicialmente DEVE reservar espaço e carregar prioritariamente, sem depender de JavaScript para aparecer. [4cb57eb]
+- A página DEVE conservar título semântico “Anuncie no meu Uber” e alternativa textual apropriada à imagem, sem repetir a mesma informação inutilmente; falha da mídia ou ausência de JavaScript NÃO DEVE ocultar conteúdo/navegação. A identidade compartilhada DEVE ser composta pelas fontes existentes, sem copiar redirects, terminal, mensagens ou lógica exclusiva da404. [4cb57eb]
+- A validação DEVE inspecionar render real em claro/escuro, mobile/tablet/desktop/tela ampla, orientações, DPR1/2, resize e zoom200%, comprovando preservação da composição, continuidade lateral, ausência de overflow/reflow indevido e ausência de regressão na 404; capturas e ledger DEVEM distinguir observação de expectativa. [4cb57eb]
 
 Implementação: FT118 deriva assets; FT119 integra o hero à página; FT120 valida. Plano, regiões e limites em [contexto visual](../.ia.rules/state/contexts/FT-117/hero-2026-12-07.md). Rotas e contratação continuam subordinadas à norma integral e às dependências existentes; este pedido visual não resolve pendências comerciais ou gate global.
 
