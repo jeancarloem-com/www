@@ -41,3 +41,10 @@ Lint (3 scripts) e check:ts (3 projetos) aprovados. No Windows Ruby bloqueado no
 ## Execução 3/4
 
 Após 129cbd4a5f, check, build:prod, testes de impressão e COVER passaram. Gate RCF após 308e1fcfb8 com 730 registros, 506 sincronizados e 224 pendentes. As 13 FTs normativas pares foram atendidas nesse commit. [Autorização posterior](../../requests/FT-121/autorizacao.md) para as treze implementações ímpares. Valem as dependências do estado canônico. Manifesto SHA256SUMS atualizado sobre fontes textuais LF.
+
+## Continuação das capas de #7 e do TODO L528–679
+
+O desenvolvedor rejeitou a duplicação com faixas na amostra de Doações (SHA-256 959cfaa397eed3aac47eb3dd1a1afcac05a202011112754b1b50b9b68f03428e), determinou a recriação generativa fiel ao novo formato e pediu norma e automação econômica. As larguras de ensaio não limitam a página. A revisão de arte usa o contrato vigente de extensão e autorização específica.
+
+- FT-148, normativa, depende de FT-134. 1/2 delimitar o conflito com a composição desfocada vigente no gerador. 2/2 complementar RCF de carregamento, validar e enviar antes da autorização do código. Preservar modos do Hero, originais e overlays.
+- FT-149, código, depende de FT-148. 1/2 após autorização integrar o catálogo de matrizes e a inspeção local ao único gerador, incluindo endereços antigos. 2/2 comparar imagens, rejeitar fonte obsoleta e alteração de versão sem revisão, verificar metadados, repetição sem escrita, build e publicação. Não chamar IA nos testes ou no build.
