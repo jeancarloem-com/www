@@ -470,3 +470,5 @@ origem=.ia.rules/state/requests/FT-150/request.md
 contexto=.ia.rules/state/contexts/FT-150/FT-151.md
 dependencias=FT-150
 objetivo=Verificar capa, texto, link, alteração, renovação e limpeza nas integrações gratuitas disponíveis.
+resultado=Quatro ensaios verify aprovados no GitHub, suíte local aprovada, 10 URLs e 20 imagens OG conferidas por HTTPS. Nenhum envio social.
+pendencias=Confirmação do cadastro dedicado na Meta, credenciais e ciclo real nos destinos gratuitos. API do X excluída por custo.
