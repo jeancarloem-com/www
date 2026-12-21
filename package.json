@@ -1,6 +1,6 @@
 {
   "name": "blog",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Site e acervo editorial do JeanCarloEM, construído com Jekyll e extensões próprias.",
   "type": "module",
   "homepage": "https://www.jeancarloem.com",
