@@ -2,87 +2,80 @@ name: social-facebook
 
 on:
   repository_dispatch:
-    types:
-      - post_published
+    types: [post_published]
   workflow_dispatch:
     inputs:
-      posts_json:
-        description: 'Payload JSON de posts publicados'
+      mode:
+        description: 'Verificar sem credenciais ou publicar somente nesta rede'
+        type: choice
+        options: [verify, publish]
+        default: verify
         required: true
+      posts_json:
+        description: 'Lista JSON de artigos, obrigatória somente para publicar'
         type: string
+        default: '[]'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  publish:
+  verify:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'verify'
     runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/social-check
+        with:
+          network: facebook
+
+  publish:
+    if: github.event_name == 'repository_dispatch' || inputs.mode == 'publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: social-facebook
+      cancel-in-progress: false
     env:
       POSTS_JSON: ${{ github.event_name == 'workflow_dispatch' && inputs.posts_json || toJson(github.event.client_payload.posts) }}
-      FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
-      FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
-      META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v20.0' }}
-
     steps:
-      - name: Prepare payload
-        run: |
-          mkdir -p social-state
-          if [ -z "$POSTS_JSON" ] || [ "$POSTS_JSON" = "null" ]; then
-            printf '[]' > posts.json
-          else
-            printf '%s' "$POSTS_JSON" > posts.json
-          fi
-          jq type posts.json > /dev/null
-
-      - name: Publish to Facebook
-        run: |
-          set -euo pipefail
-          if [ -z "$FACEBOOK_PAGE_ID" ] || [ -z "$FACEBOOK_PAGE_ACCESS_TOKEN" ]; then
-            echo '{"platform":"facebook","status":"failed","reason":"missing_config"}' >> social-state/facebook.jsonl
-            echo "::error::Segredos FACEBOOK_PAGE_ID e FACEBOOK_PAGE_ACCESS_TOKEN obrigatorios."
-            exit 1
-          fi
-
-          graph="https://graph.facebook.com/${META_GRAPH_VERSION}"
-          jq -c '.[]' posts.json | while IFS= read -r post; do
-            title="$(jq -r '.title // ""' <<< "$post")"
-            summary="$(jq -r '.summary // ""' <<< "$post")"
-            url="$(jq -r '.url // ""' <<< "$post")"
-            image="$(jq -r '.image // ""' <<< "$post")"
-            hashtags="$(jq -r '(.hashtags // []) | map("#" + .) | join(" ")' <<< "$post")"
-            message="$(printf '%s\n\n%s\n\n%s' "$title" "$summary" "$hashtags")"
-
-            if [ -n "$image" ]; then
-              curl --fail-with-body --silent --show-error --location --retry 3 --retry-delay 15 --retry-all-errors \
-                -X POST "${graph}/${FACEBOOK_PAGE_ID}/photos" \
-                --data-urlencode "url=${image}" \
-                --data-urlencode "caption=${message}" \
-                --data-urlencode "access_token=${FACEBOOK_PAGE_ACCESS_TOKEN}" > /dev/null
-            else
-              curl --fail-with-body --silent --show-error --location --retry 3 --retry-delay 15 --retry-all-errors \
-                -X POST "${graph}/${FACEBOOK_PAGE_ID}/feed" \
-                --data-urlencode "message=${message}" \
-                --data-urlencode "link=${url}" \
-                --data-urlencode "access_token=${FACEBOOK_PAGE_ACCESS_TOKEN}" > /dev/null
-            fi
-
-            jq -cn --arg platform facebook --arg status published --arg url "$url" \
-              '{platform:$platform,status:$status,url:$url,finished_at:now|todateiso8601}' >> social-state/facebook.jsonl
-          done
-
-      - name: Upload Facebook state
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4.7'
+      - name: Preparar estado do envio
+        run: mkdir -p social-state
+      - name: Publicar no Facebook
+        env:
+          SOCIAL_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          SOCIAL_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v24.0' }}
+        run: ruby scripts/social_publish.rb facebook
+      - name: Registrar IDs publicados
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: social-facebook-state
-          path: social-state/facebook.jsonl
-          if-no-files-found: warn
+          path: social-state/*.jsonl
+          if-no-files-found: ignore
+          retention-days: 1
 
+  dispatch:
+    if: github.event_name == 'repository_dispatch'
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
       - name: Dispatch Instagram workflow
         uses: actions/github-script@v8
         with:
           script: |
-            const posts = JSON.parse(process.env.POSTS_JSON || '[]');
             await github.rest.repos.createDispatchEvent({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -90,6 +83,6 @@ jobs:
               client_payload: {
                 source_workflow: context.workflow,
                 source_run_id: String(context.runId),
-                posts
+                posts: context.payload.client_payload.posts
               }
             });

@@ -160,7 +160,7 @@ jobs:
     outputs:
       has_posts: ${{ steps.posts.outputs.has_posts }}
       post_count: ${{ steps.posts.outputs.post_count }}
-      posts_json: ${{ steps.posts.outputs.posts_json }}
+      posts_json: ${{ steps.social.outputs.posts_json }}
 
     steps:
       - name: Checkout codigo
@@ -307,6 +307,13 @@ jobs:
 
       - name: Verify root deployment paths
         run: ruby scripts/ci_timed_step.rb "Verify root deployment paths" 30 -- ruby scripts/verify_root_deployment.rb
+
+      - name: Vincular as capas OG do HTML validado
+        id: social
+        if: steps.posts.outputs.has_posts == 'true'
+        env:
+          POSTS_JSON: ${{ steps.posts.outputs.posts_json }}
+        run: bundle exec ruby scripts/social_metadata.rb
 
       - name: Upload build artifact
         if: needs.prepare.outputs.should_publish == 'true'

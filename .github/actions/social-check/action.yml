@@ -1,0 +1,25 @@
+name: Conferir distribuição social
+description: Exercita o publicador com artigos temporários e transporte em memória
+inputs:
+  network:
+    required: true
+    description: Rede sob teste
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: '3.4.7'
+    - name: Preparar o leitor HTML e o gerador de imagens
+      shell: bash
+      run: |
+        gem install nokogiri -v 1.19.4 --no-document
+        npm ci --ignore-scripts --no-audit --no-fund
+    - name: Conferir o contrato sem publicar
+      shell: bash
+      env:
+        NETWORK: ${{ inputs.network }}
+      run: ruby scripts/test_social_publish.rb "$NETWORK"

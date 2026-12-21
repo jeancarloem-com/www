@@ -29,7 +29,7 @@ jobs:
     outputs:
       has_posts: ${{ steps.posts.outputs.has_posts }}
       post_count: ${{ steps.posts.outputs.post_count }}
-      posts_json: ${{ steps.posts.outputs.posts_json }}
+      posts_json: ${{ steps.social.outputs.posts_json }}
       scheduled_date: ${{ steps.date.outputs.scheduled_date }}
 
     steps:
@@ -123,6 +123,13 @@ jobs:
             echo "::error::O site foi gerado com caminhos sob /blog. O deploy deve ficar na raiz do dominio."
             exit 1
           fi
+
+      - name: Vincular as capas OG do HTML validado
+        id: social
+        if: steps.posts.outputs.has_posts == 'true'
+        env:
+          POSTS_JSON: ${{ steps.posts.outputs.posts_json }}
+        run: bundle exec ruby scripts/social_metadata.rb
 
       - name: Upload build artifact
         if: steps.posts.outputs.has_posts == 'true'
