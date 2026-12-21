@@ -22,7 +22,7 @@ permissions:
 jobs:
   verify:
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'verify'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
@@ -34,7 +34,7 @@ jobs:
 
   publish:
     if: github.event_name == 'repository_dispatch' || inputs.mode == 'publish'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     concurrency:
       group: social-x

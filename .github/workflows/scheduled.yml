@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   scheduled:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       has_posts: ${{ steps.posts.outputs.has_posts }}
       post_count: ${{ steps.posts.outputs.post_count }}
@@ -147,7 +147,7 @@ jobs:
 
   deploy:
     if: needs.scheduled.outputs.has_posts == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: scheduled
     environment:
       name: github-pages
