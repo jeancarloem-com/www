@@ -4711,13 +4711,13 @@
         "assets/jcem/css/jcmain.scss",
         "scripts/validate-visual.js"
       ],
-      "commit": "",
+      "commit": "386f1f4b1ce6013bb5931cf2effe17ef5e9ff51a",
       "ft": "FT-130",
       "id": "81f29a4b4e08816dc52b0228",
       "line": 62,
       "rcf": "RCFs/componentes-compartilhados.md",
       "sentenceSha256": "4dbb6eb075399565e343bb797611a6dbd4d015c849ed8afd20a990adfa0e0744",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -4726,13 +4726,13 @@
         "_includes/footer/jcem-region.html",
         "_includes/masthead.html"
       ],
-      "commit": "",
+      "commit": "3abca2bd8f27a88c89d1f803a648e6a593efc4e5",
       "ft": "FT-132",
       "id": "afcd2449fc7b22e391d37de1",
       "line": 63,
       "rcf": "RCFs/componentes-compartilhados.md",
       "sentenceSha256": "75f941e0a45eca4b8ed6bb7513e266945b2abed8bf689f530d342b02bb53d3e6",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5375,13 +5375,13 @@
         "package.json",
         "scripts/render_math.mjs"
       ],
-      "commit": "",
+      "commit": "acafbd03ae5a39879d3afa96869d8cd8733023fb",
       "ft": "FT-142",
       "id": "bcd2cc0c74684a5a3d500869",
       "line": 70,
       "rcf": "RCFs/desempenho-e-dependencias.md",
       "sentenceSha256": "23db2989c028952a3ddffb7b72d82da626268b75f9b3e4770a3a477735a1f4d4",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -5390,13 +5390,13 @@
         "_includes/head/custom.html",
         "package.json"
       ],
-      "commit": "",
+      "commit": "acafbd03ae5a39879d3afa96869d8cd8733023fb",
       "ft": "FT-144",
       "id": "319927b0ed6f2b8a5e3686ee",
       "line": 71,
       "rcf": "RCFs/desempenho-e-dependencias.md",
       "sentenceSha256": "a42beccb5acf39e0021a9eceacf02cb6a3a61aee503e1068b4b6ea5151a04855",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -7392,13 +7392,13 @@
         "scripts/test_print_runtime.mjs",
         "src/jcem-print-ieee/styles/ieee.css"
       ],
-      "commit": "",
+      "commit": "2514c6f9abb8b40548ba27384e24500fc64ee6a5",
       "ft": "FT-126",
       "id": "504625a9039db04fa5565350",
       "line": 116,
       "rcf": "RCFs/impressao-ieee.md",
       "sentenceSha256": "d0b80c20de7e2ff29acf8c173e55055675b6fae2bdebdb40935899ef41043d28",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -7406,13 +7406,13 @@
         "_plugins/jcem_zz_accessible_reading.rb",
         "src/jcem-print-ieee/styles/ieee.css"
       ],
-      "commit": "",
+      "commit": "2514c6f9abb8b40548ba27384e24500fc64ee6a5",
       "ft": "FT-146",
       "id": "7b43162a82b4f72ceb5a76fc",
       "line": 117,
       "rcf": "RCFs/impressao-ieee.md",
       "sentenceSha256": "ce11da4d32ad4482333354e832da6020781824d807c00a4fa29c2fbb4bacc9d2",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -8502,16 +8502,17 @@
     },
     {
       "artifacts": [
-        "_plugins/jcem_zz_accessible_reading.rb",
-        "assets/jcem/ts/site.ts"
+        "assets/jcem/js/read-aloud.js",
+        "scripts/test_accessible_runtime.mjs",
+        "scripts/test_table_speech.ts"
       ],
-      "commit": "",
+      "commit": "36930275be9ed517fdec7f4825f3bd19b1fe0041",
       "ft": "FT-140",
       "id": "4afa7edf48eede9e14c45c75",
       "line": 163,
       "rcf": "RCFs/leitura-acessivel-e-tts.md",
       "sentenceSha256": "ec4dedd492ece9d72c99331c1a337a835e8db558eb49e0a07d9b41b3f944dbea",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
