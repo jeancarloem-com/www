@@ -82,8 +82,9 @@ jobs:
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" "${files[@]}" --verify-tag --title "$tag" --notes-file "$dir/release-note.txt" --latest
           fi
-          gh release view "$tag" --json assets | node -e 'const m=require("./"+process.argv[1]);require("./.ia.rules/core/runtime/scripts/release-trigger-policy").assertProductAssets(m,JSON.parse(require("fs").readFileSync(0,"utf8")).assets)' "$dir/release.json"
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" | node -e 'const m=require("./"+process.argv[1]);require("./.ia.rules/core/runtime/scripts/release-trigger-policy").assertProductAssets(m,JSON.parse(require("fs").readFileSync(0,"utf8")).assets)' "$dir/release.json"
           node .ia.rules/scenarios/release/scripts/release-hooks.js published "$RELEASE_VERSION" "${files[0]}"
           AGENTS_GITHUB_TOKEN="$GH_TOKEN" node .ia.rules/core/runtime/scripts/issue-lifecycle.js complete-release "$RELEASE_VERSION" --role constructor --authorize
+          git add -u -- .ia.rules/continue.ia
           node .ia.rules/scenarios/release/scripts/release-workflow.js finalize "$RELEASE_VERSION" "$RELEASE_FILE"
           git push --atomic origin HEAD:dev HEAD:main
