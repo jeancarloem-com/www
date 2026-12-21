@@ -247,12 +247,15 @@
       "release:publish": "30ab287e3cc36332b2ad5843b284622ac90569eec0c00bcea71401112af7b4cb",
       "release:trigger": "7f2e16a3a8b363258724b8523a6c5bb057e68728a6e5675a5581281faaa9e238"
     },
-    "repositoryProfile": "consumer",
     "release": {
       "assets": [
-        { "source": "tmp/blog.zip", "name": "blog-v{version}.zip" }
+        {
+          "source": "tmp/blog.zip",
+          "name": "blog-v{version}.zip"
+        }
       ]
-    }
+    },
+    "repositoryProfile": "consumer"
   },
   "agentsUpstream": {
     "schema": 1,
