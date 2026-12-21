@@ -10,11 +10,12 @@
 <section class="jcem-donations" {% unless include.static_fragment %}data-jcem-donations data-donation-site-url="{{ site.url | escape }}" data-donation-logo-url="{{ '/assets/jcem/img/logo-animado.gif' | relative_url | escape }}"{% endunless %} aria-labelledby="{{ donation_id_prefix | escape }}jcem-donations-heading">
   <h2 id="{{ donation_id_prefix | escape }}jcem-donations-heading">Escolha como contribuir</h2>
   <p>Contribua para a continuidade deste projeto. Escolha um meio e copie os dados correspondentes para o aplicativo de sua preferência.</p>
-<ol class="jcem-donation-steps" aria-label="Como contribuir">
+<ol role="list" class="jcem-donation-steps" aria-label="Como contribuir">
   <li><strong>Escolha</strong>Abra um meio de contribuição e confira a rede, quando indicada.</li>
   <li><strong>Transfira</strong>{% if include.static_fragment %}Copie manualmente os dados para o seu aplicativo.{% else %}Copie os dados ou leia o QR no seu aplicativo.{% endif %} Para PayPal, use o botão oficial.</li>
   <li><strong>Confira</strong>Antes de confirmar, confira os dados no aplicativo escolhido.</li>
 </ol>
+<p><strong>Meios disponíveis</strong></p>
 {% for method in site.data.donations.methods %}
 <details id="{{ donation_id_prefix | escape }}donation-{{ method.id | escape }}" class="jcem-donation-method">
   <summary>
