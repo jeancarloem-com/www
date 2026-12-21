@@ -131,6 +131,19 @@ try {
     'Nome: Soma. Total: 5'
   ]);
 
+  table.setAttribute('data-jcem-tts-text', 'Duas parcelas.');
+  table.insertAdjacentHTML('afterend', `
+    <p>Veja <img data-jcem-tts-text="Uma ponte." alt="automático" data-jcem-accessible-image="informative">
+    e <span data-jcem-math data-jcem-tts-text="um meio">automático</span></p>
+    <ul><li><img data-jcem-tts-text="Mapa." alt="automático"></li></ul>
+    <img data-jcem-tts-text="  " data-jcem-accessible-image="informative" alt="Vazio">
+    <img data-jcem-tts-text="&lt;b&gt;inválido" data-jcem-accessible-image="informative" alt="Inválido">`);
+  lastCaptions.length = 0;
+  playBtn.click();
+  await new Promise(resolve => setTimeout(resolve, 20));
+  assert.equal(statusEl.textContent, 'Leitura concluída.');
+  assert.deepEqual(lastCaptions, ['Duas parcelas.', 'Veja Uma ponte. e um meio', 'Mapa.', 'Imagem: Vazio', 'Imagem: Inválido']);
+  assert.equal(table.querySelector('caption')?.textContent, 'Valores');
   console.log('table_speech=ok');
 } finally {
   dom.window.close();

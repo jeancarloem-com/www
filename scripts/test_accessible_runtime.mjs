@@ -281,6 +281,22 @@ try {
 		throw new Error(`TOC_TTS_CONTAMINADO ${JSON.stringify(tocSpeech)}`);
 	}
 
+	await page.goto(`http://127.0.0.1:${port}/p/salvacao-importa-ser-perfeito/`, { waitUntil: 'load' });
+	const matrix = page.locator('[data-jcem-readable-root] table:not([role="presentation"])').first();
+	let autoUnits;
+	const visual = await matrix.innerText();
+	for (const override of [false, true]) {
+		await page.evaluate(() => { window.__jcemSpokenFixture.length = 0; });
+		if (override) await matrix.evaluate(el => el.dataset.jcemTtsText = 'Resumo autoral da matriz.');
+		await page.click('[data-jcem-read-action="play"]');
+		await page.waitForFunction(() => document.querySelector('[data-jcem-read-status]')?.textContent === 'Leitura concluída.');
+		const speech = await page.evaluate(() => window.__jcemSpokenFixture.map(item => item.text));
+		if (!override) autoUnits = speech.length;
+		if (speech.filter(text => text.includes('Resumo autoral da matriz.')).length !== Number(override)
+			|| (override && speech.length >= autoUnits) || await matrix.innerText() !== visual)
+			throw new Error('TTS_MATRIZ_INVALIDO');
+	}
+
 	await page.goto(`http://127.0.0.1:${port}/p/5-verdades-de-genesis-27/`, { waitUntil: 'load' });
 	await page.click('[data-jcem-read-action="play"]');
 	await page.waitForFunction(() => document.querySelector('[data-jcem-read-status]')?.textContent === 'Leitura concluída.');

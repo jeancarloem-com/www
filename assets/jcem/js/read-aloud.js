@@ -39,8 +39,16 @@ import { normalizeBiblicalReferences } from './biblical-reference-speech.js';
 	const noterefSelector = '[role="doc-noteref"], sup > a.footnote[href^="#fn:"], sup[id^="fnref"] > a[href^="#fn:"]';
 	const blockquoteSelector = 'blockquote, [data-jcem-blockquote], [role="blockquote"]';
 
+	const describable = 'table:not([role="presentation"], [role="none"]), img, [data-jcem-math]';
+	const description = (element) => {
+		if (!element?.matches(describable)) return '';
+		const value = element.getAttribute('data-jcem-tts-text') || '';
+		return /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\ufffd]|<\/?[a-z][^>]*>/i.test(value)
+			? '' : normalize(value);
+	};
+
 	/** Obtém referências normalizadas pertencentes à unidade falada. */
-	const referencesFor = (element) => [...element.querySelectorAll('[data-jcem-reference-full]')].map((link) => ({
+	const referencesFor = (element) => [...element.querySelectorAll('[data-jcem-reference-full]')].filter((link) => !description(link.closest(describable))).map((link) => ({
 		marker: normalize(link.textContent).replace(/^[\s[\]()]+|[\s[\]()]+$/g, ''),
 		summary: normalize(link.dataset.jcemReferenceSummary),
 		full: normalize(link.dataset.jcemReferenceFull),
@@ -66,6 +74,14 @@ import { normalizeBiblicalReferences } from './biblical-reference-speech.js';
 		clone.querySelectorAll('script, style, [aria-hidden="true"]').forEach((node) => node.remove());
 		clone.querySelectorAll(noterefSelector).forEach((reference) => reference.remove());
 		clone.querySelectorAll('.header-link, [role="doc-backlink"]').forEach((link) => link.remove());
+		clone.querySelectorAll(describable).forEach((node) => {
+			if (node.parentElement?.closest('pre, code, kbd, samp')) return;
+			const text = description(node);
+			if (text) node.replaceWith(document.createTextNode(` ${text} `));
+			else if (node.matches('[data-jcem-math]')) {
+				node.querySelectorAll('annotation, .jcem-math__tools').forEach((child) => child.remove());
+			}
+		});
 		const technicalSegments = [];
 		clone.querySelectorAll('code, pre, kbd, samp').forEach((node) => {
 			const token = `\uE000${technicalSegments.length}\uE001`;
@@ -140,6 +156,19 @@ import { normalizeBiblicalReferences } from './biblical-reference-speech.js';
 
 	const walk = (element) => {
 		if (!(element instanceof HTMLElement) || element.hidden || element.getAttribute('aria-hidden') === 'true') return;
+		const authored = description(element);
+		if (authored) {
+			add(element, normalizeBiblical(authored), '', '', false);
+			return;
+		}
+		if (element.matches('[data-jcem-math]')) {
+			add(element, textFor(element), 'Fórmula:');
+			return;
+		}
+		if (element.matches('img[data-jcem-accessible-image="informative"]')) {
+			add(element, element.alt, 'Imagem:');
+			return;
+		}
 		if (element.matches('[data-jcem-article-toc]')) {
 			if ((referenceMode?.value || 'continuous') !== 'full') return;
 			add(element, 'Sumário do artigo.', '', '', false);
@@ -174,8 +203,12 @@ import { normalizeBiblicalReferences } from './biblical-reference-speech.js';
 		}
 		if (element.matches('li')) {
 			const clone = element.cloneNode(true);
-			clone.querySelectorAll(`ol, ul, table, ${blockquoteSelector}, [data-jcem-chart]`).forEach((node) => node.remove());
-			add(element, textFor(clone));
+			clone.querySelectorAll(`ol, ul, p, table, ${blockquoteSelector}, [data-jcem-chart]`).forEach((node) => node.remove());
+			add(clone, textFor(clone));
+			element.querySelectorAll(`ol, ul, p, table, ${blockquoteSelector}, [data-jcem-chart]`).forEach((node) => {
+				if (node.parentElement.closest(`li, ol, ul, p, table, ${blockquoteSelector}, [data-jcem-chart]`) === element) walk(node);
+			});
+			return;
 		}
 		[...element.children].forEach(walk);
 	};

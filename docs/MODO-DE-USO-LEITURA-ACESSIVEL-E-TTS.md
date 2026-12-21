@@ -79,3 +79,30 @@ npm run validate:visual
 ```
 
 Após o build, `_site/assets/jcem/accessibility-manifest.json` registra capacidades e assets por página sem copiar o texto editorial. O teste automatizado não substitui a escuta humana de pronúncia e prosódia.
+
+## Quando a voz precisa explicar o resultado
+
+O leitor do blog monta a fala a partir de uma cópia do artigo. O navegador recebe cada trecho pela síntese de voz do dispositivo. Para trocar **somente a fala de um elemento**, acrescente o atributo opcional `data-jcem-tts-text` com uma frase simples em aspas duplas. Mantenha a legenda e a descrição visual. Explique a relação entre os dados e o resultado, sem ler cada barra ou repetir a conclusão no parágrafo seguinte.
+
+~~~markdown
+![Farol](/assets/images/posts/recuperados/sola-scriptura-farol.png){: data-jcem-tts-text="A ilustração mostra um farol."}
+
+Temos \(2^3=8\){: data-jcem-tts-text="Dois ao cubo é igual a oito."} combinações.
+
+| Ano | Total |
+| --- | ----: |
+| 2025 | 2 |
+| 2026 | 4 |
+{: data-jcem-tts-text="O total dobrou entre 2025 e 2026."}
+~~~
+
+~~~html
+<table data-jcem-tts-text="Duas respostas positivas.">
+  <caption>Respostas</caption>
+  <tr><th scope="col">Sim</th></tr><tr><td>2</td></tr>
+</table>
+<span data-jcem-math data-jcem-tts-text="Um meio"><math><mfrac><mn>1</mn><mn>2</mn></mfrac></math></span>
+<img src="/assets/images/posts/recuperados/sola-scriptura-farol.png" alt="Farol" data-jcem-tts-text="O farol orienta a navegação.">
+~~~
+
+A descrição de uma tabela substitui o conjunto inteiro, inclusive as células. Uma frase autoral aceita a normalização de referências bíblicas. Os modos de notas e a abertura e o fechamento de citações continuam no texto em volta. Fora do elemento, em branco, com tags ou caracteres de controle inválidos, o texto não substitui a leitura habitual. Não repita um atributo na mesma tag. O parser HTML pode descartar um valor antes da chegada ao leitor.
