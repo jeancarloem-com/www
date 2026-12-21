@@ -1,0 +1,35 @@
+{% comment %}JeanCarloEM • https://www.jeancarloem.com • https://github.com/sitiojeancarloem/www
+MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. RCF.md{% endcomment %}
+{% if include.items.size > 0 %}
+<section class="jcem-showcase" data-showcase="{{ include.kind | escape }}" aria-label="{{ include.label | escape }}"
+  data-transition="{{ include.options.transition | default: 'fade-in' | escape }}"
+  data-controls="{{ include.options.controls | default: 'bottom' | escape }}"
+  data-interval="{{ include.options.interval | default: 0 | escape }}"
+  data-limit="{{ include.limit | default: 1 | escape }}">
+  <div class="jcem-showcase__track">
+  {% for entry in include.items %}
+    <div class="jcem-showcase__item">
+      {% if include.kind == "hero" %}
+        {% include jcem/post-featured-image.html source=entry deferred=forloop.index0 %}
+        <a class="jcem-showcase__title" href="{{ entry.url | relative_url | escape }}">{{ entry.title | strip_html | escape }}</a>
+      {% else %}
+        <article class="jcem-project">
+          <i class="fas fa-{{ entry.icon | escape }}" aria-hidden="true"></i>
+          <h3>{% if entry.unavailable %}{{ entry.title | escape }}{% else %}<a href="{{ entry.url | escape }}">{{ entry.title | escape }}</a>{% endif %}</h3>
+          <p>{{ entry.summary | escape }}</p>
+          {% if entry.unavailable %}<small>Site indisponível</small>{% endif %}
+        </article>
+      {% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  {% if include.items.size > 1 %}
+  <div class="jcem-showcase__controls" hidden>
+    <button type="button" data-prev aria-label="Anterior">←</button>
+    <output aria-live="polite"></output>
+    <button type="button" data-next aria-label="Próximo">→</button>
+    <button type="button" data-play hidden>Pausar</button>
+  </div>
+  {% endif %}
+</section>
+{% endif %}

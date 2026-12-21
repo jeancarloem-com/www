@@ -34,7 +34,7 @@
 	padding-bottom: 0.15rem;
 }
 
-.jcem-math__viewport > .katex-display {
+.jcem-math__viewport > math[display="block"] {
 	margin: 0;
 }
 

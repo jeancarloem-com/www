@@ -1,0 +1,89 @@
+name: release
+
+on:
+  push:
+    branches:
+      - dev
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  detect-release:
+    runs-on: ubuntu-latest
+    outputs:
+      file: ${{ steps.detect.outputs.file }}
+      triggered: ${{ steps.detect.outputs.triggered }}
+      version: ${{ steps.detect.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'push'
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        if: github.event_name == 'push'
+        with:
+          node-version: '24'
+
+      - id: detect
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          result="$(node .ia.rules/scenarios/release/scripts/release-workflow.js detect '${{ github.event.before }}' '${{ github.sha }}')"
+          printf '%s\n' "$result"
+          printf 'triggered=%s\n' "$(node -e "const data=JSON.parse(process.argv[1]); process.stdout.write(String(Boolean(data.triggered))); " "$result")" >> "$GITHUB_OUTPUT"
+          printf 'version=%s\n' "$(node -e "const data=JSON.parse(process.argv[1]); process.stdout.write(data.version || '');" "$result")" >> "$GITHUB_OUTPUT"
+          printf 'file=%s\n' "$(node -e "const data=JSON.parse(process.argv[1]); process.stdout.write(data.file || '');" "$result")" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: detect-release
+    if: needs.detect-release.outputs.triggered == 'true'
+    runs-on: ubuntu-latest
+    concurrency: blog-release
+    env:
+      RELEASE_VERSION: ${{ needs.detect-release.outputs.version }}
+      RELEASE_FILE: ${{ needs.detect-release.outputs.file }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verificar revisão, artefatos e convergência antes de criar a tag
+        run: |
+          git merge-base --is-ancestor origin/main HEAD
+          test "$(git rev-parse origin/dev)" = "$GITHUB_SHA"
+          node .ia.rules/core/runtime/scripts/issue-lifecycle.js bind-release "$RELEASE_VERSION" --role constructor
+          node .ia.rules/core/runtime/scripts/repo-tools.js agent:release "$RELEASE_VERSION"
+          node .ia.rules/core/runtime/scripts/repo-tools.js agent:verify
+          git diff --exit-code
+      - name: Publicar os anexos verificados do consumidor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          dir="dist/releases/v$RELEASE_VERSION"
+          mapfile -t assets < <(jq -r '.assets[].name' "$dir/release.json")
+          test "${#assets[@]}" -ge 3
+          files=()
+          for asset in "${assets[@]}"; do files+=("$dir/$asset"); done
+          tag="v$RELEASE_VERSION"
+          if git rev-parse -q --verify "refs/tags/$tag"; then
+            test "$(git rev-list -1 "$tag")" = "$GITHUB_SHA"
+          else
+            git tag "$tag" "$GITHUB_SHA"
+            git push origin "refs/tags/$tag"
+          fi
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" "${files[@]}" --verify-tag --title "$tag" --notes-file "$dir/release-note.txt" --latest
+          fi
+          gh release view "$tag" --json assets | node -e 'const m=require("./"+process.argv[1]);require("./.ia.rules/core/runtime/scripts/release-trigger-policy").assertProductAssets(m,JSON.parse(require("fs").readFileSync(0,"utf8")).assets)' "$dir/release.json"
+          node .ia.rules/scenarios/release/scripts/release-hooks.js published "$RELEASE_VERSION" "${files[0]}"
+          AGENTS_GITHUB_TOKEN="$GH_TOKEN" node .ia.rules/core/runtime/scripts/issue-lifecycle.js complete-release "$RELEASE_VERSION" --role constructor --authorize
+          node .ia.rules/scenarios/release/scripts/release-workflow.js finalize "$RELEASE_VERSION" "$RELEASE_FILE"
+          git push --atomic origin HEAD:dev HEAD:main

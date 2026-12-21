@@ -10,6 +10,7 @@ module Jcem
     SCRIPT_PATH = File.expand_path("../scripts/render_math.mjs", __dir__).freeze
     DISPLAY_ENVIRONMENTS = %w[equation equation* align align* gather gather* multline multline*].freeze
     PROTECTED_PATTERNS = [
+      %r{<(pre|code|script|style|textarea|samp)\b[^>]*>.*?</\1>}mi,
       /!?\[[^\]\n]*\]\([^)]+\)/,
       /<[^>\n]+>/
     ].freeze
@@ -31,7 +32,7 @@ module Jcem
       return if rendered == item.content
 
       item.content = rendered
-      item.data["jcem_math"] = true if item.respond_to?(:data)
+      item.data["jcem_math"] = true if item.respond_to?(:data) && rendered.include?("data-jcem-math")
     end
 
     def prepare(content, seed = "")
@@ -176,7 +177,7 @@ module Jcem
       before = content[0...start_index].to_s.rpartition("\n").last
       after = content[end_index..].to_s.partition("\n").first
 
-      before.strip.empty? && after.strip.empty?
+      before.strip.empty? && after.sub(/\A\{:\s*data-jcem-tts-text="[^"\n]*"\s*\}/, "").strip.empty?
     end
 
     def non_overlapping(matches)
@@ -224,8 +225,15 @@ module Jcem
 
       matches.each_with_index do |match, index|
         output << content[cursor...match[:start]]
-        output << rendered[index].to_s
         cursor = match[:end]
+        markup = rendered[index].to_s
+        ial = content[cursor..].match(/\A\{:\s*data-jcem-tts-text="([^"\n]*)"\s*\}/)
+        if ial
+          text = CGI.escapeHTML(CGI.unescapeHTML(ial[1]))
+          markup = markup.sub("data-jcem-math") { %(data-jcem-math data-jcem-tts-text="#{text}") }
+          cursor += ial[0].length
+        end
+        output << markup
       end
 
       output << content[cursor..]

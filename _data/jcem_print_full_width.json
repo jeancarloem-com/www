@@ -411,66 +411,6 @@
       "sourceHash": "c702494dc3c80dec443b9e4dcaec80764d222a562bd079949598fa89bb594a93",
       "width": 1920
     },
-    "/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-1.png": {
-      "autoFullWidth": false,
-      "evidence": {
-        "edgeDensity": 0.964694,
-        "entropy": 0.726885,
-        "text": false,
-        "visual": false
-      },
-      "geometry": {
-        "aspectRatio": 5.944444,
-        "eligible": true,
-        "maximumHeightMm": 82.2325,
-        "projectedHeightMm": 30.508318,
-        "usableHeightMm": 234.95
-      },
-      "height": 18,
-      "reason": "information-density-insufficient",
-      "sourceHash": "c63ba807de59f4cc472c57f774e0ef1ef7615324ab823d82538d919b122ac4bc",
-      "width": 107
-    },
-    "/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-2.png": {
-      "autoFullWidth": false,
-      "evidence": {
-        "edgeDensity": 0.971324,
-        "entropy": 0.627346,
-        "text": false,
-        "visual": false
-      },
-      "geometry": {
-        "aspectRatio": 13.047619,
-        "eligible": true,
-        "maximumHeightMm": 82.2325,
-        "projectedHeightMm": 13.899471,
-        "usableHeightMm": 234.95
-      },
-      "height": 21,
-      "reason": "information-density-insufficient",
-      "sourceHash": "dc34f08827daeefece3c6583579c4b6c3798bd9d591cfcbf67402e58c779edbc",
-      "width": 274
-    },
-    "/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-3.png": {
-      "autoFullWidth": false,
-      "evidence": {
-        "edgeDensity": 0.972307,
-        "entropy": 0.638125,
-        "text": false,
-        "visual": false
-      },
-      "geometry": {
-        "aspectRatio": 13.428571,
-        "eligible": true,
-        "maximumHeightMm": 82.2325,
-        "projectedHeightMm": 13.50516,
-        "usableHeightMm": 234.95
-      },
-      "height": 21,
-      "reason": "information-density-insufficient",
-      "sourceHash": "0a768b4cdb8ccd99c748dae6d156e2c3ee22bf943454b70d70b75be875139cca",
-      "width": 282
-    },
     "/assets/images/posts/recuperados/como-identificar-falacias/tabela-verdade-exemplo-frase-1.svg": {
       "autoFullWidth": true,
       "evidence": {
@@ -572,26 +512,6 @@
       "reason": "geometry-rejected",
       "sourceHash": "8b108e05c3368adb57e8f71633c1f5726acb683e25cfd6794cb7bc40272d2286",
       "width": 1920
-    },
-    "/assets/images/posts/recuperados/salvacao-importa-ser-perfeito/quicklatex-1.png": {
-      "autoFullWidth": false,
-      "evidence": {
-        "edgeDensity": 0.972019,
-        "entropy": 0.634875,
-        "text": false,
-        "visual": false
-      },
-      "geometry": {
-        "aspectRatio": 13.047619,
-        "eligible": true,
-        "maximumHeightMm": 82.2325,
-        "projectedHeightMm": 13.899471,
-        "usableHeightMm": 234.95
-      },
-      "height": 21,
-      "reason": "information-density-insufficient",
-      "sourceHash": "a6313a8debc3777a945d1d232e484ef02afc542969dbe136ac07fe4d2c954ddd",
-      "width": 274
     },
     "/assets/images/posts/recuperados/sola-scriptura-farol.png": {
       "autoFullWidth": false,

@@ -175,6 +175,8 @@ include:
   - _pages
 exclude:
   # Estado operacional e cópias de segurança não integram o site público.
+  - dist
+  - release
   - agents-governance-backups
   - .ia.rules
   - AGENTS.md
@@ -246,6 +248,7 @@ incremental: false
 # Markdown Processing
 kramdown:
   input: GFM
+  syntax_highlighter: none
   hard_wrap: false
   auto_ids: true
   footnote_nr: 1

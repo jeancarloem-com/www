@@ -19,3 +19,10 @@ layout: archive
 </div>
 
 {% include paginator.html locale=locale %}
+
+{% if page.url == '/' %}
+  {% capture topics %}{% include jcem/bento.html categories=site.categories %}{% endcapture %}
+  {% include jcem/split.html title="Por categoria" content=topics %}
+  <h2 class="archive__subtitle">Projetos autorais</h2>
+  {% include jcem/showcase.html items=site.data.home.projects kind="projects" label="Projetos autorais" limit=site.data.home.project_limit %}
+{% endif %}

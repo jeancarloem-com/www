@@ -42,4 +42,24 @@ shortcode = Jcem::Math.prepare(
 assert(shortcode.include?('class="jcem-math jcem-math--display"'), "Shortcode latex escapado nao renderizado")
 assert(!shortcode.include?("[latex]"), "Shortcode latex escapado nao foi removido")
 
-puts "math_test=ok"
+require "nokogiri"
+assert(rendered.scan(/<math\b/).length == 2, "MathML ausente")
+assert(Jcem::Math.prepare('<pre>\(x+y\)</pre>') == '<pre>\(x+y\)</pre>', "literal alterado")
+assert(Jcem::Math.prepare('\(\comandoInexistente\)').include?("--fallback"), "fallback ausente")
+assert(Jcem::Math.prepare('\(x\){: data-jcem-tts-text="xis"}').include?('data-jcem-tts-text="xis"'), "fala perdida")
+counts = {}
+Dir.glob("{_posts,_drafts,_scheduled}/**/*.md").each do |path|
+  source = File.read(path)
+  matches = Jcem::Math.collect_matches(source, Jcem::Math.collect_protected_ranges(source))
+  next if matches.empty?
+  fragment = Nokogiri::HTML5.fragment(Jcem::Math.prepare(source, path))
+  formulas = fragment.css("[data-jcem-math]")
+  assert(formulas.length == matches.length, "perda em #{path}")
+  formulas.zip(matches).each do |node, match|
+    assert(node.at_css("math") && !node.at_css("merror") &&
+           node.key?("data-jcem-math-display") == match[:display], "#{path} #{match.inspect}")
+  end
+  counts[path] = matches.length
+end
+assert(counts.values.sum >= 101, counts.inspect)
+puts "math_test=ok #{counts.inspect}"

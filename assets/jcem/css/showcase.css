@@ -1,0 +1,116 @@
+/* JeanCarloEM • https://www.jeancarloem.com • https://github.com/sitiojeancarloem/www
+MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. RCF.md */
+.jcem-showcase, .jcem-split, .jcem-bento {
+	--showcase-accent: var(--link);
+	--showcase-panel: var(--cbg);
+	overflow-wrap: anywhere;
+	min-inline-size: 0;
+	clear: both;
+}
+.jcem-showcase { container-type: inline-size; }
+.jcem-showcase [hidden] { display:none!important; }
+.jcem-showcase__track, .jcem-bento {
+	display:grid;
+	gap:clamp(.7rem,2vw,1.4rem);
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+.jcem-showcase__item, .jcem-split>* {min-inline-size:0}
+[data-showcase="hero"] .jcem-showcase__track {display:block}
+[data-showcase="hero"][data-ready] .jcem-showcase__track {display:grid;grid-template-columns:minmax(0,1fr)}
+[data-showcase="hero"][data-ready] .jcem-showcase__item {grid-area:1/1}
+[data-showcase="hero"] .jcem-showcase__item[inert] {visibility:hidden;pointer-events:none}
+[data-showcase="hero"] .jcem-featured-image {
+	inline-size:100%;
+	max-inline-size:100%;
+	margin:0;
+}
+[data-showcase="hero"] .jcem-featured-image__stage {
+	min-height:0;
+	height:auto;
+	max-height:none;
+	aspect-ratio: var(--jcem-asset-aspect-ratio, 1200/630);
+	background-color:var(--fbg);
+}
+[data-showcase="hero"] .jcem-featured-image--single .jcem-featured-image__img {
+	width:100%;
+	height:100%;
+	object-fit:contain;
+}
+.jcem-showcase__title {
+	display:block;
+	text-align:center;
+	padding:.75em 1em;
+	font-size:clamp(1.1rem, 1rem + 1vw, 2rem);
+	line-height:1.2;
+	font-weight:bold;
+	background:var(--showcase-panel);
+	color:var(--tc);
+	border-block-end: .12rem solid var(--showcase-accent);
+}
+.jcem-showcase__controls {
+	display:flex;
+	flex-wrap:wrap;
+	align-items:center;
+	justify-content:center;
+	gap:.6rem;
+	padding:.7rem;
+	font-variant-numeric:tabular-nums;
+}
+.jcem-showcase button {
+	background:var(--showcase-panel);
+	color:var(--tc);
+	border:1px solid var(--bc);
+	min-inline-size:2.8rem;
+	min-block-size:2.8rem;
+	border-radius:2em;
+	padding:.35em .85em;
+	font:inherit;
+	cursor:pointer;
+}
+.jcem-showcase button:hover,.jcem-topic:hover {border-color:var(--showcase-accent)}
+:is(.jcem-showcase,.jcem-bento) :focus-visible {outline:.15rem solid var(--showcase-accent);outline-offset:-.2rem}
+.jcem-project,.jcem-topic {
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	gap:.65rem;
+	padding:clamp(.85rem,2vw,1.6rem);
+	color:var(--tc);
+	border:1px solid var(--bc);
+	background:var(--showcase-panel);
+	border-radius:.55rem;
+}
+.jcem-project {height:100%;box-sizing:border-box;justify-content:flex-start}
+.jcem-project :is(p,h3) {margin:0}
+.jcem-project p {font-size:.92rem;line-height:1.5}
+.jcem-project i {font-size:1.75rem;color:var(--showcase-accent)}
+.jcem-topic span {color:var(--showcase-accent);font-size:.85rem;font-weight:bold}
+.jcem-topic strong {line-height:1.3}
+.jcem-split {display:grid;gap:1rem;margin-block:2rem;padding-top:1rem;border-top:1px solid var(--bc)}
+.jcem-split h2 {margin:0;align-self:start}
+@container (max-width: 38rem) {
+	[data-showcase="projects"] .jcem-showcase__track {
+		display:flex;
+		overflow-x:auto;
+		scroll-snap-type:x mandatory;
+	}
+	[data-showcase="projects"] .jcem-showcase__item {flex:0 0 min(90%,18rem);scroll-snap-align:start}
+}
+@media (min-width:56em) and (min-height:28em) {
+	.jcem-split {grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+	.jcem-split h2 {position:sticky;top:5rem}
+	.jcem-bento .jcem-topic:nth-child(5n+1) {grid-row:span 2;font-size:1.15em;background:var(--fbg)}
+}
+@media (hover:hover) {
+	.jcem-showcase:not(:hover,:focus-within) .jcem-showcase__reveal {opacity:0}
+}
+@media (prefers-reduced-motion:no-preference) {
+	.jcem-showcase[data-ready] .jcem-showcase__item:not([inert]) {animation:jcem-reveal .4s ease-out}
+	.jcem-showcase[data-transition="roll-up"] {--entry-offset:1.4em}
+	.jcem-showcase[data-transition="roll-down"] {--entry-offset:-1.4em}
+	@keyframes jcem-reveal {from {opacity:0;transform:translateY(var(--entry-offset,0))}}
+}
+@media print {
+	.jcem-showcase__controls {display:none}
+	.jcem-split h2 {position:static}
+}

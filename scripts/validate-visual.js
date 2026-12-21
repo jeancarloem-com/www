@@ -662,12 +662,13 @@ const validatePage = async (page, url, theme, viewportName) => {
 			);
 
 			for (const step of [0.35, 0.7, 1]) {
-				window.scrollTo(0, Math.floor(max * step));
+				window.scrollTo({ top: Math.floor(max * step), behavior: 'instant' });
 				await new Promise((resolve) => window.setTimeout(resolve, 80));
 			}
 
-			window.scrollTo(0, 0);
+			window.scrollTo({ top: 0, behavior: 'instant' });
 		});
+		await page.waitForFunction(() => window.scrollY === 0 && !document.querySelector('.jcem-scroll-top.is-visible'), null, { timeout: 5000 });
 		await page.waitForTimeout(180);
 		await page
 			.waitForFunction(
@@ -974,14 +975,19 @@ const validatePage = async (page, url, theme, viewportName) => {
 		const archiveWideFrameStyle = archiveWideFrame
 			? window.getComputedStyle(archiveWideFrame)
 			: null;
-		const archiveCenterTarget = archiveItemRect
-			? document
-					.elementFromPoint(
-						archiveItemRect.left + archiveItemRect.width / 2,
-						archiveItemRect.top + archiveItemRect.height / 2,
-					)
-					?.closest('a.archive__item-link')
-			: null;
+		// elementFromPoint só testa a área visível. A vitrine pode ocupar a primeira tela.
+		const archiveCenterTarget = (() => {
+			if (!archiveItem) return null;
+			const top = window.scrollY;
+			try {
+				archiveItem.scrollIntoView({ block: 'center', behavior: 'instant' });
+				const rect = archiveItem.getBoundingClientRect();
+				return document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2)
+					?.closest('a.archive__item-link');
+			} finally {
+				window.scrollTo({ top, behavior: 'instant' });
+			}
+		})();
 		const archiveItems = Array.from(
 			document.querySelectorAll('.entries-grid .archive__item'),
 		);

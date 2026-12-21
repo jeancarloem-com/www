@@ -1,0 +1,8 @@
+/* JeanCarloEM • https://www.jeancarloem.com • https://github.com/sitiojeancarloem/www
+MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. RCF.md */
+@media screen {
+	code [class^="tok-"] { color: var(--tc); }
+	code :is(.tok-kwd, .tok-class, .tok-type) { color: var(--link); font-weight: 700; }
+	code :is(.tok-str, .tok-num, .tok-bool) { color: var(--jcem-panel-accent-hot, var(--link)); }
+	code .tok-cmnt { font-style: italic; }
+}

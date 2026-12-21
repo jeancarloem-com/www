@@ -1,0 +1,13 @@
+{% comment %}JeanCarloEM • https://www.jeancarloem.com • https://github.com/sitiojeancarloem/www
+MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. RCF.md{% endcomment %}
+{% assign candidates = site.posts | where_exp: "post", "post.draft != true and post.published != false and post.featured_image_style == 'wide' and post.header.image" | sort: 'date' | reverse %}
+{% assign newest_wide = candidates | first %}
+{% assign slides = '' | split: ',' %}
+{% for path in site.data.home.featured %}
+  {% assign pick = candidates | where: 'url', path | first %}
+  {% if pick and pick.url != newest_wide.url and slides.size < 2 %}
+    {% unless slides contains pick %}{% assign slides = slides | push: pick %}{% endunless %}
+  {% endif %}
+{% endfor %}
+{% if newest_wide %}{% assign slides = slides | push: newest_wide %}{% endif %}
+{% include jcem/showcase.html items=slides kind="hero" label="Em destaque" options=site.data.home.hero %}

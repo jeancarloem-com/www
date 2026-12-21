@@ -294,6 +294,12 @@ jobs:
           BUILD_REASON: ${{ steps.cohesion.outputs.reason }}
         run: ruby scripts/ci_timed_step.rb "Write _site cohesion manifest" 45 -- ruby scripts/jekyll_build_manifest.rb write
 
+      - name: Gerar o portal versionado no artefato público
+        if: needs.prepare.outputs.should_publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/publish_portal.mjs
+
       - name: Validate light and dark visuals
         env:
           VISUAL_VALIDATION_STRICT: 'true'

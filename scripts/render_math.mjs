@@ -1,4 +1,6 @@
-import katex from 'katex';
+/* JeanCarloEM • https://www.jeancarloem.com • https://github.com/sitiojeancarloem/www
+MPL-2.0 • https://mozilla.org/MPL/2.0/ • Sem garantia. RCF.md */
+import temml from 'temml';
 
 const readStdin = async () => {
 	const chunks = [];
@@ -16,11 +18,10 @@ const renderItem = (item) => {
 
 	try {
 		return {
-			html: katex.renderToString(tex, {
+			html: temml.renderToString(tex, {
 				displayMode,
-				output: 'html',
-				strict: false,
-				throwOnError: false,
+				throwOnError: true,
+				maxExpand: 500,
 				trust: false,
 			}),
 		};

@@ -47,10 +47,10 @@ Já a segunda, também faz uma conclusão baseando-se numa premissa. Ela conclui
 ## Construindo a Tabela
 Para construir a tabela primeiro tem-se que identificar que os valores são booleanos ou binários, o que significa que há apenas duas possibilidades: verdadeiro ou falso; ou então, 1 ou 0; Ambos estão corretos. A segunda necessidade é identificar quantas são as premissas.
 Para saber quantas linhas a tabela deve ter, utilize a seguinte fórmula:
-(1)   ![\begin{equation*}  qLInhas = r^p \end{equation*}](/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-1.png "Rendered by QuickLaTeX.com")
+(1)   \(qLInhas = r^p\){: data-jcem-tts-text="O número de linhas é erre elevado a pê."}
 Onde **_R_** é a quantidade de resposta possíveis (verdadeiro/falso ou 1/0) e, **_P_** é a quantidade de premissas.
 Portanto, para o exemplo, tem-se:
-(2)   ![\begin{equation*}  qLinhas = R^P \therefore qLinhas = 2^2 = 4 \end{equation*}](/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-2.png "Rendered by QuickLaTeX.com")
+(2)   \(qLinhas = R^P \therefore qLinhas = 2^2 = 4\){: data-jcem-tts-text="O número de linhas é erre elevado a pê. Dois ao quadrado resulta em quatro."}
 Assim, a tabela deve ter 4 (quatro) linhas e, uma coluna para cada premissa, ficando da seguinte forma:
 
 <table>
@@ -67,7 +67,7 @@ Assim, a tabela deve ter 4 (quatro) linhas e, uma coluna para cada premissa, fic
 </table>
 ### Exemplo de preenchimento de Tabela com 4 premissas
 Para preencher a tabela, independente de quantidade de linhas ou colunas é muito simples. Se as respostas possíveis são duas, verdadeiro/falso ou 1/0, então, da direita para esquerda será intercalado na mesma quantidade (2) verticalmente as possibilidades. Veja um **exemplo** mais complexo, para o caso de duas respostas e 4 (quatro) premissas (note que “1” é verdadeiro e “0” é falso):
-(3)   ![\begin{equation*}  qLinhas = R^P \therefore qLinhas = 2^4 = 16 \end{equation*}](/assets/images/posts/recuperados/como-identificar-falacias/quicklatex-3.png "Rendered by QuickLaTeX.com")
+(3)   \(qLinhas = R^P \therefore qLinhas = 2^4 = 16\){: data-jcem-tts-text="O número de linhas é erre elevado a pê. Dois elevado à quarta potência resulta em dezesseis."}
 
 <table>
 <caption class="visually-hidden">Combinações binárias de quatro premissas</caption>

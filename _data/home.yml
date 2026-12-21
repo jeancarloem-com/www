@@ -1,0 +1,34 @@
+featured:
+  - /p/5-verdades-de-genesis-27/
+  - /p/como-identificar-falacias/
+hero:
+  transition: fade-in
+  controls: bottom
+  interval: 0
+project_limit: 3
+projects:
+  - title: Lucro de Bordo
+    url: https://lucrodebordo.jcem.pro/
+    summary: Compare jornadas, custos e metas de lucro como motorista de aplicativo.
+    icon: car
+  - title: Livra.me
+    url: http://livra.me/
+    summary: Calcule quanto guardar para viver de renda.
+    icon: chart-line
+    unavailable: true
+  - title: SiteMath
+    url: https://sitemath.jcem.pro/
+    summary: Crie formulários e cálculos interativos para páginas estáticas.
+    icon: calculator
+  - title: DSLens
+    url: https://dslens.jcem.pro/
+    summary: Consulte dados em JSON, XML e YAML com seletores.
+    icon: search
+  - title: Caminus
+    url: https://caminus.jcem.pro/
+    summary: Encurte links no seu próprio domínio com um site estático.
+    icon: link
+  - title: NDFA Simulator
+    url: https://ndfasimulator.jcem.pro/
+    summary: Construa autômatos finitos e acompanhe a execução passo a passo.
+    icon: project-diagram

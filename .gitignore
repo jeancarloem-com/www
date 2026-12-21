@@ -515,3 +515,7 @@ Thumbs.db
 !/.ia.rules/state/contexts/FT-121/master.md
 
 !/.ia.rules/state/requests/FT-121/autorizacao.md
+
+!/.ia.rules/hooks/
+!/.ia.rules/hooks/package.json
+!/.ia.rules/hooks/publish.js
