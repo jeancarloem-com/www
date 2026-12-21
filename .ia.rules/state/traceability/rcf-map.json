@@ -3039,13 +3039,13 @@
         "scripts/lib/cover-art.mjs",
         "scripts/test_cover_art.mjs"
       ],
-      "commit": "",
+      "commit": "7ed72320d11883d7b143025ce1f60141b059c56c",
       "ft": "FT-148",
       "id": "b5ccc07cb61bd74e5000e24a",
       "line": 175,
       "rcf": "RCFs/carregamento-progressivo.md",
       "sentenceSha256": "983c41806bb62eb1f754eb4778396a9fbc3457a7cf83bf4d04a53d6e03db8f75",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -3055,13 +3055,13 @@
         "scripts/lib/cover-art.mjs",
         "scripts/test_cover_art.mjs"
       ],
-      "commit": "",
+      "commit": "7ed72320d11883d7b143025ce1f60141b059c56c",
       "ft": "FT-148",
       "id": "fbcde71ce9f85ae56fd14932",
       "line": 176,
       "rcf": "RCFs/carregamento-progressivo.md",
       "sentenceSha256": "5b26e599a144fb483f0560b8973a38b41b64a692462d3de928f06d0b4948df77",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
