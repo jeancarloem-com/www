@@ -330,6 +330,18 @@ module Jcem
       end
 
       attach_responsive_variants!(assets, site.data["jcem_responsive_images"])
+      editorial = {}
+      (site.data.dig("jcem_social_images", "assets") || {}).each_value do |record|
+        next unless record["cover"] && record["responsive"]
+        variants = record["responsive"].values + [record["cover"]]
+        editorial[record.dig("cover", "target")] = {
+          "variants" => variants.map do |variant|
+            { "path" => variant["target"], "width" => variant["width"], "height" => variant["height"],
+              "byte_size" => variant["targetBytes"], "media_type" => variant["mediaType"] }
+          end
+        }
+      end
+      attach_responsive_variants!(assets, { "assets" => editorial })
       site.data["jcem_asset_metadata"] = {
         "version" => 1,
         "assets" => assets

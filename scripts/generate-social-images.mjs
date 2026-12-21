@@ -11,6 +11,7 @@ const configPath = path.join(root, 'config', 'social-images.json');
 const manifestPath = path.join(root, '_data', 'jcem_social_images.json');
 const outputDirectory = path.join(root, 'assets', 'images', 'social');
 const planOnly = process.argv.includes('--plan');
+const { widths } = JSON.parse(await readFile(path.join(root, 'config', 'responsive-images.json'), 'utf8'));
 const catalog = JSON.parse(await readFile(path.join(root, 'config', 'cover-art.json'), 'utf8'));
 const checkOnly = process.argv.includes('--check');
 
@@ -310,6 +311,17 @@ for (const { definition, art, widePath, portraitPath, wideSource, portraitSource
 		record.cover = await buildVariant({ art: art.wide, kind: 'cover', id: definition.id, source: wideSource,
 			sourceBytes: wideBytes, sourceStat: wideStat, size: { width: scale * 40, height: scale * 21 },
 			current: current.cover, cover: true });
+		if (!widths.every(width => Number.isSafeInteger(width) && width > 0 && width % 40 === 0)) {
+			throw new Error('CAPA_LARGURA_RESPONSIVA_INVALIDA');
+		}
+		record.responsive = {};
+		for (const width of widths.filter(width => width < record.cover.width)) {
+			record.responsive[width] = await buildVariant({
+				art: art.wide, kind: 'cover', id: `${definition.id}-${width}w`, source: wideSource,
+				sourceBytes: wideBytes, sourceStat: wideStat, size: { width, height: width / 40 * 21 },
+				current: current.responsive?.[width], cover: true,
+			});
+		}
 	}
 	if (catalog.assets[wideSource]?.legacySquare) {
 		record.legacySquare = await buildVariant({ art: art.portrait, kind: 'square', id: definition.id, source: portraitSource,
@@ -332,7 +344,7 @@ for (const { definition, art, widePath, portraitPath, wideSource, portraitSource
 if (Object.keys(next.assets).length !== definitions.size) throw new Error('SOCIAL_IMAGE_CARDINALIDADE_INVALIDA');
 const expectedTargets = new Set();
 for (const record of Object.values(next.assets)) {
-	for (const variant of [record.wide, record.portrait, record.legacySquare, record.cover]) if (variant?.target) expectedTargets.add(path.basename(variant.target));
+	for (const variant of [record.wide, record.portrait, record.legacySquare, record.cover, ...Object.values(record.responsive || {})]) if (variant?.target) expectedTargets.add(path.basename(variant.target));
 	for (const context of Object.values(record.contexts || {})) {
 		for (const variant of [context.wide, context.portrait, context.cover]) if (variant?.target) expectedTargets.add(path.basename(variant.target));
 	}
@@ -347,5 +359,5 @@ for (const entry of await readdir(outputDirectory)) {
 const nextRaw = stableJson(next);
 if (checkOnly && stableJson(previous) !== nextRaw) throw new Error('SOCIAL_IMAGE_MANIFESTO_DESATUALIZADO');
 if (!checkOnly && nextRaw !== previousRaw) await writeFile(manifestPath, nextRaw, 'utf8');
-const variants = Object.values(next.assets).reduce((count, record) => count + 2 + Number(Boolean(record.legacySquare)) + Number(Boolean(record.cover)) + Object.keys(record.contexts || {}).length * 3, 0);
+const variants = Object.values(next.assets).reduce((count, record) => count + 2 + Number(Boolean(record.legacySquare)) + Number(Boolean(record.cover)) + Object.keys(record.responsive || {}).length + Object.keys(record.contexts || {}).length * 3, 0);
 process.stdout.write(`social_images=ok assets=${Object.keys(next.assets).length} variants=${variants} changed=${changed}\n`);

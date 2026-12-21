@@ -46,6 +46,14 @@ for (const record of Object.values(manifest.assets)) {
 		assert.equal(metadata.format, 'webp');
 		assert.equal(metadata.width * 21, metadata.height * 40);
 		assert.equal(record.cover.matrixSha256, record.wide.matrixSha256);
+		const { widths } = JSON.parse(await readFile('config/responsive-images.json', 'utf8'));
+		assert.deepEqual(Object.keys(record.responsive).map(Number), widths.filter(w => w < metadata.width));
+		for (const [width, variant] of Object.entries(record.responsive)) {
+			const file = await sharp(variant.target.slice(1)).metadata();
+			assert.equal(file.width, Number(width));
+			assert.equal(file.height * 40, file.width * 21);
+			assert.equal(variant.matrixSha256, record.cover.matrixSha256);
+		}
 	}
 	assert.equal(Boolean(record.legacySquare), Boolean(entry.legacySquare));
 	if (record.legacySquare) {
